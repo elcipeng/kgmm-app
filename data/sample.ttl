@@ -1,0 +1,139 @@
+@prefix kgmm: <http://example.org/kgmm/ontology#> .
+@prefix kgr: <http://example.org/kgmm/resource/> .
+@prefix ent: <http://example.org/kgmm/entity/> .
+@prefix corpus: <http://example.org/kgmm/corpus/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+# contoh kecil untuk uji ontologi, bukan data final
+# textContent diringkas, data asli nanti dari pipeline ekstraksi
+
+### dokumen dan halaman
+
+kgr:BSET2024 a kgmm:Document ;
+    kgmm:docId "BSET2024" ;
+    kgmm:title "Batteries and Secure Energy Transitions" ;
+    kgmm:catalogRecord corpus:BSET2024 ;
+    kgmm:contains kgr:BSET2024_ch1 , kgr:BSET2024_p26 , kgr:BSET2024_p27 , kgr:BSET2024_p64 .
+
+kgr:GCMO2026 a kgmm:Document ;
+    kgmm:docId "GCMO2026" ;
+    kgmm:title "Global Critical Minerals Outlook 2026" ;
+    kgmm:catalogRecord corpus:GCMO2026 ;
+    kgmm:contains kgr:GCMO2026_p140 , kgr:GCMO2026_p156 ,
+        kgr:GCMO2026_p140_C1 , kgr:GCMO2026_p156_T1 .
+
+kgr:GEVO2026 a kgmm:Document ;
+    kgmm:docId "GEVO2026" ;
+    kgmm:title "Global EV Outlook 2026" ;
+    kgmm:catalogRecord corpus:GEVO2026 ;
+    kgmm:contains kgr:GEVO2026_p209 , kgr:GEVO2026_p209_T1 .
+
+kgr:BSET2024_ch1 a kgmm:Chapter ;
+    kgmm:sectionNumber "1" ;
+    kgmm:title "Battery markets" ;
+    kgmm:contains kgr:BSET2024_p26_T1 , kgr:BSET2024_FIGURE_1.6 , kgr:BSET2024_p64_T1 .
+
+kgr:BSET2024_p26 a kgmm:Page ; kgmm:pageNumber 26 ; kgmm:pageOf kgr:BSET2024 .
+kgr:BSET2024_p27 a kgmm:Page ; kgmm:pageNumber 27 ; kgmm:pageOf kgr:BSET2024 .
+kgr:BSET2024_p64 a kgmm:Page ; kgmm:pageNumber 64 ; kgmm:pageOf kgr:BSET2024 .
+kgr:GCMO2026_p140 a kgmm:Page ; kgmm:pageNumber 140 ; kgmm:pageOf kgr:GCMO2026 .
+kgr:GCMO2026_p156 a kgmm:Page ; kgmm:pageNumber 156 ; kgmm:pageOf kgr:GCMO2026 .
+kgr:GEVO2026_p209 a kgmm:Page ; kgmm:pageNumber 209 ; kgmm:pageOf kgr:GEVO2026 .
+
+### aset
+
+kgr:BSET2024_p26_T1 a kgmm:TextChunk ;
+    kgmm:onPage kgr:BSET2024_p26 ;
+    kgmm:readingOrder 1 ;
+    kgmm:textContent "Narasi tentang pergeseran kimia katoda pada penjualan mobil listrik, merujuk Figure 1.6." ;
+    kgmm:mentions ent:LFP , ent:NMC , ent:Tesla ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_1.6 ;
+    kgmm:explains kgr:BSET2024_FIGURE_1.6 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:BSET2024_FIGURE_1.6 a kgmm:Chart ;
+    kgmm:onPage kgr:BSET2024_p27 ;
+    kgmm:assetNumber "1.6" ;
+    kgmm:isNumbered true ;
+    kgmm:caption "Battery cathode chemistry in electric car sales, 2018-2023" ;
+    kgmm:generatedDescription "Stacked bar porsi kimia katoda per tahun. Porsi LFP naik dari sekitar 10 persen menjadi sekitar 40 persen (perkiraan visual)." ;
+    kgmm:legendLabel "LFP" , "NMC" , "NCA" ;
+    kgmm:bbox "50,120,545,420" ;
+    kgmm:imagePath "assets/BSET2024_FIGURE_1.6.png" ;
+    kgmm:depicts ent:LFP , ent:NMC , ent:NCA ;
+    kgmm:extractedBy kgmm:LayoutModel , kgmm:VLM .
+
+kgr:link_BSET2024_p26_T1__FIGURE_1.6 a kgmm:VisualTextualLink ;
+    kgmm:linkSource kgr:BSET2024_p26_T1 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_1.6 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:confidence 1.0 .
+
+kgr:BSET2024_p64_T1 a kgmm:TextChunk ;
+    kgmm:onPage kgr:BSET2024_p64 ;
+    kgmm:textContent "CATL mengumumkan pembelian 25 persen saham CMOC, produsen cobalt besar yang beroperasi di DRC." ;
+    kgmm:mentions ent:CATL , ent:CMOC , ent:DRCongo , ent:Cobalt .
+
+kgr:GCMO2026_p140_C1 a kgmm:Chart ;
+    kgmm:onPage kgr:GCMO2026_p140 ;
+    kgmm:isNumbered false ;
+    kgmm:caption "Lithium prices" ;
+    kgmm:depicts ent:Lithium ;
+    kgmm:confidence 0.8 .
+
+kgr:GCMO2026_p156_T1 a kgmm:TextChunk ;
+    kgmm:onPage kgr:GCMO2026_p156 ;
+    kgmm:textContent "DRC melarang ekspor cobalt pada awal 2025 lalu menerapkan kuota ekspor, harga cobalt naik tajam." ;
+    kgmm:mentions ent:DRCongo , ent:Cobalt , ent:DRC_CobaltExportBan .
+
+kgr:GEVO2026_p209_T1 a kgmm:TextChunk ;
+    kgmm:onPage kgr:GEVO2026_p209 ;
+    kgmm:textContent "Narasi kebijakan EV Asia Tenggara." ;
+    kgmm:mentions ent:Indonesia ;
+    kgmm:unresolvedReference "Table 2.1" .
+
+### entitas
+
+ent:LFP a kgmm:BatteryChemistry ; rdfs:label "LFP"@en ; owl:sameAs wd:Q901551 ;
+    kgmm:isChemistryOf ent:LithiumIon ; kgmm:requiresMineral ent:Lithium .
+ent:NMC a kgmm:BatteryChemistry ; rdfs:label "NMC"@en ; owl:sameAs wd:Q22668727 ;
+    kgmm:isChemistryOf ent:LithiumIon ;
+    kgmm:requiresMineral ent:Lithium , ent:Nickel , ent:Cobalt , ent:Manganese .
+ent:NCA a kgmm:BatteryChemistry ; rdfs:label "NCA"@en ; owl:sameAs wd:Q86728773 ;
+    kgmm:isChemistryOf ent:LithiumIon .
+ent:LithiumIon a kgmm:BatteryTechnology ; rdfs:label "lithium-ion battery"@en ; owl:sameAs wd:Q2822895 .
+ent:Lithium a kgmm:Mineral ; rdfs:label "lithium"@en ; owl:sameAs wd:Q568 .
+ent:Nickel a kgmm:Mineral ; rdfs:label "nickel"@en ; owl:sameAs wd:Q744 .
+ent:Cobalt a kgmm:Mineral ; rdfs:label "cobalt"@en ; owl:sameAs wd:Q740 .
+ent:Manganese a kgmm:Mineral ; rdfs:label "manganese"@en ; owl:sameAs wd:Q731 .
+ent:Tesla a kgmm:Company ; rdfs:label "Tesla"@en ; owl:sameAs wd:Q478214 .
+ent:CATL a kgmm:Company ; rdfs:label "CATL"@en ; owl:sameAs wd:Q18653563 ;
+    kgmm:investsIn ent:CMOC .
+ent:CMOC a kgmm:Company ; rdfs:label "CMOC"@en ; owl:sameAs wd:Q5099785 ;
+    kgmm:operatesIn ent:DRCongo ; kgmm:producesMineral ent:Cobalt .
+ent:DRCongo a kgmm:Country ; rdfs:label "Democratic Republic of the Congo"@en ; owl:sameAs wd:Q974 .
+ent:Indonesia a kgmm:Country ; rdfs:label "Indonesia"@en ; owl:sameAs wd:Q252 .
+ent:DRC_CobaltExportBan a kgmm:Policy ; rdfs:label "DRC cobalt export ban and quota"@en ;
+    kgmm:enactedBy ent:DRCongo ; kgmm:affects ent:Cobalt .
+
+ent:CATL kgmm:coOccursWith ent:CMOC , ent:DRCongo .
+ent:CMOC kgmm:coOccursWith ent:DRCongo .
+ent:LFP kgmm:coOccursWith ent:NMC .
+
+### assertion dengan bukti
+
+kgr:asrt_CATL_investsIn_CMOC a kgmm:Assertion ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:assertPredicate kgmm:investsIn ;
+    kgmm:assertObject ent:CMOC ;
+    kgmm:evidence kgr:BSET2024_p64_T1 .
+
+kgr:asrt_ExportBan_affects_Cobalt a kgmm:Assertion ;
+    kgmm:assertSubject ent:DRC_CobaltExportBan ;
+    kgmm:assertPredicate kgmm:affects ;
+    kgmm:assertObject ent:Cobalt ;
+    kgmm:evidence kgr:GCMO2026_p156_T1 .

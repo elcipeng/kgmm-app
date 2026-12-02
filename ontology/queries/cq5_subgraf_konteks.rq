@@ -1,0 +1,16 @@
+# cq5, paket konteks untuk llm, semua aset yang memuat entitas pertanyaan plus aset yang dirujuknya
+PREFIX kgmm: <http://example.org/kgmm/ontology#>
+PREFIX ent: <http://example.org/kgmm/entity/>
+SELECT DISTINCT ?asset ?jenis ?isi ?doc ?page WHERE {
+  VALUES ?e { ent:Cobalt ent:CATL }
+  { ?asset (kgmm:mentions|kgmm:depicts) ?e }
+  UNION
+  { ?x (kgmm:mentions|kgmm:depicts) ?e ; (kgmm:refersToFigure|kgmm:refersToTable) ?asset }
+  ?asset a ?jenis ; kgmm:onPage ?p .
+  VALUES ?jenis { kgmm:TextChunk kgmm:Table kgmm:TableRow kgmm:Chart kgmm:Diagram kgmm:Image }
+  ?p kgmm:pageNumber ?page ; kgmm:pageOf/kgmm:docId ?doc .
+  OPTIONAL { ?asset kgmm:textContent ?t }
+  OPTIONAL { ?asset kgmm:caption ?c }
+  BIND(COALESCE(?t, ?c) AS ?isi)
+}
+ORDER BY ?doc ?page

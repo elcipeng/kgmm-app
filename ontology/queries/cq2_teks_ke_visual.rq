@@ -1,0 +1,10 @@
+# cq2, teks yang merujuk tabel atau gambar beserta cara tautannya
+PREFIX kgmm: <http://example.org/kgmm/ontology#>
+SELECT ?chunk ?target ?jenis ?metode WHERE {
+  ?chunk (kgmm:refersToFigure|kgmm:refersToTable) ?target .
+  ?target a ?jenis .
+  FILTER(?jenis IN (kgmm:Table, kgmm:Chart, kgmm:Diagram, kgmm:Image))
+  OPTIONAL {
+    ?l kgmm:linkSource ?chunk ; kgmm:linkTarget ?target ; kgmm:linkMethod ?metode .
+  }
+}

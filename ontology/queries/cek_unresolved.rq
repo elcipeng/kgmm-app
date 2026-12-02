@@ -1,0 +1,6 @@
+# rujukan yang tidak punya target, untuk dicek manual
+PREFIX kgmm: <http://example.org/kgmm/ontology#>
+SELECT ?chunk ?rujukan ?doc ?page WHERE {
+  ?chunk kgmm:unresolvedReference ?rujukan ; kgmm:onPage ?p .
+  ?p kgmm:pageNumber ?page ; kgmm:pageOf/kgmm:docId ?doc .
+}

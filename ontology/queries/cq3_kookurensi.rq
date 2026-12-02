@@ -1,0 +1,9 @@
+# cq3, entitas yang muncul bersama entitas tertentu, di teks maupun visual
+PREFIX kgmm: <http://example.org/kgmm/ontology#>
+PREFIX ent: <http://example.org/kgmm/entity/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?lain ?label WHERE {
+  ent:CATL (kgmm:coOccursWith|^kgmm:coOccursWith) ?lain .
+  FILTER(STRSTARTS(STR(?lain), STR(ent:)))
+  ?lain rdfs:label ?label .
+}

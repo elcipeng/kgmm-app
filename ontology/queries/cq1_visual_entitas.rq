@@ -1,0 +1,17 @@
+# cq1, elemen visual yang menggambarkan atau dijelaskan terkait entitas tertentu
+PREFIX kgmm: <http://example.org/kgmm/ontology#>
+PREFIX ent: <http://example.org/kgmm/entity/>
+SELECT DISTINCT ?asset ?caption ?doc ?page ?via WHERE {
+  {
+    ?asset kgmm:depicts ent:LFP .
+    BIND("depicts" AS ?via)
+  } UNION {
+    ?chunk kgmm:mentions ent:LFP ; kgmm:explains ?asset .
+    ?asset a ?tv . VALUES ?tv { kgmm:Chart kgmm:Diagram kgmm:Image }
+    BIND("explains" AS ?via)
+  }
+  ?asset kgmm:onPage ?p .
+  ?p kgmm:pageNumber ?page ; kgmm:pageOf/kgmm:docId ?doc .
+  OPTIONAL { ?asset kgmm:caption ?caption }
+}
+ORDER BY ?doc ?page

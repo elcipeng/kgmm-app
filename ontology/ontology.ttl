@@ -1,0 +1,402 @@
+@prefix kgmm: <http://example.org/kgmm/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# namespace masih placeholder, final ikut CONTRACT.md
+
+<http://example.org/kgmm/ontology>
+    a owl:Ontology ;
+    rdfs:label "KG for Multimodal RAG Ontology"@en ;
+    dcterms:title "Ontologi Multimodal GraphRAG, rantai pasok baterai kendaraan listrik"@id ;
+    dcterms:creator "Kelompok AYDBELDAYTIN" ;
+    dcterms:created "2026-12-01"^^xsd:date ;
+    owl:versionInfo "0.1 draft" .
+
+#################################################################
+# 1. struktur dokumen
+#################################################################
+
+kgmm:Document a owl:Class ;
+    rdfs:label "Document"@en ;
+    rdfs:comment "Satu laporan sumber utuh, misalnya BSET2024. Metadata katalognya ada di catalog.ttl."@id .
+
+kgmm:StructuralSection a owl:Class ;
+    rdfs:label "Structural Section"@en ;
+    rdfs:comment "Bagian struktur dokumen, induk dari bab, subbab, dan halaman."@id .
+
+kgmm:Chapter a owl:Class ;
+    rdfs:subClassOf kgmm:StructuralSection ;
+    rdfs:label "Chapter"@en .
+
+kgmm:Subsection a owl:Class ;
+    rdfs:subClassOf kgmm:StructuralSection ;
+    rdfs:label "Subsection"@en .
+
+kgmm:Page a owl:Class ;
+    rdfs:subClassOf kgmm:StructuralSection ;
+    rdfs:label "Page"@en ;
+    rdfs:comment "Halaman PDF. Nomor yang dipakai selalu nomor halaman PDF, bukan nomor tercetak."@id .
+
+#################################################################
+# 2. aset multimodal
+#################################################################
+
+kgmm:MultimodalAsset a owl:Class ;
+    rdfs:label "Multimodal Asset"@en ;
+    rdfs:comment "Unit konten yang bisa disitasi, yaitu potongan teks, tabel, atau elemen visual."@id .
+
+kgmm:TextChunk a owl:Class ;
+    rdfs:subClassOf kgmm:MultimodalAsset ;
+    rdfs:label "Text Chunk"@en ;
+    rdfs:comment "Potongan narasi, biasanya satu paragraf."@id .
+
+kgmm:Table a owl:Class ;
+    rdfs:subClassOf kgmm:MultimodalAsset ;
+    rdfs:label "Table"@en .
+
+kgmm:TableRow a owl:Class ;
+    rdfs:label "Table Row"@en ;
+    rdfs:comment "Satu baris tabel. Dipakai supaya sitasi bisa sampai level baris."@id .
+
+kgmm:VisualAsset a owl:Class ;
+    rdfs:subClassOf kgmm:MultimodalAsset ;
+    rdfs:label "Visual Asset"@en ;
+    rdfs:comment "Elemen visual hasil potongan render halaman."@id .
+
+kgmm:Chart a owl:Class ;
+    rdfs:subClassOf kgmm:VisualAsset ;
+    rdfs:label "Chart"@en ;
+    rdfs:comment "Grafik data seperti bar, line, atau pie."@id .
+
+kgmm:Diagram a owl:Class ;
+    rdfs:subClassOf kgmm:VisualAsset ;
+    rdfs:label "Diagram"@en ;
+    rdfs:comment "Ilustrasi alur, struktur, atau skema, misalnya rantai pasok."@id .
+
+kgmm:Image a owl:Class ;
+    rdfs:subClassOf kgmm:VisualAsset ;
+    rdfs:label "Image"@en ;
+    rdfs:comment "Gambar non-data seperti peta atau ilustrasi lain."@id .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( kgmm:TextChunk kgmm:Table kgmm:VisualAsset ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( kgmm:Chart kgmm:Diagram kgmm:Image ) .
+
+#################################################################
+# 3. tautan visual-tekstual (direifikasi)
+#################################################################
+
+kgmm:VisualTextualLink a owl:Class ;
+    rdfs:label "Visual-Textual Link"@en ;
+    rdfs:comment "Node yang mencatat satu tautan teks ke tabel atau visual beserta cara tautan itu ditemukan. Edge langsungnya tetap ditulis lewat refersToFigure atau refersToTable supaya query sederhana."@id .
+
+kgmm:LinkMethod a owl:Class ;
+    rdfs:label "Link Method"@en ;
+    owl:oneOf ( kgmm:ExplicitReference kgmm:LayoutProximity kgmm:CaptionMatch kgmm:ManualLink ) .
+
+kgmm:ExplicitReference a owl:NamedIndividual , kgmm:LinkMethod ;
+    rdfs:label "explicit reference"@en ;
+    rdfs:comment "Narasi menyebut nomor secara eksplisit, misalnya Figure 1.6."@id .
+
+kgmm:LayoutProximity a owl:NamedIndividual , kgmm:LinkMethod ;
+    rdfs:label "layout proximity"@en ;
+    rdfs:comment "Teks dan visual hanya berdekatan di halaman yang sama."@id .
+
+kgmm:CaptionMatch a owl:NamedIndividual , kgmm:LinkMethod ;
+    rdfs:label "caption match"@en ;
+    rdfs:comment "Isi teks cocok dengan judul atau caption visual, dipakai untuk grafik tanpa nomor."@id .
+
+kgmm:ManualLink a owl:NamedIndividual , kgmm:LinkMethod ;
+    rdfs:label "manual"@en .
+
+kgmm:ExtractionMethod a owl:Class ;
+    rdfs:label "Extraction Method"@en ;
+    owl:oneOf ( kgmm:TextParser kgmm:LayoutModel kgmm:VLM kgmm:LLM kgmm:Manual ) .
+
+kgmm:TextParser a owl:NamedIndividual , kgmm:ExtractionMethod ; rdfs:label "text parser"@en .
+kgmm:LayoutModel a owl:NamedIndividual , kgmm:ExtractionMethod ; rdfs:label "layout detection model"@en .
+kgmm:VLM a owl:NamedIndividual , kgmm:ExtractionMethod ; rdfs:label "vision language model"@en .
+kgmm:LLM a owl:NamedIndividual , kgmm:ExtractionMethod ; rdfs:label "large language model"@en .
+kgmm:Manual a owl:NamedIndividual , kgmm:ExtractionMethod ; rdfs:label "manual"@en .
+
+#################################################################
+# 4. entitas domain
+#################################################################
+
+kgmm:DomainEntity a owl:Class ;
+    rdfs:label "Domain Entity"@en ;
+    rdfs:comment "Entitas dunia nyata yang disebut di teks atau terlihat di visual."@id .
+
+kgmm:Organization a owl:Class ; rdfs:subClassOf kgmm:DomainEntity ; rdfs:label "Organization"@en .
+kgmm:Company a owl:Class ; rdfs:subClassOf kgmm:Organization ; rdfs:label "Company"@en .
+
+kgmm:GeographicArea a owl:Class ; rdfs:subClassOf kgmm:DomainEntity ; rdfs:label "Geographic Area"@en .
+kgmm:Country a owl:Class ; rdfs:subClassOf kgmm:GeographicArea ; rdfs:label "Country"@en .
+kgmm:Region a owl:Class ; rdfs:subClassOf kgmm:GeographicArea ; rdfs:label "Region"@en ;
+    rdfs:comment "Kawasan atau gabungan negara, misalnya European Union atau Southeast Asia."@id .
+
+kgmm:Mineral a owl:Class ; rdfs:subClassOf kgmm:DomainEntity ; rdfs:label "Mineral"@en .
+
+kgmm:BatteryTechnology a owl:Class ; rdfs:subClassOf kgmm:DomainEntity ; rdfs:label "Battery Technology"@en ;
+    rdfs:comment "Keluarga teknologi baterai, misalnya lithium-ion atau sodium-ion."@id .
+
+kgmm:BatteryChemistry a owl:Class ; rdfs:subClassOf kgmm:DomainEntity ; rdfs:label "Battery Chemistry"@en ;
+    rdfs:comment "Kimia katoda spesifik, misalnya LFP, NMC, NCA."@id .
+
+kgmm:VehicleType a owl:Class ; rdfs:subClassOf kgmm:DomainEntity ; rdfs:label "Vehicle Type"@en .
+
+kgmm:Process a owl:Class ; rdfs:subClassOf kgmm:DomainEntity ; rdfs:label "Process"@en ;
+    rdfs:comment "Tahap rantai pasok, misalnya mining, refining, recycling."@id .
+
+kgmm:Policy a owl:Class ; rdfs:subClassOf kgmm:DomainEntity ; rdfs:label "Policy"@en ;
+    rdfs:comment "Kebijakan atau regulasi, misalnya larangan ekspor atau insentif pajak EV."@id .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( kgmm:Organization kgmm:GeographicArea kgmm:Mineral kgmm:BatteryTechnology
+                  kgmm:BatteryChemistry kgmm:VehicleType kgmm:Process kgmm:Policy ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( kgmm:Document kgmm:StructuralSection kgmm:MultimodalAsset kgmm:TableRow
+                  kgmm:VisualTextualLink kgmm:DomainEntity kgmm:Assertion ) .
+
+#################################################################
+# 5. assertion, fakta antar entitas beserta buktinya
+#################################################################
+
+kgmm:Assertion a owl:Class ;
+    rdfs:label "Assertion"@en ;
+    rdfs:comment "Fakta domain yang disertai bukti, misalnya CATL investsIn CMOC dengan bukti TextChunk halaman 64. Edge langsung antar entitas tetap ditulis, node ini menyimpan sumbernya."@id .
+
+#################################################################
+# 6. object property struktur
+#################################################################
+
+kgmm:contains a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:label "contains"@en ;
+    owl:inverseOf kgmm:isContainedIn ;
+    rdfs:comment "CONTAINS. Transitif, jadi Document contains Chapter contains TextChunk berarti Document contains TextChunk."@id .
+
+kgmm:isContainedIn a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:label "is contained in"@en .
+
+kgmm:onPage a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "on page"@en ;
+    rdfs:domain kgmm:MultimodalAsset ;
+    rdfs:range kgmm:Page ;
+    rdfs:comment "Halaman tempat aset berada. Satu aset diasumsikan berada di satu halaman."@id .
+
+kgmm:pageOf a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "page of"@en ;
+    rdfs:domain kgmm:Page ;
+    rdfs:range kgmm:Document .
+
+kgmm:fromDocument a owl:ObjectProperty ;
+    rdfs:label "from document"@en ;
+    rdfs:range kgmm:Document ;
+    owl:propertyChainAxiom ( kgmm:onPage kgmm:pageOf ) ;
+    rdfs:comment "Diturunkan otomatis oleh reasoner dari onPage lalu pageOf."@id .
+
+kgmm:hasRow a owl:ObjectProperty ;
+    rdfs:label "has row"@en ;
+    rdfs:domain kgmm:Table ;
+    rdfs:range kgmm:TableRow ;
+    owl:inverseOf kgmm:rowOf .
+
+kgmm:rowOf a owl:ObjectProperty ; rdfs:label "row of"@en .
+
+kgmm:nextChunk a owl:ObjectProperty ;
+    rdfs:label "next chunk"@en ;
+    rdfs:domain kgmm:TextChunk ;
+    rdfs:range kgmm:TextChunk ;
+    rdfs:comment "Urutan baca, berguna untuk mengambil paragraf tetangga sebagai konteks."@id .
+
+#################################################################
+# 7. object property lintas modalitas
+#################################################################
+
+kgmm:refersTo a owl:ObjectProperty ;
+    rdfs:label "refers to"@en ;
+    rdfs:domain kgmm:TextChunk ;
+    rdfs:range kgmm:MultimodalAsset .
+
+kgmm:refersToFigure a owl:ObjectProperty ;
+    rdfs:subPropertyOf kgmm:refersTo ;
+    rdfs:label "refers to figure"@en ;
+    rdfs:range kgmm:VisualAsset ;
+    rdfs:comment "REFERS_TO_FIGURE."@id .
+
+kgmm:refersToTable a owl:ObjectProperty ;
+    rdfs:subPropertyOf kgmm:refersTo ;
+    rdfs:label "refers to table"@en ;
+    rdfs:range kgmm:Table ;
+    rdfs:comment "REFERS_TO_TABLE."@id .
+
+kgmm:explains a owl:ObjectProperty ;
+    rdfs:label "explains"@en ;
+    rdfs:domain kgmm:TextChunk ;
+    rdfs:range kgmm:MultimodalAsset ;
+    owl:inverseOf kgmm:isExplainedBy ;
+    rdfs:comment "EXPLAINS. Narasi yang membahas isi tabel atau visual. Bisa ada walau tanpa rujukan nomor."@id .
+
+kgmm:isExplainedBy a owl:ObjectProperty ; rdfs:label "is explained by"@en .
+
+kgmm:linkSource a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain kgmm:VisualTextualLink ; rdfs:range kgmm:TextChunk ; rdfs:label "link source"@en .
+
+kgmm:linkTarget a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain kgmm:VisualTextualLink ; rdfs:range kgmm:MultimodalAsset ; rdfs:label "link target"@en .
+
+kgmm:linkMethod a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain kgmm:VisualTextualLink ; rdfs:range kgmm:LinkMethod ; rdfs:label "link method"@en .
+
+kgmm:extractedBy a owl:ObjectProperty ;
+    rdfs:range kgmm:ExtractionMethod ; rdfs:label "extracted by"@en .
+
+#################################################################
+# 8. object property aset ke entitas
+#################################################################
+
+kgmm:hasEntity a owl:ObjectProperty ;
+    rdfs:label "has entity"@en ;
+    rdfs:range kgmm:DomainEntity ;
+    rdfs:comment "Induk umum, aset apa pun yang memuat entitas."@id .
+
+kgmm:mentions a owl:ObjectProperty ;
+    rdfs:subPropertyOf kgmm:hasEntity ;
+    rdfs:label "mentions"@en ;
+    rdfs:comment "Entitas disebut secara tekstual di TextChunk, Table, atau TableRow."@id .
+
+kgmm:depicts a owl:ObjectProperty ;
+    rdfs:subPropertyOf kgmm:hasEntity ;
+    rdfs:label "depicts"@en ;
+    rdfs:domain kgmm:VisualAsset ;
+    rdfs:comment "DEPICTS. Entitas tampil di visual, misalnya sebagai label legenda atau sumbu."@id .
+
+kgmm:containsEntity a owl:ObjectProperty ;
+    rdfs:label "contains entity"@en ;
+    rdfs:range kgmm:DomainEntity ;
+    owl:propertyChainAxiom ( kgmm:contains kgmm:hasEntity ) ;
+    rdfs:comment "Diturunkan reasoner untuk Document maupun Section, dipakai mencari entitas yang muncul di banyak dokumen (CQ4)."@id .
+
+kgmm:coOccursWith a owl:ObjectProperty , owl:SymmetricProperty , owl:IrreflexiveProperty ;
+    rdfs:label "co-occurs with"@en ;
+    rdfs:domain kgmm:DomainEntity ;
+    rdfs:range kgmm:DomainEntity ;
+    rdfs:comment "CO_OCCURS_WITH. Dua entitas muncul di aset yang sama. Simetris."@id .
+
+#################################################################
+# 9. object property domain
+#################################################################
+
+kgmm:investsIn a owl:ObjectProperty ;
+    rdfs:domain kgmm:Organization ; rdfs:range kgmm:Organization ; rdfs:label "invests in"@en .
+
+kgmm:operatesIn a owl:ObjectProperty ;
+    rdfs:domain kgmm:Organization ; rdfs:range kgmm:GeographicArea ; rdfs:label "operates in"@en .
+
+kgmm:locatedIn a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:domain kgmm:GeographicArea ; rdfs:range kgmm:GeographicArea ; rdfs:label "located in"@en ;
+    rdfs:comment "Misalnya Indonesia locatedIn Southeast Asia."@id .
+
+kgmm:producesMineral a owl:ObjectProperty ;
+    rdfs:range kgmm:Mineral ; rdfs:label "produces mineral"@en ;
+    rdfs:comment "Negara atau perusahaan yang menambang atau memurnikan mineral."@id .
+
+kgmm:requiresMineral a owl:ObjectProperty ;
+    rdfs:domain kgmm:BatteryChemistry ; rdfs:range kgmm:Mineral ; rdfs:label "requires mineral"@en .
+
+kgmm:isChemistryOf a owl:ObjectProperty ;
+    rdfs:domain kgmm:BatteryChemistry ; rdfs:range kgmm:BatteryTechnology ; rdfs:label "is chemistry of"@en ;
+    rdfs:comment "Misalnya LFP isChemistryOf LithiumIon."@id .
+
+kgmm:producesChemistry a owl:ObjectProperty ;
+    rdfs:domain kgmm:Company ; rdfs:range kgmm:BatteryChemistry ; rdfs:label "produces chemistry"@en .
+
+kgmm:enactedBy a owl:ObjectProperty ;
+    rdfs:domain kgmm:Policy ; rdfs:range kgmm:GeographicArea ; rdfs:label "enacted by"@en .
+
+kgmm:affects a owl:ObjectProperty ;
+    rdfs:domain kgmm:Policy ; rdfs:range kgmm:DomainEntity ; rdfs:label "affects"@en .
+
+kgmm:assertSubject a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain kgmm:Assertion ; rdfs:range kgmm:DomainEntity ; rdfs:label "assertion subject"@en .
+
+kgmm:assertPredicate a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain kgmm:Assertion ; rdfs:range rdf:Property ; rdfs:label "assertion predicate"@en .
+
+kgmm:assertObject a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain kgmm:Assertion ; rdfs:range kgmm:DomainEntity ; rdfs:label "assertion object"@en .
+
+kgmm:evidence a owl:ObjectProperty ;
+    rdfs:domain kgmm:Assertion ; rdfs:range kgmm:MultimodalAsset ; rdfs:label "evidence"@en .
+
+#################################################################
+# 10. data property
+#################################################################
+
+kgmm:docId a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain kgmm:Document ; rdfs:range xsd:string ; rdfs:label "document id"@en .
+
+kgmm:catalogRecord a owl:ObjectProperty ;
+    rdfs:domain kgmm:Document ; rdfs:range dcat:Dataset ; rdfs:label "catalog record"@en ;
+    rdfs:comment "Tautan ke entri metadata di catalog.ttl."@id .
+
+kgmm:pageNumber a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain kgmm:Page ; rdfs:range xsd:positiveInteger ; rdfs:label "page number"@en .
+
+kgmm:sectionNumber a owl:DatatypeProperty ;
+    rdfs:range xsd:string ; rdfs:label "section number"@en .
+
+kgmm:title a owl:DatatypeProperty ;
+    rdfs:range xsd:string ; rdfs:label "title"@en .
+
+kgmm:assetNumber a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain kgmm:MultimodalAsset ; rdfs:range xsd:string ; rdfs:label "asset number"@en ;
+    rdfs:comment "Nomor tercetak seperti 1.6. Kosong untuk aset tanpa nomor."@id .
+
+kgmm:isNumbered a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain kgmm:MultimodalAsset ; rdfs:range xsd:boolean ; rdfs:label "is numbered"@en .
+
+kgmm:caption a owl:DatatypeProperty ;
+    rdfs:domain kgmm:MultimodalAsset ; rdfs:range xsd:string ; rdfs:label "caption"@en ;
+    rdfs:comment "Caption asli dari dokumen."@id .
+
+kgmm:textContent a owl:DatatypeProperty ;
+    rdfs:range xsd:string ; rdfs:label "text content"@en ;
+    rdfs:comment "Teks bersih dari TextChunk atau TableRow, setelah normalisasi."@id .
+
+kgmm:generatedDescription a owl:DatatypeProperty ;
+    rdfs:domain kgmm:VisualAsset ; rdfs:range xsd:string ; rdfs:label "generated description"@en ;
+    rdfs:comment "Deskripsi hasil VLM. Dipisah dari caption asli supaya sumbernya jelas."@id .
+
+kgmm:legendLabel a owl:DatatypeProperty ;
+    rdfs:domain kgmm:VisualAsset ; rdfs:range xsd:string ; rdfs:label "legend label"@en .
+
+kgmm:bbox a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain kgmm:MultimodalAsset ; rdfs:range xsd:string ; rdfs:label "bounding box"@en ;
+    rdfs:comment "Koordinat x0,y0,x1,y1 dalam poin PDF, untuk menyorot bukti di UI."@id .
+
+kgmm:imagePath a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain kgmm:VisualAsset ; rdfs:range xsd:string ; rdfs:label "image path"@en .
+
+kgmm:readingOrder a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:range xsd:nonNegativeInteger ; rdfs:label "reading order"@en .
+
+kgmm:confidence a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:range xsd:decimal ; rdfs:label "confidence"@en ;
+    rdfs:comment "Nilai 0 sampai 1 untuk hasil otomatis."@id .
+
+kgmm:unresolvedReference a owl:DatatypeProperty ;
+    rdfs:domain kgmm:TextChunk ; rdfs:range xsd:string ; rdfs:label "unresolved reference"@en ;
+    rdfs:comment "Rujukan di narasi yang targetnya tidak ditemukan, misalnya Table 2.1 di GEVO2026 hlm. 209. Dicatat, bukan ditebak."@id .
+
+kgmm:quote a owl:DatatypeProperty ;
+    rdfs:domain kgmm:Assertion ; rdfs:range xsd:string ; rdfs:label "quote"@en ;
+    rdfs:comment "Kalimat pendek dari sumber yang mendukung assertion."@id .

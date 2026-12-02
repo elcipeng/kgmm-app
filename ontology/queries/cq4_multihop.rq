@@ -1,0 +1,13 @@
+# cq4, jalur multi-hop lintas dokumen, catl ke kebijakan yang memengaruhi mineral perusahaan yang diinvestasikannya
+PREFIX kgmm: <http://example.org/kgmm/ontology#>
+PREFIX ent: <http://example.org/kgmm/entity/>
+SELECT DISTINCT ?target ?negara ?kebijakan ?mineral ?docBukti1 ?docBukti2 WHERE {
+  ent:CATL kgmm:investsIn ?target .
+  ?target kgmm:operatesIn ?negara ; kgmm:producesMineral ?mineral .
+  ?kebijakan kgmm:enactedBy ?negara ; kgmm:affects ?mineral .
+  FILTER(STRSTARTS(STR(?negara), STR(ent:)) && STRSTARTS(STR(?mineral), STR(ent:)) && STRSTARTS(STR(?target), STR(ent:)))
+  ?a1 kgmm:assertSubject ent:CATL ; kgmm:assertObject ?target ;
+      kgmm:evidence/kgmm:onPage/kgmm:pageOf/kgmm:docId ?docBukti1 .
+  ?a2 kgmm:assertSubject ?kebijakan ; kgmm:assertObject ?mineral ;
+      kgmm:evidence/kgmm:onPage/kgmm:pageOf/kgmm:docId ?docBukti2 .
+}

@@ -1,0 +1,93 @@
+# KGMM, Multimodal GraphRAG untuk Rantai Pasok Baterai EV
+
+Proyek Knowledge Graph kelompok AYDBELDAYTIN. Website tanya jawab multimodal yang menjawab pertanyaan dari teks, tabel, dan grafik laporan IEA, lengkap dengan sitasi sampai halaman dan elemen sumbernya.
+
+## Stack
+
+| Bagian | Teknologi |
+|---|---|
+| Triplestore | Apache Jena Fuseki (Docker) atau rdflib in-memory untuk dev |
+| Backend | Python 3.11+, FastAPI |
+| Frontend | Next.js 15, React 19, TypeScript |
+| Ontologi | OWL, file `ontology/ontology.ttl` |
+
+## Menjalankan
+
+Backend, mode memory (tanpa Docker, cukup untuk dev harian)
+
+```bash
+cp .env.example .env
+cd backend
+python -m venv .venv
+.venv\Scripts\activate        # windows
+pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+```
+
+Cek `http://localhost:8000/api/health`, harus muncul jumlah triple. Dokumentasi API ada di `http://localhost:8000/docs`.
+
+Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Buka `http://localhost:3000`.
+
+Mode Fuseki (dipakai untuk integrasi dan demo)
+
+```bash
+docker compose up -d
+python scripts/load_fuseki.py
+```
+
+Lalu ubah `STORE_MODE=fuseki` di `.env` dan restart backend. UI Fuseki ada di `http://localhost:3030`.
+
+## Struktur dan kepemilikan folder
+
+```
+ontology/                 ontologi + query cq          (Justin, ubah lewat kesepakatan)
+data/                     satu file .ttl per pemilik   (lihat data/README.md)
+scripts/                  cek data, load ke fuseki     (Justin)
+backend/app/core/         config, store, format respons (shared, ubah lewat kesepakatan)
+backend/app/features/
+  sparql/                 Justin
+  entity/                 Belva
+  search/                 Aydin
+  qa/                     Abid
+frontend/app/
+  sparql/                 Justin
+  entity/[id]/            Belva
+  search/                 Aydin
+  page.tsx (tanya jawab)  Abid
+frontend/components/, lib/, layout.tsx, globals.css   shared
+```
+
+## Aturan singkat
+
+1. Kerjakan hanya folder milik sendiri. Folder shared dan `ontology/` diubah lewat kesepakatan grup.
+2. Semua query ke triplestore lewat `app.core.store` (`select` atau `rows`), jangan bikin koneksi sendiri.
+3. Semua endpoint di bawah `/api/{fitur}` dan mengembalikan `{"ok": true, "data": ...}` atau `{"ok": false, "error": ...}`.
+4. Frontend memanggil backend lewat `lib/api.ts`.
+5. Sebelum PR, jalankan `python scripts/check_data.py` (data) dan `npm run build` (frontend).
+6. Satu branch per fitur, merge ke `main` lewat PR yang direview minimal satu anggota lain.
+7. Dependency baru diinfokan ke grup dulu.
+
+Aturan lengkap (prefix, pola URI, format API) ada di `CONTRACT.md`.
+
+## Endpoint
+
+| Method | Path | Status |
+|---|---|---|
+| GET | `/api/health` | Jalan |
+| POST | `/api/admin/reload` | Jalan, muat ulang data mode memory |
+| POST | `/api/sparql` | Jalan, query baca saja |
+| GET | `/api/search?q=` | Belum (501) |
+| GET | `/api/entity/{id}` | Belum (501) |
+| POST | `/api/qa` | Belum (501) |
+
+## Sumber data
+
+IEA (2024), Batteries and Secure Energy Transitions. IEA (2026), Global EV Outlook 2026. IEA (2026), Global Critical Minerals Outlook 2026. Semua berlisensi CC BY 4.0. This is a work derived by AYDBELDAYTIN from IEA material and AYDBELDAYTIN is solely liable and responsible for this derived work. The derived work is not endorsed by the IEA or its Member countries in any manner.
