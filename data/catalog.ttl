@@ -1,0 +1,72 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+# PLACEHOLDER namespace: replace with the one agreed in CONTRACT.md
+@prefix ex: <http://example.org/kgmm/corpus/> .
+
+ex:catalog a dcat:Catalog ;
+    dcterms:title "Corpus: EV battery supply chain (IEA reports)"@en ;
+    dcterms:description "Internal raw data for the Multimodal GraphRAG project: selected pages of three IEA reports containing text, tables and figures."@en ;
+    dcterms:created "2026-11-30"^^xsd:date ;
+    dcat:dataset ex:BSET2024 , ex:GEVO2026 , ex:GCMO2026 .
+
+wd:Q826700 a foaf:Organization ; foaf:name "International Energy Agency"@en .
+ex:BSET2024 a dcat:Dataset ;
+    dcterms:identifier "BSET2024" ;
+    dcterms:title "Batteries and Secure Energy Transitions"@en ;
+    dcterms:description "Anchor: numbered figures and tables referenced in the narrative; battery supply chain"@en ;
+    dcterms:publisher wd:Q826700 ;
+    dcterms:creator wd:Q826700 ;
+    dcterms:issued "2024-04-25"^^xsd:date ;
+    dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:bibliographicCitation "IEA (2024), Batteries and Secure Energy Transitions, IEA, Paris https://www.iea.org/reports/batteries-and-secure-energy-transitions, Licence: CC BY 4.0" ;
+    dcterms:temporal [ a dcterms:PeriodOfTime ; dcat:startDate "2010"^^xsd:gYear ; dcat:endDate "2050"^^xsd:gYear ] ;
+    dcterms:spatial wd:Q2 ;
+    dcat:theme [ dcterms:title "Battery demand and supply chain"@en ] ;
+    dcat:keyword "battery"@en , "electric vehicle"@en , "critical minerals"@en ;
+    dcat:landingPage <https://www.iea.org/reports/batteries-and-secure-energy-transitions> ;
+    dcat:distribution [ a dcat:Distribution ;
+        dcterms:format <https://www.iana.org/assignments/media-types/application/pdf> ;
+        dcterms:identifier "sha256:04C824A8F0866C816FD8D7DE01A2690E0737F4369244D2CB3572D5F424BA090E" ;
+        dcterms:extent "159 pages; selected PDF pages 22-31,47-52,57-65,73-85,112-120" ] .
+ex:GEVO2026 a dcat:Dataset ;
+    dcterms:identifier "GEVO2026" ;
+    dcterms:title "Global EV Outlook 2026"@en ;
+    dcterms:description "Downstream: EV batteries, manufacturers, Southeast Asia policy table, recycling"@en ;
+    dcterms:publisher wd:Q826700 ;
+    dcterms:creator wd:Q826700 ;
+    dcterms:issued "2026-05-20"^^xsd:date ;
+    dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:bibliographicCitation "IEA (2026), Global EV Outlook 2026, IEA, Paris https://www.iea.org/reports/global-ev-outlook-2026, Licence: CC BY 4.0" ;
+    dcterms:temporal [ a dcterms:PeriodOfTime ; dcat:startDate "2015"^^xsd:gYear ; dcat:endDate "2035"^^xsd:gYear ] ;
+    dcterms:spatial wd:Q2 ;
+    dcat:theme [ dcterms:title "Electric vehicles and batteries"@en ] ;
+    dcat:keyword "battery"@en , "electric vehicle"@en , "critical minerals"@en ;
+    dcat:landingPage <https://www.iea.org/reports/global-ev-outlook-2026> ;
+    dcat:distribution [ a dcat:Distribution ;
+        dcterms:format <https://www.iana.org/assignments/media-types/application/pdf> ;
+        dcterms:identifier "sha256:7F0E1575FA3679FE195C24B6ADFD036C28AC90F7D0680EF127D62B4F481E8300" ;
+        dcterms:extent "295 pages; selected PDF pages 92-102,143-150,209-210,220-226" ] .
+ex:GCMO2026 a dcat:Dataset ;
+    dcterms:identifier "GCMO2026" ;
+    dcterms:title "Global Critical Minerals Outlook 2026"@en ;
+    dcterms:description "Upstream: lithium, nickel, cobalt, graphite markets; unnumbered charts"@en ;
+    dcterms:publisher wd:Q826700 ;
+    dcterms:creator wd:Q826700 ;
+    dcterms:issued "2026-07-16"^^xsd:date ;
+    dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:bibliographicCitation "IEA (2026), Global Critical Minerals Outlook 2026, IEA, Paris https://www.iea.org/reports/global-critical-minerals-outlook-2026, Licence: CC BY 4.0" ;
+    dcterms:temporal [ a dcterms:PeriodOfTime ; dcat:startDate "2010"^^xsd:gYear ; dcat:endDate "2040"^^xsd:gYear ] ;
+    dcterms:spatial wd:Q2 ;
+    dcat:theme [ dcterms:title "Critical minerals"@en ] ;
+    dcat:keyword "battery"@en , "electric vehicle"@en , "critical minerals"@en ;
+    dcat:landingPage <https://www.iea.org/reports/global-critical-minerals-outlook-2026> ;
+    dcat:distribution [ a dcat:Distribution ;
+        dcterms:format <https://www.iana.org/assignments/media-types/application/pdf> ;
+        dcterms:identifier "sha256:722C7333E2100B2404F9FB9B25F693EC1670A6CBD54961A0EE45541CECC43DB0" ;
+        dcterms:extent "372 pages; selected PDF pages 20-23,58-64,138-173" ] .

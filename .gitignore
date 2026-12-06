@@ -9,3 +9,4 @@ out/
 assets/
 *.log
 .DS_Store
+corpus/pdf/
