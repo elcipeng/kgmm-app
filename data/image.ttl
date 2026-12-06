@@ -1,0 +1,2034 @@
+@prefix ent: <http://example.org/kgmm/entity/> .
+@prefix kgmm: <http://example.org/kgmm/ontology#> .
+@prefix kgr: <http://example.org/kgmm/resource/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kgr:BSET2024 kgmm:contains kgr:BSET2024_FIGURE_1.17,
+        kgr:BSET2024_FIGURE_1.18,
+        kgr:BSET2024_FIGURE_1.19,
+        kgr:BSET2024_FIGURE_1.2,
+        kgr:BSET2024_FIGURE_1.20,
+        kgr:BSET2024_FIGURE_1.21,
+        kgr:BSET2024_FIGURE_1.22,
+        kgr:BSET2024_FIGURE_1.23,
+        kgr:BSET2024_FIGURE_1.24,
+        kgr:BSET2024_FIGURE_1.3,
+        kgr:BSET2024_FIGURE_1.4,
+        kgr:BSET2024_FIGURE_1.5,
+        kgr:BSET2024_FIGURE_1.6,
+        kgr:BSET2024_FIGURE_1.7,
+        kgr:BSET2024_FIGURE_2.10,
+        kgr:BSET2024_FIGURE_2.11,
+        kgr:BSET2024_FIGURE_2.12,
+        kgr:BSET2024_FIGURE_2.13,
+        kgr:BSET2024_FIGURE_2.31,
+        kgr:BSET2024_FIGURE_2.32,
+        kgr:BSET2024_FIGURE_2.33,
+        kgr:BSET2024_FIGURE_2.34,
+        kgr:BSET2024_FIGURE_2.5,
+        kgr:BSET2024_FIGURE_2.6,
+        kgr:BSET2024_FIGURE_2.7,
+        kgr:BSET2024_FIGURE_2.8,
+        kgr:BSET2024_FIGURE_2.9 .
+
+kgr:GCMO2026 kgmm:contains kgr:GCMO2026_p139_C1,
+        kgr:GCMO2026_p140_C1,
+        kgr:GCMO2026_p141_C1,
+        kgr:GCMO2026_p142_C1,
+        kgr:GCMO2026_p143_C1,
+        kgr:GCMO2026_p144_C1,
+        kgr:GCMO2026_p146_C1,
+        kgr:GCMO2026_p148_C1,
+        kgr:GCMO2026_p149_C1,
+        kgr:GCMO2026_p150_C1,
+        kgr:GCMO2026_p151_C1,
+        kgr:GCMO2026_p152_C1,
+        kgr:GCMO2026_p153_C1,
+        kgr:GCMO2026_p154_C1,
+        kgr:GCMO2026_p156_C1,
+        kgr:GCMO2026_p157_C1,
+        kgr:GCMO2026_p159_C1,
+        kgr:GCMO2026_p161_C1,
+        kgr:GCMO2026_p164_C1,
+        kgr:GCMO2026_p165_C1,
+        kgr:GCMO2026_p167_C1,
+        kgr:GCMO2026_p168_C1,
+        kgr:GCMO2026_p169_C1,
+        kgr:GCMO2026_p170_C1,
+        kgr:GCMO2026_p171_C1,
+        kgr:GCMO2026_p21_C1,
+        kgr:GCMO2026_p22_C1,
+        kgr:GCMO2026_p23_C1,
+        kgr:GCMO2026_p59_C1,
+        kgr:GCMO2026_p62_C1,
+        kgr:GCMO2026_p63_C1 .
+
+kgr:GEVO2026 kgmm:contains kgr:GEVO2026_FIGURE_5.1,
+        kgr:GEVO2026_FIGURE_5.2,
+        kgr:GEVO2026_FIGURE_5.3,
+        kgr:GEVO2026_FIGURE_5.4,
+        kgr:GEVO2026_FIGURE_5.5,
+        kgr:GEVO2026_FIGURE_5.6,
+        kgr:GEVO2026_FIGURE_5.7,
+        kgr:GEVO2026_FIGURE_5.8,
+        kgr:GEVO2026_FIGURE_7.10,
+        kgr:GEVO2026_FIGURE_7.11,
+        kgr:GEVO2026_FIGURE_7.12,
+        kgr:GEVO2026_FIGURE_7.13,
+        kgr:GEVO2026_FIGURE_7.14,
+        kgr:GEVO2026_FIGURE_7.15,
+        kgr:GEVO2026_FIGURE_7.9,
+        kgr:GEVO2026_FIGURE_9.10,
+        kgr:GEVO2026_FIGURE_9.15,
+        kgr:GEVO2026_FIGURE_9.16,
+        kgr:GEVO2026_FIGURE_9.17,
+        kgr:GEVO2026_FIGURE_9.18 .
+
+kgr:link_BSET2024_p113_T1__BSET2024_FIGURE_2.31 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p113_T1 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_2.31 .
+
+kgr:link_BSET2024_p113_T2__BSET2024_FIGURE_2.32 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p113_T2 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_2.32 .
+
+kgr:link_BSET2024_p116_T3__BSET2024_FIGURE_2.33 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p116_T3 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_2.33 .
+
+kgr:link_BSET2024_p117_T1__BSET2024_FIGURE_2.34 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p117_T1 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_2.34 .
+
+kgr:link_BSET2024_p22_T1__BSET2024_FIGURE_1.3 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p22_T1 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_1.3 .
+
+kgr:link_BSET2024_p23_T1__BSET2024_FIGURE_1.4 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p23_T1 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_1.4 .
+
+kgr:link_BSET2024_p26_T4__BSET2024_FIGURE_1.6 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p26_T4 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_1.6 .
+
+kgr:link_BSET2024_p29_T5__BSET2024_FIGURE_1.7 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p29_T5 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_1.7 .
+
+kgr:link_BSET2024_p57_T1__BSET2024_FIGURE_1.17 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p57_T1 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_1.17 .
+
+kgr:link_BSET2024_p57_T2__BSET2024_FIGURE_1.18 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p57_T2 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_1.18 .
+
+kgr:link_BSET2024_p59_T2__BSET2024_FIGURE_1.19 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p59_T2 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_1.19 .
+
+kgr:link_BSET2024_p60_T2__BSET2024_FIGURE_1.20 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p60_T2 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_1.20 .
+
+kgr:link_BSET2024_p61_T1__BSET2024_FIGURE_1.21 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p61_T1 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_1.21 .
+
+kgr:link_BSET2024_p61_T2__BSET2024_FIGURE_1.22 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p61_T2 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_1.22 .
+
+kgr:link_BSET2024_p63_T3__BSET2024_FIGURE_1.23 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p63_T3 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_1.23 .
+
+kgr:link_BSET2024_p64_T1__BSET2024_FIGURE_1.24 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p64_T1 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_1.24 .
+
+kgr:link_BSET2024_p73_T2__BSET2024_FIGURE_2.5 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p73_T2 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_2.5 .
+
+kgr:link_BSET2024_p74_T1__BSET2024_FIGURE_2.6 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p74_T1 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_2.6 .
+
+kgr:link_BSET2024_p76_T2__BSET2024_FIGURE_2.7 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p76_T2 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_2.7 .
+
+kgr:link_BSET2024_p77_T2__BSET2024_FIGURE_2.8 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p77_T2 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_2.8 .
+
+kgr:link_BSET2024_p78_T1__BSET2024_FIGURE_2.9 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p78_T1 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_2.9 .
+
+kgr:link_BSET2024_p83_T1__BSET2024_FIGURE_2.11 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p83_T1 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_2.11 .
+
+kgr:link_BSET2024_p84_T2__BSET2024_FIGURE_2.12 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p84_T2 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_2.12 .
+
+kgr:link_BSET2024_p85_T2__BSET2024_FIGURE_2.13 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:BSET2024_p85_T2 ;
+    kgmm:linkTarget kgr:BSET2024_FIGURE_2.13 .
+
+kgr:link_GEVO2026_p100_T2__GEVO2026_FIGURE_7.15 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:GEVO2026_p100_T2 ;
+    kgmm:linkTarget kgr:GEVO2026_FIGURE_7.15 .
+
+kgr:link_GEVO2026_p144_T1__GEVO2026_FIGURE_7.9 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:GEVO2026_p144_T1 ;
+    kgmm:linkTarget kgr:GEVO2026_FIGURE_7.9 .
+
+kgr:link_GEVO2026_p150_T3__GEVO2026_FIGURE_5.7 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:GEVO2026_p150_T3 ;
+    kgmm:linkTarget kgr:GEVO2026_FIGURE_5.7 .
+
+kgr:link_GEVO2026_p95_T2__GEVO2026_FIGURE_5.7 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:GEVO2026_p95_T2 ;
+    kgmm:linkTarget kgr:GEVO2026_FIGURE_5.7 .
+
+kgr:link_GEVO2026_p97_T1__GEVO2026_FIGURE_7.15 a kgmm:VisualTextualLink ;
+    kgmm:confidence 1.0 ;
+    kgmm:linkMethod kgmm:ExplicitReference ;
+    kgmm:linkSource kgr:GEVO2026_p97_T1 ;
+    kgmm:linkTarget kgr:GEVO2026_FIGURE_7.15 .
+
+kgr:BSET2024_FIGURE_1.2 a kgmm:Chart ;
+    kgmm:assetNumber "1.2" ;
+    kgmm:bbox "70.87,227.09,524.45,461.27" ;
+    kgmm:caption "Lithium-ion battery pack and cell prices, 2013-2023" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:LithiumIon ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik batang bertumpuk membandingkan harga pack dan sel baterai lithium-ion per tahun; harga umumnya menurun dengan kenaikan sementara pada 2022." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_1.2.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Cell price",
+        "Pack price" ;
+    kgmm:onPage kgr:BSET2024_p22 .
+
+kgr:BSET2024_FIGURE_1.5 a kgmm:Chart ;
+    kgmm:assetNumber "1.5" ;
+    kgmm:bbox "70.87,209.57,524.45,452.99" ;
+    kgmm:caption "Battery capacity per passenger-kilometre of selected electric" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:ElectricVehicle ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik batang membandingkan kapasitas baterai per penumpang-kilometer untuk SUV, mobil, bus, dan kendaraan roda dua atau tiga." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_1.5.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Average size cars",
+        "Buses",
+        "SUVs",
+        "Small cars",
+        "Two/three wheelers" ;
+    kgmm:onPage kgr:BSET2024_p25 .
+
+kgr:BSET2024_FIGURE_2.10 a kgmm:Chart ;
+    kgmm:assetNumber "2.10" ;
+    kgmm:bbox "70.87,397.61,524.45,640.19" ;
+    kgmm:caption "EV annual battery volumes with potential for recycling by" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricVehicle,
+        ent:Recycling ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua panel batang membandingkan potensi baterai akhir masa pakai dan scrap manufaktur untuk daur ulang menurut wilayah." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_2.10.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Advanced economies",
+        "China",
+        "End-of-life battery volumes",
+        "Global",
+        "Manufacturing scrap battery volumes",
+        "Other EMDE" ;
+    kgmm:onPage kgr:BSET2024_p81 .
+
+kgr:BSET2024_p113_T1 kgmm:explains kgr:BSET2024_FIGURE_2.31 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_2.31 .
+
+kgr:BSET2024_p113_T2 kgmm:explains kgr:BSET2024_FIGURE_2.32 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_2.32 .
+
+kgr:BSET2024_p116_T3 kgmm:explains kgr:BSET2024_FIGURE_2.33 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_2.33 .
+
+kgr:BSET2024_p117_T1 kgmm:explains kgr:BSET2024_FIGURE_2.34 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_2.34 .
+
+kgr:BSET2024_p22_T1 kgmm:explains kgr:BSET2024_FIGURE_1.3 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_1.3 .
+
+kgr:BSET2024_p23_T1 kgmm:explains kgr:BSET2024_FIGURE_1.4 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_1.4 .
+
+kgr:BSET2024_p26_T4 kgmm:explains kgr:BSET2024_FIGURE_1.6 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_1.6 .
+
+kgr:BSET2024_p29_T5 kgmm:explains kgr:BSET2024_FIGURE_1.7 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_1.7 .
+
+kgr:BSET2024_p57_T1 kgmm:explains kgr:BSET2024_FIGURE_1.17 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_1.17 .
+
+kgr:BSET2024_p57_T2 kgmm:explains kgr:BSET2024_FIGURE_1.18 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_1.18 .
+
+kgr:BSET2024_p59_T2 kgmm:explains kgr:BSET2024_FIGURE_1.19 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_1.19 .
+
+kgr:BSET2024_p60_T2 kgmm:explains kgr:BSET2024_FIGURE_1.20 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_1.20 .
+
+kgr:BSET2024_p61_T1 kgmm:explains kgr:BSET2024_FIGURE_1.21 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_1.21 .
+
+kgr:BSET2024_p61_T2 kgmm:explains kgr:BSET2024_FIGURE_1.22 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_1.22 .
+
+kgr:BSET2024_p63_T3 kgmm:explains kgr:BSET2024_FIGURE_1.23 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_1.23 .
+
+kgr:BSET2024_p64_T1 kgmm:explains kgr:BSET2024_FIGURE_1.24 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_1.24 .
+
+kgr:BSET2024_p73_T2 kgmm:explains kgr:BSET2024_FIGURE_2.5 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_2.5 .
+
+kgr:BSET2024_p74_T1 kgmm:explains kgr:BSET2024_FIGURE_2.6 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_2.6 .
+
+kgr:BSET2024_p76_T2 kgmm:explains kgr:BSET2024_FIGURE_2.7 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_2.7 .
+
+kgr:BSET2024_p77_T2 kgmm:explains kgr:BSET2024_FIGURE_2.8 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_2.8 .
+
+kgr:BSET2024_p78_T1 kgmm:explains kgr:BSET2024_FIGURE_2.9 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_2.9 .
+
+kgr:BSET2024_p83_T1 kgmm:explains kgr:BSET2024_FIGURE_2.11 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_2.11 .
+
+kgr:BSET2024_p84_T2 kgmm:explains kgr:BSET2024_FIGURE_2.12 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_2.12 .
+
+kgr:BSET2024_p85_T2 kgmm:explains kgr:BSET2024_FIGURE_2.13 ;
+    kgmm:refersToFigure kgr:BSET2024_FIGURE_2.13 .
+
+kgr:GCMO2026_p139_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,140.00,790.00,475.00" ;
+    kgmm:caption "Change in mined and refined lithium output by region, 2024-2025" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Australia,
+        ent:China,
+        ent:Indonesia,
+        ent:Lithium,
+        ent:SouthKorea ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua grafik waterfall membandingkan perubahan output pertambangan dan pemurnian lithium menurut wilayah." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p139_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Africa",
+        "Australia",
+        "CSAM",
+        "China",
+        "Indonesia",
+        "Korea",
+        "Mining",
+        "Other",
+        "Refining" ;
+    kgmm:onPage kgr:GCMO2026_p139 .
+
+kgr:GCMO2026_p140_C1 a kgmm:Chart ;
+    kgmm:bbox "435.00,140.00,790.00,410.00" ;
+    kgmm:caption "Lithium carbonate, hydroxide and spodumene prices, April 2025-April 2026" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Lithium ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik garis membandingkan harga tiga bentuk bahan lithium sepanjang April 2025 hingga April 2026." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p140_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Carbonate",
+        "Hard-rock ore (spodumene)",
+        "Hydroxide" ;
+    kgmm:onPage kgr:GCMO2026_p140 .
+
+kgr:GCMO2026_p141_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,215.00,410.00,375.00" ;
+    kgmm:caption "Lithium raw material supply by type, 2020-2025" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Lithium ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang persentase bertumpuk membandingkan komposisi pasokan bahan baku lithium dari brine dan beberapa jenis hard-rock ore." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p141_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Brine",
+        "Lepidolite",
+        "Petalite",
+        "Spodumene" ;
+    kgmm:onPage kgr:GCMO2026_p141 .
+
+kgr:GCMO2026_p142_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,155.00,410.00,390.00" ;
+    kgmm:caption "Lithium refining output and capacity, 2024-2025" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Australia,
+        ent:China,
+        ent:Indonesia,
+        ent:Lithium,
+        ent:SouthKorea,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik batang membandingkan output dan kapasitas pemurnian lithium menurut negara, dengan titik tingkat utilisasi pada sumbu kanan." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p142_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Australia",
+        "China",
+        "Germany",
+        "Indonesia",
+        "Korea",
+        "Refining capacity",
+        "Refining output",
+        "United States",
+        "Utilisation rate (right axis)" ;
+    kgmm:onPage kgr:GCMO2026_p142 .
+
+kgr:GCMO2026_p143_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,135.00,790.00,490.00" ;
+    kgmm:caption "Existing and projected lithium mining capacity to 2035 by country and production cost" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Argentina,
+        ent:Australia,
+        ent:Chile,
+        ent:China,
+        ent:DRCongo,
+        ent:Lithium,
+        ent:UnitedStates,
+        ent:Zimbabwe ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang bertumpuk menunjukkan kapasitas pertambangan lithium menurut negara dan kelompok biaya produksi." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p143_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Argentina",
+        "Australia",
+        "Brazil",
+        "Canada",
+        "Chile",
+        "China",
+        "DRC",
+        "Mali",
+        "United States",
+        "Zimbabwe" ;
+    kgmm:onPage kgr:GCMO2026_p143 .
+
+kgr:GCMO2026_p144_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,135.00,790.00,490.00" ;
+    kgmm:caption "Lithium demand and supply requirements in the STEPS, 2020-2040" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:ElectricVehicle,
+        ent:Lithium ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua panel batang membandingkan permintaan lithium per penggunaan dengan kebutuhan pasokan pertambangan dan pasokan sekunder." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p144_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Additional mine requirements",
+        "Demand in the STEPS",
+        "Electric vehicles",
+        "Existing capacities",
+        "Mining and secondary supply",
+        "Other",
+        "Planned new projects",
+        "Secondary supply",
+        "Storage" ;
+    kgmm:onPage kgr:GCMO2026_p144 .
+
+kgr:GCMO2026_p146_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,78.00,410.00,343.00" ;
+    kgmm:caption "Additional lithium mining output in the base case by region and top additional project, 2025-2035" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Argentina,
+        ent:Australia,
+        ent:Chile,
+        ent:China,
+        ent:Lithium ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang bertumpuk membandingkan tambahan output pertambangan lithium menurut wilayah dan proyek tambahan utama." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p146_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Argentina",
+        "Atacama",
+        "Australia",
+        "Chile",
+        "China",
+        "Da Hongliutan",
+        "Europe",
+        "Goulamina",
+        "Greenbushes",
+        "Hombre Muerto",
+        "Keliber",
+        "Mali",
+        "North America",
+        "Other",
+        "Thacker Pass" ;
+    kgmm:onPage kgr:GCMO2026_p146 .
+
+kgr:GCMO2026_p148_C1 a kgmm:Chart ;
+    kgmm:bbox "435.00,140.00,790.00,435.00" ;
+    kgmm:caption "Nickel supply and demand growth, 2015-2025 (left), and market balance, 2025 (right)" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:Indonesia,
+        ent:Nickel ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua panel batang menunjukkan pertumbuhan pasokan serta permintaan nickel menurut wilayah dan neraca pasar pada tahun dasar." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p148_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "China",
+        "Demand",
+        "Indonesia",
+        "RoW",
+        "Supply" ;
+    kgmm:onPage kgr:GCMO2026_p148 .
+
+kgr:GCMO2026_p149_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,225.00,410.00,500.00" ;
+    kgmm:caption "Nickel prices, January 2025-April 2026" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Nickel ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik garis membandingkan harga LME nickel dan nickel sulphate." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p149_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "LME Nickel",
+        "Nickel sulphate" ;
+    kgmm:onPage kgr:GCMO2026_p149 .
+
+kgr:GCMO2026_p150_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,78.00,410.00,345.00" ;
+    kgmm:caption "Composition of new versus old mineral ore benchmark price (HPM) compared with Chinese ore price" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:Cobalt,
+        ent:Nickel ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang bertumpuk membandingkan komponen harga benchmark bijih lama dan baru untuk saprolite serta limonite." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p150_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "CIF China",
+        "Chromium",
+        "Cobalt",
+        "Iron",
+        "Limonite",
+        "New",
+        "Nickel",
+        "Old",
+        "Saprolite" ;
+    kgmm:onPage kgr:GCMO2026_p150 .
+
+kgr:GCMO2026_p151_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,78.00,410.00,325.00" ;
+    kgmm:caption "Impact of rising sulphur costs on Indonesian HPAL producers" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Indonesia ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua batang bertumpuk membandingkan struktur biaya produsen HPAL Indonesia, termasuk pembelian bijih, pemurnian, dan sulphur." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p151_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "2025",
+        "2026e",
+        "Ore purchase",
+        "Refining costs",
+        "Sulphur cost" ;
+    kgmm:onPage kgr:GCMO2026_p151 .
+
+kgr:GCMO2026_p152_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,135.00,790.00,500.00" ;
+    kgmm:caption "Mining and refining supply additions from 2025 to 2040 and early-stage projects" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Australia,
+        ent:China,
+        ent:Indonesia,
+        ent:Nickel ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua panel waterfall membandingkan tambahan pasokan pertambangan dan pemurnian nickel menurut wilayah dan tahap proyek." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p152_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Africa",
+        "Australia",
+        "CSAM",
+        "China",
+        "Europe",
+        "Indonesia",
+        "Mining",
+        "North America",
+        "Philippines",
+        "Refining",
+        "RoW" ;
+    kgmm:onPage kgr:GCMO2026_p152 .
+
+kgr:GCMO2026_p153_C1 a kgmm:Chart ;
+    kgmm:bbox "435.00,135.00,790.00,385.00" ;
+    kgmm:caption "Nickel demand use by sector in the STEPS, 2015-2040" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:ElectricVehicle,
+        ent:Nickel ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang horizontal bertumpuk memperlihatkan perubahan komposisi penggunaan nickel menurut sektor." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p153_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Alloys",
+        "EV and storage batteries",
+        "Other energy",
+        "Other uses" ;
+    kgmm:onPage kgr:GCMO2026_p153 .
+
+kgr:GCMO2026_p154_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,140.00,410.00,382.00" ;
+    kgmm:caption "Concentration in the battery-grade nickel market, 2025 and 2035" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:Indonesia,
+        ent:Nickel ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua kelompok batang persentase memperlihatkan konsentrasi negara pemasok feedstock dan kapasitas sulphate untuk nickel baterai." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p154_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "China",
+        "Convertible feedstock",
+        "Indonesia",
+        "Rest of world",
+        "Sulphate capacity" ;
+    kgmm:onPage kgr:GCMO2026_p154 .
+
+kgr:GCMO2026_p156_C1 a kgmm:Chart ;
+    kgmm:bbox "435.00,220.00,790.00,455.00" ;
+    kgmm:caption "Cobalt intermediates and cobalt metal prices" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Cobalt,
+        ent:DRCongo ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik garis membandingkan harga cobalt hydroxide, cobalt sulphate, dan logam cobalt, disertai penanda kebijakan ekspor DRC." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p156_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Cobalt hydroxide",
+        "Cobalt metal",
+        "Cobalt sulphate",
+        "DRC export ban",
+        "DRC export quota" ;
+    kgmm:onPage kgr:GCMO2026_p156 .
+
+kgr:GCMO2026_p157_C1 a kgmm:Chart ;
+    kgmm:bbox "435.00,78.00,790.00,285.00" ;
+    kgmm:caption "Marketed global mined cobalt supply by region" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Cobalt,
+        ent:DRCongo,
+        ent:Indonesia ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang bertumpuk menunjukkan pasokan cobalt hasil tambang yang dipasarkan menurut wilayah." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p157_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "DRC",
+        "Indonesia",
+        "Rest of world" ;
+    kgmm:onPage kgr:GCMO2026_p157 .
+
+kgr:GCMO2026_p159_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,140.00,790.00,472.00" ;
+    kgmm:caption "Cobalt demand by sector in the STEPS (left) and sectoral demand composition (right)" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Cobalt,
+        ent:ElectricVehicle ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua panel batang menunjukkan volume dan komposisi permintaan cobalt menurut sektor." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p159_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Aerospace and defence",
+        "Electric vehicles",
+        "Energy storage systems",
+        "Others",
+        "Portable electronics",
+        "Power devices" ;
+    kgmm:onPage kgr:GCMO2026_p159 .
+
+kgr:GCMO2026_p161_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,240.00,410.00,490.00" ;
+    kgmm:caption "Concentration in battery-grade cobalt material production" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:Cobalt,
+        ent:DRCongo,
+        ent:Indonesia ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua kelompok batang persentase membandingkan negara produsen cobalt intermediates dan refined cobalt." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p161_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "China",
+        "Cobalt intermediates",
+        "DRC",
+        "Indonesia",
+        "Refined cobalt",
+        "Rest of world" ;
+    kgmm:onPage kgr:GCMO2026_p161 .
+
+kgr:GCMO2026_p164_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,120.00,790.00,500.00" ;
+    kgmm:caption "Growth of natural and synthetic graphite supply and demand, 2023-2025" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:Graphite,
+        ent:India,
+        ent:Indonesia,
+        ent:Japan,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua panel membandingkan pasokan serta permintaan graphite untuk baterai dan pertumbuhan graphite spherical serta anoda sintetis." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p164_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Canada",
+        "China",
+        "Demand",
+        "India",
+        "Indonesia",
+        "Japan",
+        "Natural spherical",
+        "Other",
+        "Synthetic battery anodes",
+        "United States" ;
+    kgmm:onPage kgr:GCMO2026_p164 .
+
+kgr:GCMO2026_p165_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,115.00,790.00,470.00" ;
+    kgmm:caption "Price of China’s synthetic and natural anode active materials" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik garis membandingkan harga material anoda alami dan sintetis menurut kelas daya." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p165_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "High power",
+        "Low power",
+        "Medium power",
+        "Natural",
+        "Synthetic" ;
+    kgmm:onPage kgr:GCMO2026_p165 .
+
+kgr:GCMO2026_p167_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,225.00,410.00,465.00" ;
+    kgmm:caption "Global share of synthetic graphite in battery anodes, 2010-2025" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Graphite ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik garis memperlihatkan perkembangan pangsa graphite sintetis dalam anoda baterai." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p167_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Global share of synthetic graphite in battery anodes, 2010-2025" ;
+    kgmm:onPage kgr:GCMO2026_p167 .
+
+kgr:GCMO2026_p168_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,272.00,410.00,510.00" ;
+    kgmm:caption "China’s exports of battery-grade natural spherical graphite" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:Graphite,
+        ent:Indonesia,
+        ent:Japan,
+        ent:SouthKorea,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang bertumpuk menunjukkan ekspor graphite spherical alami dari China menurut negara tujuan." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p168_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Hungary",
+        "Indonesia",
+        "Japan",
+        "Korea",
+        "Other",
+        "United States" ;
+    kgmm:onPage kgr:GCMO2026_p168 .
+
+kgr:GCMO2026_p169_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,140.00,790.00,497.00" ;
+    kgmm:caption "Global graphite demand outlook by sector and region in the STEPS" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricVehicle,
+        ent:Graphite ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua panel batang bertumpuk membandingkan proyeksi permintaan graphite menurut sektor dan wilayah." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p169_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Asia ex-China",
+        "Battery storage",
+        "China",
+        "EV batteries",
+        "Electrodes (EAF)",
+        "Europe",
+        "North America",
+        "Other",
+        "Other batteries",
+        "Other uses" ;
+    kgmm:onPage kgr:GCMO2026_p169 .
+
+kgr:GCMO2026_p170_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,140.00,790.00,505.00" ;
+    kgmm:caption "Total and battery-grade graphite supply from existing and announced projects in the base case, additional supply from synthetic anode projects, and demand in the CPS, STEPS and HDS, 2025-2040" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:Graphite ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua panel batang menunjukkan pasokan graphite total dan graphite baterai menurut wilayah, dengan titik kebutuhan skenario serta tambahan proyek anoda sintetis." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p170_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Additional synthetic anode projects",
+        "Africa",
+        "Asia (except China)",
+        "CPS",
+        "China",
+        "Europe",
+        "HDS",
+        "North America",
+        "Other regions",
+        "Russia",
+        "STEPS" ;
+    kgmm:onPage kgr:GCMO2026_p170 .
+
+kgr:GCMO2026_p171_C1 a kgmm:Chart ;
+    kgmm:bbox "435.00,248.00,790.00,530.00" ;
+    kgmm:caption "Graphite supply growth by country, 2025-2035" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:Graphite,
+        ent:India,
+        ent:Indonesia,
+        ent:Japan ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang bertumpuk membandingkan kontribusi negara terhadap pertumbuhan pasokan graphite hasil tambang, spherical alami, dan sintetis." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p171_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Brazil",
+        "Canada",
+        "China",
+        "India",
+        "Indonesia",
+        "Japan",
+        "Madagascar",
+        "Mined supply",
+        "Mozambique",
+        "Other",
+        "Spherical natural",
+        "Synthetic",
+        "Tanzania",
+        "Total growth" ;
+    kgmm:onPage kgr:GCMO2026_p171 .
+
+kgr:GCMO2026_p21_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,140.00,790.00,490.00" ;
+    kgmm:caption "Price developments for selected critical minerals by category" ;
+    kgmm:confidence 0.85 ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik garis membandingkan indeks harga kelompok mineral kritis dari 2023 hingga 2026." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p21_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Alloy metals",
+        "Base metals",
+        "Battery materials",
+        "Rare earths",
+        "Strategic minor minerals" ;
+    kgmm:onPage kgr:GCMO2026_p21 .
+
+kgr:GCMO2026_p22_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,120.00,790.00,490.00" ;
+    kgmm:caption "Change in prices for selected critical minerals" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Cobalt,
+        ent:Copper,
+        ent:Graphite,
+        ent:Lithium,
+        ent:Nickel ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Tiga kelompok grafik batang membandingkan perubahan harga logam dasar, material baterai, rare earths, dan mineral minor strategis pada dua periode." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p22_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Base and alloy metals",
+        "Battery materials & rare earths",
+        "Cobalt",
+        "Copper",
+        "Graphite",
+        "Lithium",
+        "Nickel",
+        "Strategic minor minerals" ;
+    kgmm:onPage kgr:GCMO2026_p22 .
+
+kgr:GCMO2026_p23_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,140.00,790.00,485.00" ;
+    kgmm:caption "Change in selected critical mineral prices, January 2025-April 2026" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Cobalt,
+        ent:Copper,
+        ent:Lithium,
+        ent:Manganese,
+        ent:Nickel ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik batang membandingkan kenaikan harga sejumlah mineral kritis dengan warna menurut kelompok material." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p23_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Base and alloy metals",
+        "Battery materials",
+        "Cobalt",
+        "Copper",
+        "Lithium",
+        "Magnet rare earths",
+        "Manganese",
+        "Nickel",
+        "Strategic minor minerals" ;
+    kgmm:onPage kgr:GCMO2026_p23 .
+
+kgr:GCMO2026_p59_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,140.00,790.00,500.00" ;
+    kgmm:caption "Annual capacity additions for selected energy technologies" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:ElectricCar ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Empat panel batang membandingkan tambahan kapasitas solar PV, wind, penjualan electric cars, dan battery storage." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p59_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Battery storage",
+        "Electric cars",
+        "Solar PV",
+        "Wind" ;
+    kgmm:onPage kgr:GCMO2026_p59 .
+
+kgr:GCMO2026_p62_C1 a kgmm:Chart ;
+    kgmm:bbox "435.00,122.00,790.00,525.00" ;
+    kgmm:caption "Change in material intensity per unit of power (top) and evolution of average module size and efficiency for c-Si modules (bottom), 2020-2024" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Copper ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Panel atas menunjukkan perubahan intensitas material modul surya; panel bawah membandingkan ukuran modul dan efisiensi rata-rata." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p62_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "Average module size",
+        "Copper",
+        "Silicon",
+        "Silver",
+        "Tin",
+        "Weighted average efficiency (right axis)" ;
+    kgmm:onPage kgr:GCMO2026_p62 .
+
+kgr:GCMO2026_p63_C1 a kgmm:Chart ;
+    kgmm:bbox "55.00,120.00,790.00,495.00" ;
+    kgmm:caption "Electric car sales by mode and region" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:BEV,
+        ent:China,
+        ent:ElectricCar,
+        ent:PHEV,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Panel batang menunjukkan penjualan mobil listrik menurut wilayah dan powertrain; panel garis menunjukkan pangsa penjualan." ;
+    kgmm:imagePath "assets/figures/GCMO2026_p63_C1.png" ;
+    kgmm:isNumbered false ;
+    kgmm:legendLabel "BEV",
+        "China",
+        "Europe",
+        "Global",
+        "PHEV",
+        "Rest of world",
+        "United States" ;
+    kgmm:onPage kgr:GCMO2026_p63 .
+
+kgr:GEVO2026_FIGURE_5.1 a kgmm:Chart ;
+    kgmm:assetNumber "5.1" ;
+    kgmm:bbox "35.00,466.15,565.32,690.95" ;
+    kgmm:caption "Electric vehicle battery deployment by mode and region, 2020-2025" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Panel kiri menunjukkan penerapan baterai kendaraan listrik menurut moda; panel kanan menunjukkan pangsa menurut wilayah." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_5.1.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Bus",
+        "China",
+        "European Union",
+        "LDV",
+        "Other AEs",
+        "Other EMDEs",
+        "Truck",
+        "Two/three-wheeler",
+        "United States" ;
+    kgmm:onPage kgr:GEVO2026_p92 .
+
+kgr:GEVO2026_FIGURE_5.2 a kgmm:Chart ;
+    kgmm:assetNumber "5.2" ;
+    kgmm:bbox "35.00,307.51,565.32,514.97" ;
+    kgmm:caption "Average electric car battery pack size by region and powertrain, 2015-2025" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:BEV,
+        ent:China,
+        ent:ElectricCar,
+        ent:EuropeanUnion,
+        ent:PHEV,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik garis membandingkan ukuran rata-rata pack baterai mobil listrik menurut wilayah untuk BEV dan PHEV." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_5.2.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "BEV",
+        "China",
+        "European Union",
+        "PHEV",
+        "United States" ;
+    kgmm:onPage kgr:GEVO2026_p93 .
+
+kgr:GEVO2026_FIGURE_5.3 a kgmm:Chart ;
+    kgmm:assetNumber "5.3" ;
+    kgmm:bbox "35.00,342.49,565.32,593.99" ;
+    kgmm:caption "Price index of selected battery metals (left) and lithium-ion battery packs" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Cobalt,
+        ent:Graphite,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Nickel ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik garis menunjukkan indeks harga beberapa material baterai dan titik harga pack baterai pada sumbu kanan." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_5.3.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Battery pack price (right)",
+        "Cobalt sulphate",
+        "Graphite sphere",
+        "Lithium carbonate",
+        "Nickel sulphate" ;
+    kgmm:onPage kgr:GEVO2026_p94 .
+
+kgr:GEVO2026_FIGURE_5.4 a kgmm:Chart ;
+    kgmm:assetNumber "5.4" ;
+    kgmm:bbox "35.00,385.09,565.32,601.97" ;
+    kgmm:caption "Average battery pack price index by battery chemistry and region, 2020-2025" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:LFP,
+        ent:NMC ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua panel garis membandingkan indeks harga pack baterai menurut kimia dan menurut wilayah." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_5.4.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Average",
+        "China",
+        "Europe",
+        "LFP",
+        "NMC",
+        "North America" ;
+    kgmm:onPage kgr:GEVO2026_p95 .
+
+kgr:GEVO2026_FIGURE_5.5 a kgmm:Chart ;
+    kgmm:assetNumber "5.5" ;
+    kgmm:bbox "35.00,221.05,565.32,444.61" ;
+    kgmm:caption "Share of electric vehicle battery sales by chemistry and region, 2023-2025" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:LFP,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang persentase bertumpuk membandingkan penjualan baterai kendaraan listrik menurut kimia di China, ekonomi berkembang, European Union, dan United States." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_5.5.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "China",
+        "EMDEs excluding China",
+        "European Union",
+        "Lithium iron phosphate",
+        "Low-nickel",
+        "Mid- and high-nickel",
+        "United States" ;
+    kgmm:onPage kgr:GEVO2026_p96 .
+
+kgr:GEVO2026_FIGURE_5.6 a kgmm:Chart ;
+    kgmm:assetNumber "5.6" ;
+    kgmm:bbox "35.00,292.33,565.32,652.52" ;
+    kgmm:caption "Battery manufacturing capacity that has been added, cancelled and" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:EuropeanUnion,
+        ent:LFP,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik waterfall menunjukkan kapasitas manufaktur baterai yang ditambah, dibatalkan, atau dialihkan menurut wilayah dan kimia." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_5.6.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Cancelled or reallocated",
+        "China",
+        "European Union",
+        "LFP",
+        "NCX",
+        "Others",
+        "United States" ;
+    kgmm:onPage kgr:GEVO2026_p97 .
+
+kgr:GEVO2026_FIGURE_5.8 a kgmm:Chart ;
+    kgmm:assetNumber "5.8" ;
+    kgmm:bbox "35.00,426.79,565.32,689.60" ;
+    kgmm:caption "Sodium-ion battery installed and announced manufacturing capacity by" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:LithiumIon,
+        ent:SodiumIon ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua panel batang membandingkan kapasitas manufaktur sodium-ion menurut kandungan mineral dan wilayah serta kapasitas global lithium-ion dan sodium-ion." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_5.8.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "China",
+        "Lithium-ion battery",
+        "Lower critical minerals intensity than LIB",
+        "Rest of World",
+        "Similar critical minerals intensity than LIB",
+        "Sodium-ion battery" ;
+    kgmm:onPage kgr:GEVO2026_p101 .
+
+kgr:GEVO2026_FIGURE_7.10 a kgmm:Chart ;
+    kgmm:assetNumber "7.10" ;
+    kgmm:bbox "35.00,347.71,565.32,600.17" ;
+    kgmm:caption "Electric vehicle and stationary storage battery deployment by battery" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricVehicle ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik batang bertumpuk menunjukkan penerapan baterai kendaraan listrik dan penyimpanan stasioner menurut lokasi produksi baterai." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_7.10.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "China",
+        "Europe",
+        "North America",
+        "Rest of World" ;
+    kgmm:onPage kgr:GEVO2026_p144 .
+
+kgr:GEVO2026_FIGURE_7.11 a kgmm:Chart ;
+    kgmm:assetNumber "7.11" ;
+    kgmm:bbox "35.00,331.57,565.32,575.75" ;
+    kgmm:caption "Share of electric car battery sales by battery manufacturer’s headquarters," ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricCar,
+        ent:EuropeanUnion,
+        ent:Japan,
+        ent:SouthKorea,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang persentase bertumpuk menunjukkan pangsa penjualan baterai mobil listrik menurut wilayah pasar dan kantor pusat produsennya." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_7.11.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "China",
+        "European Union",
+        "Japan",
+        "Korea",
+        "Rest of World",
+        "United States",
+        "World" ;
+    kgmm:onPage kgr:GEVO2026_p145 .
+
+kgr:GEVO2026_FIGURE_7.12 a kgmm:Diagram ;
+    kgmm:assetNumber "7.12" ;
+    kgmm:bbox "35.00,411.55,565.32,754.31" ;
+    kgmm:caption "Different battery cell form factors" ;
+    kgmm:confidence 0.85 ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Diagram membandingkan bentuk sel prismatic, pouch, dan cylindrical, termasuk bentuk casing serta daftar kelebihan dan kekurangannya." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_7.12.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Advantages",
+        "Cylindrical",
+        "Disadvantages",
+        "Pouch",
+        "Prismatic",
+        "Rigid casing",
+        "Rigid casing, gaps between cells",
+        "Thin, flexible casing" ;
+    kgmm:onPage kgr:GEVO2026_p146 .
+
+kgr:GEVO2026_FIGURE_7.13 a kgmm:Chart ;
+    kgmm:assetNumber "7.13" ;
+    kgmm:bbox "35.00,258.31,565.32,475.31" ;
+    kgmm:caption "Share of electric car batteries by producer headquarters’ location and" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricCar,
+        ent:Japan,
+        ent:SouthKorea ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Tiga panel batang persentase membandingkan bentuk baterai mobil listrik menurut lokasi kantor pusat produsen." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_7.13.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "China",
+        "Cylindrical",
+        "Japan",
+        "Korea",
+        "Pouch",
+        "Prismatic" ;
+    kgmm:onPage kgr:GEVO2026_p147 .
+
+kgr:GEVO2026_FIGURE_7.14 a kgmm:Chart ;
+    kgmm:assetNumber "7.14" ;
+    kgmm:bbox "35.00,176.11,565.32,394.97" ;
+    kgmm:caption "Electric car battery demand by region of vehicle sale and battery form" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricCar,
+        ent:EuropeanUnion,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Tiga panel batang bertumpuk membandingkan permintaan baterai mobil listrik berdasarkan wilayah penjualan dan bentuk sel." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_7.14.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "China",
+        "Cylindrical",
+        "European Union",
+        "Pouch",
+        "Prismatic",
+        "United States" ;
+    kgmm:onPage kgr:GEVO2026_p148 .
+
+kgr:GEVO2026_FIGURE_9.10 a kgmm:Chart ;
+    kgmm:assetNumber "9.10" ;
+    kgmm:bbox "35.00,426.43,565.32,637.81" ;
+    kgmm:caption "Electric car sales share by country in Southeast Asia, 2025 and 2035" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:ElectricCar,
+        ent:Indonesia ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik horizontal membandingkan pangsa penjualan mobil listrik saat ini dan proyeksi menurut skenario di negara Asia Tenggara." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_9.10.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "2025",
+        "Current Policies Scenario",
+        "Indonesia",
+        "Malaysia",
+        "Philippines",
+        "Singapore",
+        "Stated Policies Scenario",
+        "Thailand",
+        "Viet Nam" ;
+    kgmm:onPage kgr:GEVO2026_p209 .
+
+kgr:GEVO2026_FIGURE_9.15 a kgmm:Chart ;
+    kgmm:assetNumber "9.15" ;
+    kgmm:bbox "35.00,82.21,565.32,315.89" ;
+    kgmm:caption "Global original equipment manufacturers’ revenue and profits per region," ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:Japan ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua panel memperlihatkan pendapatan dan laba produsen kendaraan global menurut wilayah, dengan garis total laba nominal." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_9.15.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "China",
+        "Europe",
+        "Japan",
+        "North America",
+        "Other",
+        "Total (nominal)" ;
+    kgmm:onPage kgr:GEVO2026_p220 .
+
+kgr:GEVO2026_FIGURE_9.16 a kgmm:Chart ;
+    kgmm:assetNumber "9.16" ;
+    kgmm:bbox "35.00,189.25,565.32,471.41" ;
+    kgmm:caption "Electric vehicle battery deployment by mode, region and scenario, 2025," ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua panel batang membandingkan proyeksi penerapan baterai kendaraan listrik menurut moda dan pangsa wilayah pada skenario CPS dan STEPS." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_9.16.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Bus",
+        "CPS",
+        "China",
+        "European Union",
+        "LDV",
+        "Other AEs",
+        "Other EMDEs",
+        "STEPS",
+        "Truck",
+        "Two/three-wheeler",
+        "United States" ;
+    kgmm:onPage kgr:GEVO2026_p221 .
+
+kgr:GEVO2026_FIGURE_9.17 a kgmm:Chart ;
+    kgmm:assetNumber "9.17" ;
+    kgmm:bbox "35.00,82.21,565.32,331.43" ;
+    kgmm:caption "Electric vehicle battery and battery storage recycling feedstock by source" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricVehicle,
+        ent:Recycling ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua panel batang menunjukkan sumber feedstock daur ulang dan kapasitas maksimum output daur ulang menurut wilayah serta skenario." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_9.17.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "CPS",
+        "China",
+        "End-of-life batteries",
+        "Europe",
+        "Manufacturing scrap",
+        "North America",
+        "Rest of World" ;
+    kgmm:onPage kgr:GEVO2026_p224 .
+
+kgr:GEVO2026_FIGURE_9.18 a kgmm:Chart ;
+    kgmm:assetNumber "9.18" ;
+    kgmm:bbox "35.00,82.21,565.32,299.27" ;
+    kgmm:caption "Used EV battery prices and recoverable material values in North America" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:ElectricVehicle ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik garis membandingkan indeks harga baterai kendaraan listrik bekas, nilai material yang dapat dipulihkan, dan harga baterai baru." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_9.18.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "New battery price",
+        "Used battery material value",
+        "Used battery price" ;
+    kgmm:onPage kgr:GEVO2026_p226 .
+
+kgr:GEVO2026_p100_T2 kgmm:explains kgr:GEVO2026_FIGURE_7.15 ;
+    kgmm:refersToFigure kgr:GEVO2026_FIGURE_7.15 .
+
+kgr:GEVO2026_p144_T1 kgmm:explains kgr:GEVO2026_FIGURE_7.9 ;
+    kgmm:refersToFigure kgr:GEVO2026_FIGURE_7.9 .
+
+kgr:GEVO2026_p150_T3 kgmm:explains kgr:GEVO2026_FIGURE_5.7 ;
+    kgmm:refersToFigure kgr:GEVO2026_FIGURE_5.7 .
+
+kgr:GEVO2026_p95_T2 kgmm:explains kgr:GEVO2026_FIGURE_5.7 ;
+    kgmm:refersToFigure kgr:GEVO2026_FIGURE_5.7 .
+
+kgr:GEVO2026_p97_T1 kgmm:explains kgr:GEVO2026_FIGURE_7.15 ;
+    kgmm:refersToFigure kgr:GEVO2026_FIGURE_7.15 .
+
+kgr:BSET2024_FIGURE_1.17 a kgmm:Diagram ;
+    kgmm:assetNumber "1.17" ;
+    kgmm:bbox "70.87,293.45,524.45,593.03" ;
+    kgmm:caption "Key links in the battery supply chain" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:ElectricVehicle,
+        ent:Recycling ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Diagram alur vertikal menunjukkan tahapan rantai pasok baterai dari pertambangan, pemrosesan bahan baku, produksi komponen dan sel, penggunaan, hingga daur ulang atau penggunaan kembali." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_1.17.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Battery cell/packs production",
+        "Battery storage",
+        "Cell component production",
+        "Electric vehicles",
+        "Mining",
+        "Raw material processing",
+        "Recycling/Reuse" ;
+    kgmm:onPage kgr:BSET2024_p57 .
+
+kgr:BSET2024_FIGURE_1.18 a kgmm:Chart ;
+    kgmm:assetNumber "1.18" ;
+    kgmm:bbox "70.87,218.33,524.45,471.95" ;
+    kgmm:caption "Geographical distribution of the global battery supply chain" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Australia,
+        ent:China,
+        ent:Cobalt,
+        ent:DRCongo,
+        ent:Graphite,
+        ent:Indonesia,
+        ent:Japan,
+        ent:Lithium,
+        ent:Nickel,
+        ent:SouthKorea,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang horizontal bertumpuk membandingkan distribusi geografis pertambangan, pemrosesan mineral, komponen sel, dan produksi baterai." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_1.18.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Anode",
+        "Australia",
+        "Batteries",
+        "Cathode",
+        "China",
+        "Cobalt",
+        "DRC",
+        "Europe",
+        "Graphite",
+        "Indonesia",
+        "Japan",
+        "Korea",
+        "Lithium",
+        "Material processing",
+        "Mining",
+        "Nickel",
+        "Rest of world",
+        "Russia",
+        "United States" ;
+    kgmm:onPage kgr:BSET2024_p58 .
+
+kgr:BSET2024_FIGURE_1.19 a kgmm:Chart ;
+    kgmm:assetNumber "1.19" ;
+    kgmm:bbox "70.87,251.57,524.45,489.71" ;
+    kgmm:caption "Lifecycle emissions of NMC 811 and LFP battery packs in 2023" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:LFP,
+        ent:NMC,
+        ent:Recycling ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik batang bertumpuk membandingkan komponen emisi siklus hidup pack NMC811 dan LFP pada dua tahun, termasuk kontribusi pertambangan, pemrosesan, dan daur ulang." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_1.19.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "AM synthesis",
+        "LFP",
+        "Mining",
+        "NMC811",
+        "Other",
+        "Processing",
+        "Production",
+        "Recycling",
+        "Recycling saving" ;
+    kgmm:onPage kgr:BSET2024_p59 .
+
+kgr:BSET2024_FIGURE_1.20 a kgmm:Chart ;
+    kgmm:assetNumber "1.20" ;
+    kgmm:bbox "70.87,389.69,524.45,624.95" ;
+    kgmm:caption "Lithium-ion battery manufacturing capacity by region, 2020-2023" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:Japan,
+        ent:LithiumIon,
+        ent:SouthKorea,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik batang bertumpuk menunjukkan kapasitas manufaktur baterai lithium-ion menurut wilayah dari 2020 hingga 2023." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_1.20.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "China",
+        "Europe",
+        "Japan",
+        "Korea",
+        "Other",
+        "United States" ;
+    kgmm:onPage kgr:BSET2024_p60 .
+
+kgr:BSET2024_FIGURE_1.21 a kgmm:Chart ;
+    kgmm:assetNumber "1.21" ;
+    kgmm:bbox "70.87,201.17,524.45,443.15" ;
+    kgmm:caption "Lithium-ion battery manufacturing capacity by manufacturers’" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:Japan,
+        ent:LithiumIon,
+        ent:SouthKorea,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik batang bertumpuk membandingkan kapasitas manufaktur sel baterai menurut lokasi pabrik dan lokasi kantor pusat produsennya, dengan panel China berskala berbeda." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_1.21.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "China",
+        "Europe",
+        "Headquarters",
+        "Japan",
+        "Korea",
+        "Others",
+        "United States" ;
+    kgmm:onPage kgr:BSET2024_p61 .
+
+kgr:BSET2024_FIGURE_1.22 a kgmm:Chart ;
+    kgmm:assetNumber "1.22" ;
+    kgmm:bbox "70.87,228.29,524.45,476.51" ;
+    kgmm:caption "Mineral intensities by battery chemistry for lithium-ion battery" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Cobalt,
+        ent:Copper,
+        ent:LFP,
+        ent:Lithium,
+        ent:Manganese,
+        ent:NCA,
+        ent:NMC,
+        ent:Nickel ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang horizontal bertumpuk menunjukkan intensitas lithium, nickel, cobalt, manganese, dan copper untuk beberapa kimia katoda." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_1.22.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Cobalt",
+        "Copper",
+        "LFP",
+        "LMO",
+        "Lithium",
+        "Manganese",
+        "NCA",
+        "NCA+",
+        "NMC 333",
+        "NMC 532",
+        "NMC 622",
+        "NMC 811",
+        "Nickel" ;
+    kgmm:onPage kgr:BSET2024_p62 .
+
+kgr:BSET2024_FIGURE_1.23 a kgmm:Chart ;
+    kgmm:assetNumber "1.23" ;
+    kgmm:bbox "70.87,425.09,524.45,675.83" ;
+    kgmm:caption "Share of the top-three countries in extraction and refining of" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Argentina,
+        ent:Australia,
+        ent:Chile,
+        ent:China,
+        ent:Cobalt,
+        ent:Copper,
+        ent:DRCongo,
+        ent:Graphite,
+        ent:Indonesia,
+        ent:Japan,
+        ent:Lithium,
+        ent:Nickel,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Dua panel batang horizontal memperlihatkan pangsa negara dalam ekstraksi dan pemurnian mineral baterai." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_1.23.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Argentina",
+        "Australia",
+        "Canada",
+        "Chile",
+        "China",
+        "Cobalt",
+        "Copper",
+        "DRC",
+        "Extraction",
+        "Finland",
+        "Graphite",
+        "Indonesia",
+        "Japan",
+        "Lithium",
+        "Madagascar",
+        "Mozambique",
+        "N.Caledonia",
+        "Nickel",
+        "Peru",
+        "Philippines",
+        "Refining",
+        "Russia",
+        "United States" ;
+    kgmm:onPage kgr:BSET2024_p63 .
+
+kgr:BSET2024_FIGURE_1.24 a kgmm:Chart ;
+    kgmm:assetNumber "1.24" ;
+    kgmm:bbox "70.87,270.29,524.45,493.43" ;
+    kgmm:caption "Price developments for key battery minerals" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Cobalt,
+        ent:Graphite,
+        ent:Lithium,
+        ent:Nickel ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Empat grafik garis membandingkan perkembangan indeks harga lithium, nickel, cobalt, dan graphite dengan rata-rata historis." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_1.24.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "2015-20 average",
+        "Cobalt",
+        "Graphite",
+        "Lithium",
+        "Nickel",
+        "Price" ;
+    kgmm:onPage kgr:BSET2024_p64 .
+
+kgr:BSET2024_FIGURE_1.3 a kgmm:Chart ;
+    kgmm:assetNumber "1.3" ;
+    kgmm:bbox "70.87,141.29,524.45,367.91" ;
+    kgmm:caption "EV battery volumes in use by vehicle type, 2015-2023" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:ElectricVehicle ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik batang bertumpuk menunjukkan pertumbuhan volume baterai kendaraan listrik menurut jenis kendaraan dari 2015 hingga 2023." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_1.3.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Buses",
+        "Freight trucks",
+        "Light-duty vehicles",
+        "Two/three-wheelers" ;
+    kgmm:onPage kgr:BSET2024_p23 .
+
+kgr:BSET2024_FIGURE_1.4 a kgmm:Chart ;
+    kgmm:assetNumber "1.4" ;
+    kgmm:bbox "70.87,141.29,524.45,385.43" ;
+    kgmm:caption "Battery volumes in use in EV fleets by region and market share of" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:Japan,
+        ent:SouthKorea,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik area bertumpuk memperlihatkan volume baterai dalam armada kendaraan listrik menurut wilayah, disertai garis pangsa mobil listrik pada sumbu kanan." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_1.4.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "China",
+        "European Union",
+        "Japan",
+        "Korea",
+        "Market share of electric cars (right axis)",
+        "Other",
+        "United Kingdom",
+        "United States" ;
+    kgmm:onPage kgr:BSET2024_p24 .
+
+kgr:BSET2024_FIGURE_1.6 a kgmm:Chart ;
+    kgmm:assetNumber "1.6" ;
+    kgmm:bbox "70.87,179.33,524.45,417.47" ;
+    kgmm:caption "Battery cathode chemistry in electric car sales, 2018-2023" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:ElectricCar,
+        ent:LFP,
+        ent:NCA,
+        ent:NMC ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang persentase bertumpuk membandingkan komposisi kimia katoda baterai pada penjualan mobil listrik sepanjang 2018 sampai 2023; LFP bertambah sementara kelompok NMC tetap dominan secara gabungan." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_1.6.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "LFP",
+        "NCA",
+        "NMC 111",
+        "NMC 532 / 622",
+        "NMC 721 / 811",
+        "Other" ;
+    kgmm:onPage kgr:BSET2024_p27 .
+
+kgr:BSET2024_FIGURE_1.7 a kgmm:Chart ;
+    kgmm:assetNumber "1.7" ;
+    kgmm:bbox "70.87,178.97,524.45,430.07" ;
+    kgmm:caption "Government support for investment in EVs, charging and" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricVehicle,
+        ent:India,
+        ent:SouthKorea,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik batang horizontal membandingkan dukungan pemerintah untuk kendaraan listrik, infrastruktur pengisian, dan baterai di sejumlah negara." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_1.7.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Batteries",
+        "Charging infrastructure",
+        "China",
+        "Electric vehicle incentives",
+        "France",
+        "Germany",
+        "India",
+        "Italy",
+        "Korea",
+        "Spain",
+        "United Kingdom",
+        "United States" ;
+    kgmm:onPage kgr:BSET2024_p30 .
+
+kgr:BSET2024_FIGURE_2.11 a kgmm:Chart ;
+    kgmm:assetNumber "2.11" ;
+    kgmm:bbox "70.87,141.29,524.45,379.43" ;
+    kgmm:caption "Smart charging benefits for an EV household , 2030 and 2050" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:ElectricVehicle ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Tiga kelompok batang membandingkan kondisi dengan dan tanpa smart charging untuk beban puncak, tagihan listrik, dan pemanfaatan listrik surya rumah tangga." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_2.11.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "EV share of household electricity bill",
+        "EV share of household peak demand",
+        "Smart charging",
+        "Solar PV share of EV consumption",
+        "With",
+        "Without" ;
+    kgmm:onPage kgr:BSET2024_p83 .
+
+kgr:BSET2024_FIGURE_2.12 a kgmm:Chart ;
+    kgmm:assetNumber "2.12" ;
+    kgmm:bbox "70.87,283.37,524.45,521.51" ;
+    kgmm:caption "V2G-capable light-duty vehicle sales by region, 2023" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricVehicle,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik membandingkan penjualan kendaraan listrik yang mendukung V2G di Europe, United States, dan China; titik menunjukkan kapasitas baterai pada sumbu kanan." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_2.12.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Battery capacity (right axis)",
+        "China",
+        "Europe",
+        "Sales",
+        "United States" ;
+    kgmm:onPage kgr:BSET2024_p84 .
+
+kgr:BSET2024_FIGURE_2.13 a kgmm:Chart ;
+    kgmm:assetNumber "2.13" ;
+    kgmm:bbox "70.87,383.57,524.45,622.31" ;
+    kgmm:caption "Battery swapping stations by vehicle type and" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricCar,
+        ent:EuropeanUnion,
+        ent:India,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik batang bertumpuk membandingkan stasiun penukaran baterai menurut jenis kendaraan dan negara atau wilayah." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_2.13.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Cars",
+        "China",
+        "European Union",
+        "Heavy-duty trucks",
+        "India",
+        "Other Asia",
+        "Rest of world",
+        "Two/three-wheelers",
+        "United States" ;
+    kgmm:onPage kgr:BSET2024_p85 .
+
+kgr:BSET2024_FIGURE_2.31 a kgmm:Chart ;
+    kgmm:assetNumber "2.31" ;
+    kgmm:bbox "70.87,263.33,524.45,512.39" ;
+    kgmm:caption "Maximum l ithium-ion battery manufacturing capacity by region" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:Japan,
+        ent:LithiumIon,
+        ent:SouthKorea,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang bertumpuk menunjukkan kapasitas manufaktur baterai lithium-ion menurut wilayah dengan garis pembanding kebutuhan penerapan NZE." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_2.31.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "China",
+        "Europe",
+        "Japan",
+        "Korea",
+        "NZE deployment in 2030",
+        "Rest of world",
+        "United States" ;
+    kgmm:onPage kgr:BSET2024_p113 .
+
+kgr:BSET2024_FIGURE_2.32 a kgmm:Chart ;
+    kgmm:assetNumber "2.32" ;
+    kgmm:bbox "70.87,231.29,524.45,487.31" ;
+    kgmm:caption "Maximum output of lithium-ion battery and components by" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:LithiumIon ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Tiga kelompok batang membandingkan output maksimum baterai, katoda, dan anoda menurut wilayah serta kebutuhan skenario NZE." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_2.32.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "2030 NZE deployment",
+        "Anode",
+        "Battery",
+        "Cathode",
+        "China",
+        "Europe",
+        "Global",
+        "North America",
+        "Other Asia Pacific",
+        "Rest of world" ;
+    kgmm:onPage kgr:BSET2024_p114 .
+
+kgr:BSET2024_FIGURE_2.33 a kgmm:Chart ;
+    kgmm:assetNumber "2.33" ;
+    kgmm:bbox "70.87,141.29,524.45,394.67" ;
+    kgmm:caption "Relative increase in demand for critical minerals used in" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Cobalt,
+        ent:Graphite,
+        ent:Lithium,
+        ent:Manganese,
+        ent:Nickel ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik membandingkan kenaikan relatif permintaan beberapa mineral baterai untuk 2030 dan 2040 pada skenario NZE dan APS." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_2.33.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "APS",
+        "Cobalt",
+        "Graphite",
+        "Lithium",
+        "Manganese",
+        "NZE",
+        "Nickel" ;
+    kgmm:onPage kgr:BSET2024_p117 .
+
+kgr:BSET2024_FIGURE_2.34 a kgmm:Chart ;
+    kgmm:assetNumber "2.34" ;
+    kgmm:bbox "70.87,176.33,524.45,413.15" ;
+    kgmm:caption "Top-three country share of key mineral refining in 2023 and in" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Argentina,
+        ent:Chile,
+        ent:China,
+        ent:Cobalt,
+        ent:Indonesia,
+        ent:Lithium,
+        ent:Nickel ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang horizontal bertumpuk membandingkan pangsa negara dalam pemurnian lithium, nickel, dan cobalt pada tahun dasar dan proyeksi." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_2.34.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Argentina",
+        "Canada",
+        "Chile",
+        "China",
+        "Finland",
+        "Indonesia",
+        "Lithium chemical",
+        "Refined cobalt",
+        "Refined nickel",
+        "Rest of world",
+        "Russia" ;
+    kgmm:onPage kgr:BSET2024_p118 .
+
+kgr:BSET2024_FIGURE_2.5 a kgmm:Chart ;
+    kgmm:assetNumber "2.5" ;
+    kgmm:bbox "70.87,414.05,524.45,655.67" ;
+    kgmm:caption "Average EV battery price and EVs competitiveness in the STEPS" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:ElectricCar,
+        ent:ElectricVehicle ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Panel kiri menunjukkan harga baterai kendaraan listrik, sedangkan panel kanan membandingkan penjualan mobil listrik yang kompetitif secara biaya pada beberapa skenario." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_2.5.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Cost competitive",
+        "Cost premium",
+        "EV battery price",
+        "Electric car sales",
+        "Historical",
+        "NZE" ;
+    kgmm:onPage kgr:BSET2024_p73 .
+
+kgr:BSET2024_FIGURE_2.6 a kgmm:Chart ;
+    kgmm:assetNumber "2.6" ;
+    kgmm:bbox "70.87,302.69,524.45,553.91" ;
+    kgmm:caption "EV annual battery demand by vehicle type in the STEPS and gap" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:ElectricVehicle ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik batang bertumpuk menunjukkan permintaan baterai kendaraan listrik menurut jenis kendaraan serta titik pembanding untuk skenario NZE." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_2.6.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Buses",
+        "Freight trucks",
+        "Light-duty vehicles",
+        "NZE",
+        "Two/three-wheelers" ;
+    kgmm:onPage kgr:BSET2024_p74 .
+
+kgr:BSET2024_FIGURE_2.7 a kgmm:Chart ;
+    kgmm:assetNumber "2.7" ;
+    kgmm:bbox "70.87,408.77,524.45,677.39" ;
+    kgmm:caption "Global annual EV battery volumes by region and scenario, and" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:ElectricVehicle ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Grafik membandingkan volume baterai tahunan kendaraan listrik menurut wilayah dan skenario, disertai pangsa armada China pada sumbu kanan." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_2.7.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Advanced economies",
+        "China",
+        "NZE",
+        "Other EMDE",
+        "STEPS",
+        "Share of global EV fleet in China (right axis)" ;
+    kgmm:onPage kgr:BSET2024_p76 .
+
+kgr:BSET2024_FIGURE_2.8 a kgmm:Chart ;
+    kgmm:assetNumber "2.8" ;
+    kgmm:bbox "70.87,349.85,524.45,599.75" ;
+    kgmm:caption "Battery volumes in use in EVs in emerging market and" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:ElectricVehicle,
+        ent:India,
+        ent:Indonesia ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang bertumpuk memperlihatkan proyeksi volume baterai kendaraan listrik di ekonomi berkembang di luar China menurut wilayah dan skenario." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_2.8.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Africa",
+        "Brazil",
+        "India",
+        "Indonesia",
+        "Middle East",
+        "NZE",
+        "Other EMDE excl. China" ;
+    kgmm:onPage kgr:BSET2024_p77 .
+
+kgr:BSET2024_FIGURE_2.9 a kgmm:Chart ;
+    kgmm:assetNumber "2.9" ;
+    kgmm:bbox "70.87,205.37,524.45,456.47" ;
+    kgmm:caption "Annual EV battery volumes by cathode chemistry in the STEPS," ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:ElectricVehicle,
+        ent:LFP,
+        ent:SodiumIon ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang bertumpuk membandingkan volume tahunan baterai kendaraan listrik menurut kelompok kimia katoda dalam skenario STEPS." ;
+    kgmm:imagePath "assets/figures/BSET2024_FIGURE_2.9.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "High-nickel",
+        "LFP",
+        "Low-nickel",
+        "Sodium-ion" ;
+    kgmm:onPage kgr:BSET2024_p78 .
+
+kgr:GEVO2026_FIGURE_7.9 a kgmm:Chart ;
+    kgmm:assetNumber "7.9" ;
+    kgmm:bbox "35.00,425.83,565.32,694.73" ;
+    kgmm:caption "Installed electric lithium-ion battery cell nameplate manufacturing" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:China,
+        ent:EuropeanUnion,
+        ent:Japan,
+        ent:LithiumIon,
+        ent:SouthKorea,
+        ent:UnitedStates ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang bertumpuk menunjukkan kapasitas terpasang manufaktur sel lithium-ion menurut lokasi pabrik dan kantor pusat produsen." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_7.9.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "2024",
+        "BESS",
+        "China",
+        "European Union",
+        "Japan",
+        "Korea",
+        "North America",
+        "Rest of World",
+        "United States" ;
+    kgmm:onPage kgr:GEVO2026_p143 .
+
+kgr:GEVO2026_FIGURE_5.7 a kgmm:Chart ;
+    kgmm:assetNumber "5.7" ;
+    kgmm:bbox "35.00,292.87,565.32,718.09" ;
+    kgmm:caption "Revenue and profit margins of selected battery and cathode active" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:CATL,
+        ent:LGES,
+        ent:SKOn,
+        ent:SamsungSDI ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Empat panel membandingkan pendapatan dan margin laba produsen baterai dan material katoda terpilih." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_5.7.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Batteries",
+        "CATL",
+        "Cathode active materials",
+        "Hunan Yuneng",
+        "Jiangsu Lopal",
+        "L&F Co.",
+        "LGES",
+        "Panasonic Energy",
+        "Profit margins",
+        "Revenue",
+        "Samsung SDI",
+        "Shenzhen Dynanonic",
+        "Sk On" ;
+    kgmm:onPage kgr:GEVO2026_p99 .
+
+kgr:GEVO2026_FIGURE_7.15 a kgmm:Chart ;
+    kgmm:assetNumber "7.15" ;
+    kgmm:bbox "35.00,374.05,565.32,595.55" ;
+    kgmm:caption "Share of lithium-ion battery deployment outside China that could be met" ;
+    kgmm:confidence 0.85 ;
+    kgmm:depicts ent:Japan,
+        ent:LFP,
+        ent:LithiumIon,
+        ent:SouthKorea ;
+    kgmm:extractedBy kgmm:VLM ;
+    kgmm:generatedDescription "Batang bertumpuk memperlihatkan bagian penerapan baterai lithium-ion di luar China yang dapat dipenuhi dari pasokan di luar China, menurut komponen dan wilayah pemasok." ;
+    kgmm:imagePath "assets/figures/GEVO2026_FIGURE_7.15.png" ;
+    kgmm:isNumbered true ;
+    kgmm:legendLabel "Anode active materials",
+        "Electrolyte salt",
+        "Electrolyte solvent",
+        "Europe",
+        "Japan and Korea",
+        "LFP CAM",
+        "LFP battery cells",
+        "LFP precursors",
+        "NCX CAM",
+        "NCX battery cells",
+        "NCX precursors",
+        "North America",
+        "RoW (excluding China)" ;
+    kgmm:onPage kgr:GEVO2026_p149 .
+

@@ -1,0 +1,1723 @@
+{
+  "version": 1,
+  "model": "ChatGPT visual inspection (current project session, 2026-12-06)",
+  "method": "VLM inspection of rendered PDF crops; labels and seed mappings reviewed against the visual; confidence is a qualitative estimate, not a calibrated probability.",
+  "items": {
+    "BSET2024_FIGURE_1.2": {
+      "kind": "Chart",
+      "description": "Grafik batang bertumpuk membandingkan harga pack dan sel baterai lithium-ion per tahun; harga umumnya menurun dengan kenaikan sementara pada 2022.",
+      "labels": [
+        "Pack price",
+        "Cell price"
+      ],
+      "entity_ids": [
+        "LithiumIon"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "5a3c764da9fee2beb91ed27bcafdb5e6b99f3f0324ace9617ef79dc9575d0d4c"
+    },
+    "BSET2024_FIGURE_1.3": {
+      "kind": "Chart",
+      "description": "Grafik batang bertumpuk menunjukkan pertumbuhan volume baterai kendaraan listrik menurut jenis kendaraan dari 2015 hingga 2023.",
+      "labels": [
+        "Freight trucks",
+        "Two/three-wheelers",
+        "Buses",
+        "Light-duty vehicles"
+      ],
+      "entity_ids": [
+        "ElectricVehicle"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "a20fe75ce93428b36acfe0a06a7627931523f15ef661222c40af761225d1b472"
+    },
+    "BSET2024_FIGURE_1.4": {
+      "kind": "Chart",
+      "description": "Grafik area bertumpuk memperlihatkan volume baterai dalam armada kendaraan listrik menurut wilayah, disertai garis pangsa mobil listrik pada sumbu kanan.",
+      "labels": [
+        "Other",
+        "Japan",
+        "Korea",
+        "United Kingdom",
+        "United States",
+        "European Union",
+        "China",
+        "Market share of electric cars (right axis)"
+      ],
+      "entity_ids": [
+        "China",
+        "Japan",
+        "SouthKorea",
+        "UnitedStates",
+        "EuropeanUnion",
+        "ElectricVehicle",
+        "ElectricCar"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "f0e0b6fdf133acb477cfcb1c7b83046aefe10d31b4fb7fa673c5aa07f74df81c"
+    },
+    "BSET2024_FIGURE_1.5": {
+      "kind": "Chart",
+      "description": "Grafik batang membandingkan kapasitas baterai per penumpang-kilometer untuk SUV, mobil, bus, dan kendaraan roda dua atau tiga.",
+      "labels": [
+        "SUVs",
+        "Average size cars",
+        "Small cars",
+        "Buses",
+        "Two/three wheelers"
+      ],
+      "entity_ids": [
+        "ElectricVehicle"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "6d1f6becd14eb07814f9d8889c6305a6907149edf7266435f6d33f9db91ad48e"
+    },
+    "BSET2024_FIGURE_1.6": {
+      "kind": "Chart",
+      "description": "Batang persentase bertumpuk membandingkan komposisi kimia katoda baterai pada penjualan mobil listrik sepanjang 2018 sampai 2023; LFP bertambah sementara kelompok NMC tetap dominan secara gabungan.",
+      "labels": [
+        "Other",
+        "LFP",
+        "NMC 721 / 811",
+        "NMC 532 / 622",
+        "NMC 111",
+        "NCA"
+      ],
+      "entity_ids": [
+        "LFP",
+        "NMC",
+        "NCA",
+        "ElectricCar"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "e2af6cb0f24d233f8585f506e0764307c5cc4a3279ea076ec165c672c03f545e"
+    },
+    "BSET2024_FIGURE_1.7": {
+      "kind": "Chart",
+      "description": "Grafik batang horizontal membandingkan dukungan pemerintah untuk kendaraan listrik, infrastruktur pengisian, dan baterai di sejumlah negara.",
+      "labels": [
+        "China",
+        "India",
+        "United Kingdom",
+        "France",
+        "Spain",
+        "Korea",
+        "Italy",
+        "United States",
+        "Germany",
+        "Electric vehicle incentives",
+        "Charging infrastructure",
+        "Batteries"
+      ],
+      "entity_ids": [
+        "China",
+        "India",
+        "SouthKorea",
+        "UnitedStates",
+        "ElectricVehicle"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "4d94fa3f01b0c619399f3d51cf348ec14c8c13723e5a70ad62c2de1b54411539"
+    },
+    "BSET2024_FIGURE_1.17": {
+      "kind": "Diagram",
+      "description": "Diagram alur vertikal menunjukkan tahapan rantai pasok baterai dari pertambangan, pemrosesan bahan baku, produksi komponen dan sel, penggunaan, hingga daur ulang atau penggunaan kembali.",
+      "labels": [
+        "Mining",
+        "Raw material processing",
+        "Cell component production",
+        "Battery cell/packs production",
+        "Battery storage",
+        "Electric vehicles",
+        "Recycling/Reuse"
+      ],
+      "entity_ids": [
+        "ElectricVehicle",
+        "Recycling"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "9375e2457ca708ab1d146dc92d398904d1ac4f12dd149dc1a1b0fcec25283646"
+    },
+    "BSET2024_FIGURE_1.18": {
+      "kind": "Chart",
+      "description": "Batang horizontal bertumpuk membandingkan distribusi geografis pertambangan, pemrosesan mineral, komponen sel, dan produksi baterai.",
+      "labels": [
+        "Mining",
+        "Material processing",
+        "Lithium",
+        "Nickel",
+        "Cobalt",
+        "Graphite",
+        "Cathode",
+        "Anode",
+        "Batteries",
+        "China",
+        "Europe",
+        "United States",
+        "Japan",
+        "Korea",
+        "Australia",
+        "DRC",
+        "Indonesia",
+        "Russia",
+        "Rest of world"
+      ],
+      "entity_ids": [
+        "Lithium",
+        "Nickel",
+        "Cobalt",
+        "Graphite",
+        "China",
+        "UnitedStates",
+        "Japan",
+        "SouthKorea",
+        "Australia",
+        "DRCongo",
+        "Indonesia"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "3f279b6bfbcde29a97f158b696a4e599d97074da14612a35851663fff94e9158"
+    },
+    "BSET2024_FIGURE_1.19": {
+      "kind": "Chart",
+      "description": "Grafik batang bertumpuk membandingkan komponen emisi siklus hidup pack NMC811 dan LFP pada dua tahun, termasuk kontribusi pertambangan, pemrosesan, dan daur ulang.",
+      "labels": [
+        "NMC811",
+        "LFP",
+        "Recycling saving",
+        "Other",
+        "Recycling",
+        "Production",
+        "AM synthesis",
+        "Processing",
+        "Mining"
+      ],
+      "entity_ids": [
+        "NMC",
+        "LFP",
+        "Recycling"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "337199887dfab4ea60082e2ecddf587452d5abdba4cac5227b40f4219e19176b"
+    },
+    "BSET2024_FIGURE_1.20": {
+      "kind": "Chart",
+      "description": "Grafik batang bertumpuk menunjukkan kapasitas manufaktur baterai lithium-ion menurut wilayah dari 2020 hingga 2023.",
+      "labels": [
+        "Other",
+        "Japan",
+        "Korea",
+        "United States",
+        "Europe",
+        "China"
+      ],
+      "entity_ids": [
+        "LithiumIon",
+        "Japan",
+        "SouthKorea",
+        "UnitedStates",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "fce571cffdd8ba4fd2693e544a96611a63df73438bfe6456cbf4b46d8ebd5a63"
+    },
+    "BSET2024_FIGURE_1.21": {
+      "kind": "Chart",
+      "description": "Grafik batang bertumpuk membandingkan kapasitas manufaktur sel baterai menurut lokasi pabrik dan lokasi kantor pusat produsennya, dengan panel China berskala berbeda.",
+      "labels": [
+        "Europe",
+        "United States",
+        "Japan",
+        "Korea",
+        "Others",
+        "China",
+        "Headquarters"
+      ],
+      "entity_ids": [
+        "LithiumIon",
+        "UnitedStates",
+        "Japan",
+        "SouthKorea",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "dc6195b054f4ba3efc5d09440425cc55fe78b198960a6d65a66c2dd89ab8e1ba"
+    },
+    "BSET2024_FIGURE_1.22": {
+      "kind": "Chart",
+      "description": "Batang horizontal bertumpuk menunjukkan intensitas lithium, nickel, cobalt, manganese, dan copper untuk beberapa kimia katoda.",
+      "labels": [
+        "NCA",
+        "NCA+",
+        "NMC 333",
+        "NMC 532",
+        "NMC 622",
+        "NMC 811",
+        "LFP",
+        "LMO",
+        "Lithium",
+        "Nickel",
+        "Cobalt",
+        "Manganese",
+        "Copper"
+      ],
+      "entity_ids": [
+        "NCA",
+        "NMC",
+        "LFP",
+        "Lithium",
+        "Nickel",
+        "Cobalt",
+        "Manganese",
+        "Copper"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "cad984e8d264ab30f9f0165ab6eceaffee2aa3fda281a0dd81d34837a5b84c9e"
+    },
+    "BSET2024_FIGURE_1.23": {
+      "kind": "Chart",
+      "description": "Dua panel batang horizontal memperlihatkan pangsa negara dalam ekstraksi dan pemurnian mineral baterai.",
+      "labels": [
+        "Extraction",
+        "Refining",
+        "Copper",
+        "Nickel",
+        "Cobalt",
+        "Lithium",
+        "Graphite",
+        "Australia",
+        "Chile",
+        "Peru",
+        "DRC",
+        "Indonesia",
+        "Philippines",
+        "N.Caledonia",
+        "China",
+        "Russia",
+        "Mozambique",
+        "Madagascar",
+        "Japan",
+        "Finland",
+        "Canada",
+        "Argentina",
+        "United States"
+      ],
+      "entity_ids": [
+        "Copper",
+        "Nickel",
+        "Cobalt",
+        "Lithium",
+        "Graphite",
+        "Australia",
+        "Chile",
+        "DRCongo",
+        "Indonesia",
+        "China",
+        "Japan",
+        "Argentina",
+        "UnitedStates"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "2cbc9571651aa9f1528cca2ebadd0e0bc3d474535acd9f1f27e5a12b592fb0f1"
+    },
+    "BSET2024_FIGURE_1.24": {
+      "kind": "Chart",
+      "description": "Empat grafik garis membandingkan perkembangan indeks harga lithium, nickel, cobalt, dan graphite dengan rata-rata historis.",
+      "labels": [
+        "Lithium",
+        "Nickel",
+        "Cobalt",
+        "Graphite",
+        "Price",
+        "2015-20 average"
+      ],
+      "entity_ids": [
+        "Lithium",
+        "Nickel",
+        "Cobalt",
+        "Graphite"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "5ca6da20f8f7a88414e10e3f9278a763aba31490954aeb8e9f6dd05b9e488d5f"
+    },
+    "BSET2024_FIGURE_2.5": {
+      "kind": "Chart",
+      "description": "Panel kiri menunjukkan harga baterai kendaraan listrik, sedangkan panel kanan membandingkan penjualan mobil listrik yang kompetitif secara biaya pada beberapa skenario.",
+      "labels": [
+        "EV battery price",
+        "Electric car sales",
+        "Historical",
+        "NZE",
+        "Cost competitive",
+        "Cost premium"
+      ],
+      "entity_ids": [
+        "ElectricVehicle",
+        "ElectricCar"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "fb98ecfa71b96c754a551aac73aa7a23cf4ad03cbe7b640c9793f8c9c27c71be"
+    },
+    "BSET2024_FIGURE_2.6": {
+      "kind": "Chart",
+      "description": "Grafik batang bertumpuk menunjukkan permintaan baterai kendaraan listrik menurut jenis kendaraan serta titik pembanding untuk skenario NZE.",
+      "labels": [
+        "Two/three-wheelers",
+        "Freight trucks",
+        "Buses",
+        "Light-duty vehicles",
+        "NZE"
+      ],
+      "entity_ids": [
+        "ElectricVehicle"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "584704ab3bad719b93d88ac9073378182f3da97972390b00c20dbd2b6d39bf5a"
+    },
+    "BSET2024_FIGURE_2.7": {
+      "kind": "Chart",
+      "description": "Grafik membandingkan volume baterai tahunan kendaraan listrik menurut wilayah dan skenario, disertai pangsa armada China pada sumbu kanan.",
+      "labels": [
+        "Other EMDE",
+        "Advanced economies",
+        "China",
+        "Share of global EV fleet in China (right axis)",
+        "STEPS",
+        "NZE"
+      ],
+      "entity_ids": [
+        "ElectricVehicle",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "8635f4556effb488dfc63c75cb5e1f8952922ae5ca59d76eb5e687df3809c609"
+    },
+    "BSET2024_FIGURE_2.8": {
+      "kind": "Chart",
+      "description": "Batang bertumpuk memperlihatkan proyeksi volume baterai kendaraan listrik di ekonomi berkembang di luar China menurut wilayah dan skenario.",
+      "labels": [
+        "Other EMDE excl. China",
+        "Africa",
+        "Brazil",
+        "Middle East",
+        "Indonesia",
+        "India",
+        "NZE"
+      ],
+      "entity_ids": [
+        "ElectricVehicle",
+        "Indonesia",
+        "India"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "44ed0c3fb8c953ac6caea6ab9bae706dc132abebdd268435b304ad643754e190"
+    },
+    "BSET2024_FIGURE_2.9": {
+      "kind": "Chart",
+      "description": "Batang bertumpuk membandingkan volume tahunan baterai kendaraan listrik menurut kelompok kimia katoda dalam skenario STEPS.",
+      "labels": [
+        "Sodium-ion",
+        "LFP",
+        "Low-nickel",
+        "High-nickel"
+      ],
+      "entity_ids": [
+        "ElectricVehicle",
+        "SodiumIon",
+        "LFP"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "68f26b7e83cb2336d560de0f54f94a9908147c0325dfdf5859462c60dcd2c524"
+    },
+    "BSET2024_FIGURE_2.10": {
+      "kind": "Chart",
+      "description": "Dua panel batang membandingkan potensi baterai akhir masa pakai dan scrap manufaktur untuk daur ulang menurut wilayah.",
+      "labels": [
+        "End-of-life battery volumes",
+        "Manufacturing scrap battery volumes",
+        "Other EMDE",
+        "China",
+        "Advanced economies",
+        "Global"
+      ],
+      "entity_ids": [
+        "ElectricVehicle",
+        "Recycling",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "89ff24498a6b867e47b5a5292e0aed6ebfb68953f81143a2511b5ccf024c9396"
+    },
+    "BSET2024_FIGURE_2.11": {
+      "kind": "Chart",
+      "description": "Tiga kelompok batang membandingkan kondisi dengan dan tanpa smart charging untuk beban puncak, tagihan listrik, dan pemanfaatan listrik surya rumah tangga.",
+      "labels": [
+        "EV share of household peak demand",
+        "EV share of household electricity bill",
+        "Solar PV share of EV consumption",
+        "Smart charging",
+        "Without",
+        "With"
+      ],
+      "entity_ids": [
+        "ElectricVehicle"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "d7752252eda84d9d19b245c9e97bbe42f5f0cad7132709da46ccac7400b50820"
+    },
+    "BSET2024_FIGURE_2.12": {
+      "kind": "Chart",
+      "description": "Grafik membandingkan penjualan kendaraan listrik yang mendukung V2G di Europe, United States, dan China; titik menunjukkan kapasitas baterai pada sumbu kanan.",
+      "labels": [
+        "Europe",
+        "United States",
+        "China",
+        "Sales",
+        "Battery capacity (right axis)"
+      ],
+      "entity_ids": [
+        "UnitedStates",
+        "China",
+        "ElectricVehicle"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "18d33ec2171fbdc2660a29d9019d19de0c7717c332935c30f0b0416887e79e5e"
+    },
+    "BSET2024_FIGURE_2.13": {
+      "kind": "Chart",
+      "description": "Grafik batang bertumpuk membandingkan stasiun penukaran baterai menurut jenis kendaraan dan negara atau wilayah.",
+      "labels": [
+        "Cars",
+        "Heavy-duty trucks",
+        "Two/three-wheelers",
+        "Rest of world",
+        "Other Asia",
+        "India",
+        "European Union",
+        "United States",
+        "China"
+      ],
+      "entity_ids": [
+        "ElectricCar",
+        "India",
+        "EuropeanUnion",
+        "UnitedStates",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "bb204a99b9b74e4402aa531715a170dc5ac7d217a9cb38c80cd4a23177355c6f"
+    },
+    "BSET2024_FIGURE_2.31": {
+      "kind": "Chart",
+      "description": "Batang bertumpuk menunjukkan kapasitas manufaktur baterai lithium-ion menurut wilayah dengan garis pembanding kebutuhan penerapan NZE.",
+      "labels": [
+        "Rest of world",
+        "Japan",
+        "Korea",
+        "United States",
+        "Europe",
+        "China",
+        "NZE deployment in 2030"
+      ],
+      "entity_ids": [
+        "LithiumIon",
+        "Japan",
+        "SouthKorea",
+        "UnitedStates",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "20c3f70e50df688d2166d74fba07d3938a9b9139ee24995dd1dfeef32fc3fadd"
+    },
+    "BSET2024_FIGURE_2.32": {
+      "kind": "Chart",
+      "description": "Tiga kelompok batang membandingkan output maksimum baterai, katoda, dan anoda menurut wilayah serta kebutuhan skenario NZE.",
+      "labels": [
+        "Battery",
+        "Cathode",
+        "Anode",
+        "Rest of world",
+        "Other Asia Pacific",
+        "North America",
+        "Europe",
+        "China",
+        "Global",
+        "2030 NZE deployment"
+      ],
+      "entity_ids": [
+        "LithiumIon",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "28acfb0775b05dd140b360f398c12b90304bff23426016d33134e850b9cdd2e7"
+    },
+    "BSET2024_FIGURE_2.33": {
+      "kind": "Chart",
+      "description": "Grafik membandingkan kenaikan relatif permintaan beberapa mineral baterai untuk 2030 dan 2040 pada skenario NZE dan APS.",
+      "labels": [
+        "Lithium",
+        "Nickel",
+        "Cobalt",
+        "Manganese",
+        "Graphite",
+        "NZE",
+        "APS"
+      ],
+      "entity_ids": [
+        "Lithium",
+        "Nickel",
+        "Cobalt",
+        "Manganese",
+        "Graphite"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "40d2a34ccbf4b511a293b83a8366691b44eab3e53c8a345d9ae382d877ebd6df"
+    },
+    "BSET2024_FIGURE_2.34": {
+      "kind": "Chart",
+      "description": "Batang horizontal bertumpuk membandingkan pangsa negara dalam pemurnian lithium, nickel, dan cobalt pada tahun dasar dan proyeksi.",
+      "labels": [
+        "Lithium chemical",
+        "Refined nickel",
+        "Refined cobalt",
+        "Indonesia",
+        "China",
+        "Chile",
+        "Argentina",
+        "Russia",
+        "Finland",
+        "Canada",
+        "Rest of world"
+      ],
+      "entity_ids": [
+        "Lithium",
+        "Nickel",
+        "Cobalt",
+        "Indonesia",
+        "China",
+        "Chile",
+        "Argentina"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "b5e2f2715824f6ba553d318382f81c2f6a015e197eae53e7978d31b78532e900"
+    },
+    "GEVO2026_FIGURE_5.1": {
+      "kind": "Chart",
+      "description": "Panel kiri menunjukkan penerapan baterai kendaraan listrik menurut moda; panel kanan menunjukkan pangsa menurut wilayah.",
+      "labels": [
+        "LDV",
+        "Two/three-wheeler",
+        "Bus",
+        "Truck",
+        "China",
+        "European Union",
+        "United States",
+        "Other EMDEs",
+        "Other AEs"
+      ],
+      "entity_ids": [
+        "ElectricVehicle",
+        "China",
+        "EuropeanUnion",
+        "UnitedStates"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "f822fb6833624445cf208f3d93b6d14b1fb840b1088a53857247e724a18ef272"
+    },
+    "GEVO2026_FIGURE_5.2": {
+      "kind": "Chart",
+      "description": "Grafik garis membandingkan ukuran rata-rata pack baterai mobil listrik menurut wilayah untuk BEV dan PHEV.",
+      "labels": [
+        "China",
+        "European Union",
+        "United States",
+        "BEV",
+        "PHEV"
+      ],
+      "entity_ids": [
+        "ElectricCar",
+        "China",
+        "EuropeanUnion",
+        "UnitedStates",
+        "BEV",
+        "PHEV"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "8f1193e993906d9c9ad44f990249697347dcb7dc41da417015bcdb5006893bd1"
+    },
+    "GEVO2026_FIGURE_5.3": {
+      "kind": "Chart",
+      "description": "Grafik garis menunjukkan indeks harga beberapa material baterai dan titik harga pack baterai pada sumbu kanan.",
+      "labels": [
+        "Cobalt sulphate",
+        "Graphite sphere",
+        "Lithium carbonate",
+        "Nickel sulphate",
+        "Battery pack price (right)"
+      ],
+      "entity_ids": [
+        "Cobalt",
+        "Graphite",
+        "Lithium",
+        "Nickel",
+        "LithiumIon"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "542602c3d3047a18f0cb3c76b5336f9c290ec5eb57a0a0629707b8b9b2ae7a9a"
+    },
+    "GEVO2026_FIGURE_5.4": {
+      "kind": "Chart",
+      "description": "Dua panel garis membandingkan indeks harga pack baterai menurut kimia dan menurut wilayah.",
+      "labels": [
+        "Average",
+        "LFP",
+        "NMC",
+        "China",
+        "Europe",
+        "North America"
+      ],
+      "entity_ids": [
+        "LFP",
+        "NMC",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "3d737002f7963cef2ecae5ae899a73efc7948e350a61ef8ca99e82ec95999dff"
+    },
+    "GEVO2026_FIGURE_5.5": {
+      "kind": "Chart",
+      "description": "Batang persentase bertumpuk membandingkan penjualan baterai kendaraan listrik menurut kimia di China, ekonomi berkembang, European Union, dan United States.",
+      "labels": [
+        "Low-nickel",
+        "Mid- and high-nickel",
+        "Lithium iron phosphate",
+        "China",
+        "EMDEs excluding China",
+        "European Union",
+        "United States"
+      ],
+      "entity_ids": [
+        "ElectricVehicle",
+        "LFP",
+        "China",
+        "EuropeanUnion",
+        "UnitedStates"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "794824eaabe671abddad30fe6549d2bb0325d38e6ce4c5418750549a211c79dd"
+    },
+    "GEVO2026_FIGURE_5.6": {
+      "kind": "Chart",
+      "description": "Grafik waterfall menunjukkan kapasitas manufaktur baterai yang ditambah, dibatalkan, atau dialihkan menurut wilayah dan kimia.",
+      "labels": [
+        "China",
+        "European Union",
+        "United States",
+        "NCX",
+        "LFP",
+        "Others",
+        "Cancelled or reallocated"
+      ],
+      "entity_ids": [
+        "China",
+        "EuropeanUnion",
+        "UnitedStates",
+        "LFP"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "689cb8cf272226a2abb4305706735f9d61cb5c9843984a95ea5ceba846390d2b"
+    },
+    "GEVO2026_FIGURE_5.7": {
+      "kind": "Chart",
+      "description": "Empat panel membandingkan pendapatan dan margin laba produsen baterai dan material katoda terpilih.",
+      "labels": [
+        "Batteries",
+        "Cathode active materials",
+        "Revenue",
+        "Profit margins",
+        "CATL",
+        "Panasonic Energy",
+        "LGES",
+        "Samsung SDI",
+        "Sk On",
+        "Hunan Yuneng",
+        "Shenzhen Dynanonic",
+        "Jiangsu Lopal",
+        "L&F Co."
+      ],
+      "entity_ids": [
+        "CATL",
+        "LGES",
+        "SamsungSDI",
+        "SKOn"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "785b4651ee3e3342dec5682ee0eadd3a831d2878bdf731ed1eda713ed9259513"
+    },
+    "GEVO2026_FIGURE_5.8": {
+      "kind": "Chart",
+      "description": "Dua panel batang membandingkan kapasitas manufaktur sodium-ion menurut kandungan mineral dan wilayah serta kapasitas global lithium-ion dan sodium-ion.",
+      "labels": [
+        "China",
+        "Rest of World",
+        "Lower critical minerals intensity than LIB",
+        "Similar critical minerals intensity than LIB",
+        "Lithium-ion battery",
+        "Sodium-ion battery"
+      ],
+      "entity_ids": [
+        "China",
+        "SodiumIon",
+        "LithiumIon"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "25541de315a21f9429cb00dcf972e750f6374a55056b4ec843abbba91e36153c"
+    },
+    "GEVO2026_FIGURE_7.9": {
+      "kind": "Chart",
+      "description": "Batang bertumpuk menunjukkan kapasitas terpasang manufaktur sel lithium-ion menurut lokasi pabrik dan kantor pusat produsen.",
+      "labels": [
+        "China",
+        "European Union",
+        "United States",
+        "Japan",
+        "Korea",
+        "Rest of World",
+        "North America",
+        "BESS",
+        "2024"
+      ],
+      "entity_ids": [
+        "LithiumIon",
+        "China",
+        "EuropeanUnion",
+        "UnitedStates",
+        "Japan",
+        "SouthKorea"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "3305fe62abd3869c124da4ad66da67eab49d90196570658fa7e2bb6f3dc9442b"
+    },
+    "GEVO2026_FIGURE_7.10": {
+      "kind": "Chart",
+      "description": "Grafik batang bertumpuk menunjukkan penerapan baterai kendaraan listrik dan penyimpanan stasioner menurut lokasi produksi baterai.",
+      "labels": [
+        "Rest of World",
+        "North America",
+        "Europe",
+        "China"
+      ],
+      "entity_ids": [
+        "ElectricVehicle",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "74a2f840223e54bf70fa9767d696fdfa558d15b32b3eb87268323e07cb0fb219"
+    },
+    "GEVO2026_FIGURE_7.11": {
+      "kind": "Chart",
+      "description": "Batang persentase bertumpuk menunjukkan pangsa penjualan baterai mobil listrik menurut wilayah pasar dan kantor pusat produsennya.",
+      "labels": [
+        "World",
+        "China",
+        "European Union",
+        "United States",
+        "Korea",
+        "Japan",
+        "Rest of World"
+      ],
+      "entity_ids": [
+        "ElectricCar",
+        "China",
+        "EuropeanUnion",
+        "UnitedStates",
+        "SouthKorea",
+        "Japan"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "34a064deb1bfc9507d71937a61af89d918f640741eb12687c2ceebf79ff84b92"
+    },
+    "GEVO2026_FIGURE_7.12": {
+      "kind": "Diagram",
+      "description": "Diagram membandingkan bentuk sel prismatic, pouch, dan cylindrical, termasuk bentuk casing serta daftar kelebihan dan kekurangannya.",
+      "labels": [
+        "Prismatic",
+        "Pouch",
+        "Cylindrical",
+        "Rigid casing",
+        "Thin, flexible casing",
+        "Rigid casing, gaps between cells",
+        "Advantages",
+        "Disadvantages"
+      ],
+      "entity_ids": [],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "331e0424d595183edf057a77208a150b9580df7e35e3bb5d687625bf57963317"
+    },
+    "GEVO2026_FIGURE_7.13": {
+      "kind": "Chart",
+      "description": "Tiga panel batang persentase membandingkan bentuk baterai mobil listrik menurut lokasi kantor pusat produsen.",
+      "labels": [
+        "China",
+        "Korea",
+        "Japan",
+        "Cylindrical",
+        "Pouch",
+        "Prismatic"
+      ],
+      "entity_ids": [
+        "ElectricCar",
+        "China",
+        "SouthKorea",
+        "Japan"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "0058dd3338f39e0d0ec39c4fe54fd6a951933096a10e2a3ef80cb82d45dbf4fb"
+    },
+    "GEVO2026_FIGURE_7.14": {
+      "kind": "Chart",
+      "description": "Tiga panel batang bertumpuk membandingkan permintaan baterai mobil listrik berdasarkan wilayah penjualan dan bentuk sel.",
+      "labels": [
+        "China",
+        "European Union",
+        "United States",
+        "Cylindrical",
+        "Pouch",
+        "Prismatic"
+      ],
+      "entity_ids": [
+        "ElectricCar",
+        "China",
+        "EuropeanUnion",
+        "UnitedStates"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "8c1d0ef2c4a650176407883474e85bfe81a425dec7d81c7392c725955fecc4b2"
+    },
+    "GEVO2026_FIGURE_7.15": {
+      "kind": "Chart",
+      "description": "Batang bertumpuk memperlihatkan bagian penerapan baterai lithium-ion di luar China yang dapat dipenuhi dari pasokan di luar China, menurut komponen dan wilayah pemasok.",
+      "labels": [
+        "Anode active materials",
+        "NCX precursors",
+        "NCX CAM",
+        "LFP precursors",
+        "LFP CAM",
+        "Electrolyte solvent",
+        "Electrolyte salt",
+        "NCX battery cells",
+        "LFP battery cells",
+        "Europe",
+        "North America",
+        "Japan and Korea",
+        "RoW (excluding China)"
+      ],
+      "entity_ids": [
+        "LithiumIon",
+        "LFP",
+        "Japan",
+        "SouthKorea"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "dceb3522c4b4a0490a10f946121bc10529a379b352f61ae169119e3cfb218878"
+    },
+    "GEVO2026_FIGURE_9.10": {
+      "kind": "Chart",
+      "description": "Grafik horizontal membandingkan pangsa penjualan mobil listrik saat ini dan proyeksi menurut skenario di negara Asia Tenggara.",
+      "labels": [
+        "Viet Nam",
+        "Singapore",
+        "Thailand",
+        "Indonesia",
+        "Philippines",
+        "Malaysia",
+        "2025",
+        "Current Policies Scenario",
+        "Stated Policies Scenario"
+      ],
+      "entity_ids": [
+        "ElectricCar",
+        "Indonesia"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "c89d68d3348a8af60b6c55e7a63072be6b5d50f06f8a8b8a80680e5d072b0816"
+    },
+    "GEVO2026_FIGURE_9.15": {
+      "kind": "Chart",
+      "description": "Dua panel memperlihatkan pendapatan dan laba produsen kendaraan global menurut wilayah, dengan garis total laba nominal.",
+      "labels": [
+        "Europe",
+        "North America",
+        "Japan",
+        "China",
+        "Other",
+        "Total (nominal)"
+      ],
+      "entity_ids": [
+        "Japan",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "c10376ae504c98f7cae89c23f1f048403c9111f2ab4da26c1c213d5cb064186e"
+    },
+    "GEVO2026_FIGURE_9.16": {
+      "kind": "Chart",
+      "description": "Dua panel batang membandingkan proyeksi penerapan baterai kendaraan listrik menurut moda dan pangsa wilayah pada skenario CPS dan STEPS.",
+      "labels": [
+        "LDV",
+        "Two/three-wheeler",
+        "Bus",
+        "Truck",
+        "China",
+        "European Union",
+        "United States",
+        "Other EMDEs",
+        "Other AEs",
+        "CPS",
+        "STEPS"
+      ],
+      "entity_ids": [
+        "ElectricVehicle",
+        "China",
+        "EuropeanUnion",
+        "UnitedStates"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "29a28852cb0a16ba649949cc5bcbce4caed5433ff4d5c52f7a6ff343cf8bd519"
+    },
+    "GEVO2026_FIGURE_9.17": {
+      "kind": "Chart",
+      "description": "Dua panel batang menunjukkan sumber feedstock daur ulang dan kapasitas maksimum output daur ulang menurut wilayah serta skenario.",
+      "labels": [
+        "Manufacturing scrap",
+        "End-of-life batteries",
+        "CPS",
+        "China",
+        "Europe",
+        "North America",
+        "Rest of World"
+      ],
+      "entity_ids": [
+        "ElectricVehicle",
+        "Recycling",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "bc784099fe23fdc7a458589f7fd7bdc51226090bfdbed0e557a31014220faa51"
+    },
+    "GEVO2026_FIGURE_9.18": {
+      "kind": "Chart",
+      "description": "Grafik garis membandingkan indeks harga baterai kendaraan listrik bekas, nilai material yang dapat dipulihkan, dan harga baterai baru.",
+      "labels": [
+        "New battery price",
+        "Used battery price",
+        "Used battery material value"
+      ],
+      "entity_ids": [
+        "ElectricVehicle"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "016e8595a80169c8eb88ea411c883cf3f9e827e22ad065cc42e6f3baedd77215"
+    },
+    "GCMO2026_p21_C1": {
+      "kind": "Chart",
+      "description": "Grafik garis membandingkan indeks harga kelompok mineral kritis dari 2023 hingga 2026.",
+      "labels": [
+        "Strategic minor minerals",
+        "Base metals",
+        "Alloy metals",
+        "Rare earths",
+        "Battery materials"
+      ],
+      "entity_ids": [],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "4defef2e148f0fefa8874163d7bbd6b787211d00696d122a477f62c48eebf42b"
+    },
+    "GCMO2026_p22_C1": {
+      "kind": "Chart",
+      "description": "Tiga kelompok grafik batang membandingkan perubahan harga logam dasar, material baterai, rare earths, dan mineral minor strategis pada dua periode.",
+      "labels": [
+        "Lithium",
+        "Nickel",
+        "Cobalt",
+        "Graphite",
+        "Copper",
+        "Base and alloy metals",
+        "Battery materials & rare earths",
+        "Strategic minor minerals"
+      ],
+      "entity_ids": [
+        "Lithium",
+        "Nickel",
+        "Cobalt",
+        "Graphite",
+        "Copper"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "1d755ad6c635ea9bf136fb2cfb594cf3afbf6997af3b348992866528c1412799"
+    },
+    "GCMO2026_p23_C1": {
+      "kind": "Chart",
+      "description": "Grafik batang membandingkan kenaikan harga sejumlah mineral kritis dengan warna menurut kelompok material.",
+      "labels": [
+        "Cobalt",
+        "Lithium",
+        "Copper",
+        "Manganese",
+        "Nickel",
+        "Base and alloy metals",
+        "Battery materials",
+        "Magnet rare earths",
+        "Strategic minor minerals"
+      ],
+      "entity_ids": [
+        "Cobalt",
+        "Lithium",
+        "Copper",
+        "Manganese",
+        "Nickel"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "180ccdfe74cb673e50ce5573093572f49367913f99fad1892003f00c28b0bfb8"
+    },
+    "GCMO2026_p59_C1": {
+      "kind": "Chart",
+      "description": "Empat panel batang membandingkan tambahan kapasitas solar PV, wind, penjualan electric cars, dan battery storage.",
+      "labels": [
+        "Solar PV",
+        "Wind",
+        "Electric cars",
+        "Battery storage"
+      ],
+      "entity_ids": [
+        "ElectricCar"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "1be44c159a4f2db47daf3d7c9d48dc1cc20d42664b0b550e1454564d955ac7b1"
+    },
+    "GCMO2026_p62_C1": {
+      "kind": "Chart",
+      "description": "Panel atas menunjukkan perubahan intensitas material modul surya; panel bawah membandingkan ukuran modul dan efisiensi rata-rata.",
+      "labels": [
+        "Copper",
+        "Tin",
+        "Silver",
+        "Silicon",
+        "Average module size",
+        "Weighted average efficiency (right axis)"
+      ],
+      "entity_ids": [
+        "Copper"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "954f8a70b3a6961f71b8ebf5ca1ee9e405e274b50f88b2a40b1b846a867809ec"
+    },
+    "GCMO2026_p63_C1": {
+      "kind": "Chart",
+      "description": "Panel batang menunjukkan penjualan mobil listrik menurut wilayah dan powertrain; panel garis menunjukkan pangsa penjualan.",
+      "labels": [
+        "China",
+        "Europe",
+        "United States",
+        "Rest of world",
+        "Global",
+        "BEV",
+        "PHEV"
+      ],
+      "entity_ids": [
+        "ElectricCar",
+        "China",
+        "UnitedStates",
+        "BEV",
+        "PHEV"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "bf177a81b0cc5fc33e495e1a94b8737293b3f74ab010729931d9cbb07f3ec081"
+    },
+    "GCMO2026_p139_C1": {
+      "kind": "Chart",
+      "description": "Dua grafik waterfall membandingkan perubahan output pertambangan dan pemurnian lithium menurut wilayah.",
+      "labels": [
+        "Mining",
+        "Refining",
+        "Australia",
+        "China",
+        "Africa",
+        "CSAM",
+        "Other",
+        "Indonesia",
+        "Korea"
+      ],
+      "entity_ids": [
+        "Lithium",
+        "Australia",
+        "China",
+        "Indonesia",
+        "SouthKorea"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "2bf62ec84307be77e5207f0c09f5681d373702839b17467008f3771c5f5ba931"
+    },
+    "GCMO2026_p140_C1": {
+      "kind": "Chart",
+      "description": "Grafik garis membandingkan harga tiga bentuk bahan lithium sepanjang April 2025 hingga April 2026.",
+      "labels": [
+        "Carbonate",
+        "Hydroxide",
+        "Hard-rock ore (spodumene)"
+      ],
+      "entity_ids": [
+        "Lithium"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "5d74c2fbb1fce2d543780cd6786bb1df4f8b1f356a1756d4cdc54fb25baa7ff4"
+    },
+    "GCMO2026_p141_C1": {
+      "kind": "Chart",
+      "description": "Batang persentase bertumpuk membandingkan komposisi pasokan bahan baku lithium dari brine dan beberapa jenis hard-rock ore.",
+      "labels": [
+        "Brine",
+        "Spodumene",
+        "Lepidolite",
+        "Petalite"
+      ],
+      "entity_ids": [
+        "Lithium"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "ea2246d397612bc4c725a13e4ac66226be1fec3a74b76d606ba09aa8c54f3de7"
+    },
+    "GCMO2026_p142_C1": {
+      "kind": "Chart",
+      "description": "Grafik batang membandingkan output dan kapasitas pemurnian lithium menurut negara, dengan titik tingkat utilisasi pada sumbu kanan.",
+      "labels": [
+        "United States",
+        "Germany",
+        "Korea",
+        "Indonesia",
+        "Australia",
+        "China",
+        "Refining output",
+        "Refining capacity",
+        "Utilisation rate (right axis)"
+      ],
+      "entity_ids": [
+        "Lithium",
+        "UnitedStates",
+        "SouthKorea",
+        "Indonesia",
+        "Australia",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "1d09bdd4aa21a1c10ec01d20bbd64e5a25bc2146cf4bf7d69b7865b252e23071"
+    },
+    "GCMO2026_p143_C1": {
+      "kind": "Chart",
+      "description": "Batang bertumpuk menunjukkan kapasitas pertambangan lithium menurut negara dan kelompok biaya produksi.",
+      "labels": [
+        "Argentina",
+        "Australia",
+        "Chile",
+        "China",
+        "United States",
+        "DRC",
+        "Mali",
+        "Canada",
+        "Brazil",
+        "Zimbabwe"
+      ],
+      "entity_ids": [
+        "Lithium",
+        "Argentina",
+        "Australia",
+        "Chile",
+        "China",
+        "UnitedStates",
+        "DRCongo",
+        "Zimbabwe"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "5362486b955a52be63135350fe3b05d0fa10c7c3658d882ddc47aa9e09537749"
+    },
+    "GCMO2026_p144_C1": {
+      "kind": "Chart",
+      "description": "Dua panel batang membandingkan permintaan lithium per penggunaan dengan kebutuhan pasokan pertambangan dan pasokan sekunder.",
+      "labels": [
+        "Demand in the STEPS",
+        "Mining and secondary supply",
+        "Electric vehicles",
+        "Storage",
+        "Other",
+        "Secondary supply",
+        "Additional mine requirements",
+        "Planned new projects",
+        "Existing capacities"
+      ],
+      "entity_ids": [
+        "Lithium",
+        "ElectricVehicle"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "6453c3947807134c5fb883d507a8dd8f52e546711e3e64806282b1979456615c"
+    },
+    "GCMO2026_p146_C1": {
+      "kind": "Chart",
+      "description": "Batang bertumpuk membandingkan tambahan output pertambangan lithium menurut wilayah dan proyek tambahan utama.",
+      "labels": [
+        "China",
+        "Argentina",
+        "North America",
+        "Australia",
+        "Mali",
+        "Chile",
+        "Europe",
+        "Da Hongliutan",
+        "Hombre Muerto",
+        "Thacker Pass",
+        "Greenbushes",
+        "Goulamina",
+        "Atacama",
+        "Keliber",
+        "Other"
+      ],
+      "entity_ids": [
+        "Lithium",
+        "China",
+        "Argentina",
+        "Australia",
+        "Chile"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "120ba326ea00c632ab6ac2da49acbc333c9b1295fa88d6ad9048fd8806448ea1"
+    },
+    "GCMO2026_p148_C1": {
+      "kind": "Chart",
+      "description": "Dua panel batang menunjukkan pertumbuhan pasokan serta permintaan nickel menurut wilayah dan neraca pasar pada tahun dasar.",
+      "labels": [
+        "China",
+        "Indonesia",
+        "RoW",
+        "Supply",
+        "Demand"
+      ],
+      "entity_ids": [
+        "Nickel",
+        "China",
+        "Indonesia"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "075177da73e46068e3c2487dd2cd8117088874a81e4e15a057af23e2e28b4bcc"
+    },
+    "GCMO2026_p149_C1": {
+      "kind": "Chart",
+      "description": "Grafik garis membandingkan harga LME nickel dan nickel sulphate.",
+      "labels": [
+        "LME Nickel",
+        "Nickel sulphate"
+      ],
+      "entity_ids": [
+        "Nickel"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "cb00211cad258d07be297dbd494a305a5b58a23d24483af8d6f74560eec1d185"
+    },
+    "GCMO2026_p150_C1": {
+      "kind": "Chart",
+      "description": "Batang bertumpuk membandingkan komponen harga benchmark bijih lama dan baru untuk saprolite serta limonite.",
+      "labels": [
+        "Saprolite",
+        "Limonite",
+        "Old",
+        "New",
+        "CIF China",
+        "Chromium",
+        "Iron",
+        "Cobalt",
+        "Nickel"
+      ],
+      "entity_ids": [
+        "China",
+        "Cobalt",
+        "Nickel"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "8577e2f8b86ad86a9d041780f3a95c9a22aeeb944a6ab9126b76f2524ac5db9e"
+    },
+    "GCMO2026_p151_C1": {
+      "kind": "Chart",
+      "description": "Dua batang bertumpuk membandingkan struktur biaya produsen HPAL Indonesia, termasuk pembelian bijih, pemurnian, dan sulphur.",
+      "labels": [
+        "Sulphur cost",
+        "Ore purchase",
+        "Refining costs",
+        "2025",
+        "2026e"
+      ],
+      "entity_ids": [
+        "Indonesia"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "1e3dd2d0657ef8f54cc7ce4a095a63cb6ee073253ee20c703f06eab13f3679b3"
+    },
+    "GCMO2026_p152_C1": {
+      "kind": "Chart",
+      "description": "Dua panel waterfall membandingkan tambahan pasokan pertambangan dan pemurnian nickel menurut wilayah dan tahap proyek.",
+      "labels": [
+        "Mining",
+        "Refining",
+        "Indonesia",
+        "Philippines",
+        "China",
+        "Australia",
+        "North America",
+        "CSAM",
+        "Africa",
+        "Europe",
+        "RoW"
+      ],
+      "entity_ids": [
+        "Nickel",
+        "Indonesia",
+        "China",
+        "Australia"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "c31dd9802b416deb9dfde801d9756671245bb9dd38621318c4a15bc4c0aa76c9"
+    },
+    "GCMO2026_p153_C1": {
+      "kind": "Chart",
+      "description": "Batang horizontal bertumpuk memperlihatkan perubahan komposisi penggunaan nickel menurut sektor.",
+      "labels": [
+        "EV and storage batteries",
+        "Other energy",
+        "Alloys",
+        "Other uses"
+      ],
+      "entity_ids": [
+        "Nickel",
+        "ElectricVehicle"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "3e2a03282edc943593a115435e50e35620187bf2d312f481bb18e3d609dde8a9"
+    },
+    "GCMO2026_p154_C1": {
+      "kind": "Chart",
+      "description": "Dua kelompok batang persentase memperlihatkan konsentrasi negara pemasok feedstock dan kapasitas sulphate untuk nickel baterai.",
+      "labels": [
+        "Convertible feedstock",
+        "Sulphate capacity",
+        "Indonesia",
+        "China",
+        "Rest of world"
+      ],
+      "entity_ids": [
+        "Nickel",
+        "Indonesia",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "7615f7210c92ea31a1f960c6b61f9bd5aa78d08ea78e09f0ccd1098ca3d6f6ff"
+    },
+    "GCMO2026_p156_C1": {
+      "kind": "Chart",
+      "description": "Grafik garis membandingkan harga cobalt hydroxide, cobalt sulphate, dan logam cobalt, disertai penanda kebijakan ekspor DRC.",
+      "labels": [
+        "Cobalt hydroxide",
+        "Cobalt sulphate",
+        "Cobalt metal",
+        "DRC export ban",
+        "DRC export quota"
+      ],
+      "entity_ids": [
+        "Cobalt",
+        "DRCongo"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "784fb23b7ed7618055bc3add90700d9102c6d585188f95dbbd9d9eda95c3ca93"
+    },
+    "GCMO2026_p157_C1": {
+      "kind": "Chart",
+      "description": "Batang bertumpuk menunjukkan pasokan cobalt hasil tambang yang dipasarkan menurut wilayah.",
+      "labels": [
+        "Rest of world",
+        "Indonesia",
+        "DRC"
+      ],
+      "entity_ids": [
+        "Cobalt",
+        "Indonesia",
+        "DRCongo"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "223ac452734f20e881b4a037aeb7f211891c5957840f622fa9b49a387783652a"
+    },
+    "GCMO2026_p159_C1": {
+      "kind": "Chart",
+      "description": "Dua panel batang menunjukkan volume dan komposisi permintaan cobalt menurut sektor.",
+      "labels": [
+        "Electric vehicles",
+        "Portable electronics",
+        "Aerospace and defence",
+        "Power devices",
+        "Energy storage systems",
+        "Others"
+      ],
+      "entity_ids": [
+        "Cobalt",
+        "ElectricVehicle"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "eb867c11c2cb8c6955360dfcc348b7749d52e754cefcc405439a8b71be3551be"
+    },
+    "GCMO2026_p161_C1": {
+      "kind": "Chart",
+      "description": "Dua kelompok batang persentase membandingkan negara produsen cobalt intermediates dan refined cobalt.",
+      "labels": [
+        "Cobalt intermediates",
+        "Refined cobalt",
+        "DRC",
+        "Indonesia",
+        "Rest of world",
+        "China"
+      ],
+      "entity_ids": [
+        "Cobalt",
+        "DRCongo",
+        "Indonesia",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "90dccedec62cc26316727ab592fa7c46389305544cace4a9a5bfbf588f3e760c"
+    },
+    "GCMO2026_p164_C1": {
+      "kind": "Chart",
+      "description": "Dua panel membandingkan pasokan serta permintaan graphite untuk baterai dan pertumbuhan graphite spherical serta anoda sintetis.",
+      "labels": [
+        "China",
+        "Japan",
+        "India",
+        "United States",
+        "Indonesia",
+        "Canada",
+        "Other",
+        "Demand",
+        "Natural spherical",
+        "Synthetic battery anodes"
+      ],
+      "entity_ids": [
+        "Graphite",
+        "China",
+        "Japan",
+        "India",
+        "UnitedStates",
+        "Indonesia"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "76a8bbbc6be87da41b97f81484de54c30bca642ccf7d8e9cee7d30879d009d44"
+    },
+    "GCMO2026_p165_C1": {
+      "kind": "Chart",
+      "description": "Grafik garis membandingkan harga material anoda alami dan sintetis menurut kelas daya.",
+      "labels": [
+        "Natural",
+        "Synthetic",
+        "High power",
+        "Medium power",
+        "Low power"
+      ],
+      "entity_ids": [
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "2b50a13362fe0c4b1cc981bf9c9bb6e9443ae33aecac031830ea2ba7a18f4572"
+    },
+    "GCMO2026_p167_C1": {
+      "kind": "Chart",
+      "description": "Grafik garis memperlihatkan perkembangan pangsa graphite sintetis dalam anoda baterai.",
+      "labels": [
+        "Global share of synthetic graphite in battery anodes, 2010-2025"
+      ],
+      "entity_ids": [
+        "Graphite"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "42a90db17ae543cf7e5ed2acb9a9e65fb4928ca9f36d849a7f9ec95cd1e39177"
+    },
+    "GCMO2026_p168_C1": {
+      "kind": "Chart",
+      "description": "Batang bertumpuk menunjukkan ekspor graphite spherical alami dari China menurut negara tujuan.",
+      "labels": [
+        "Other",
+        "Indonesia",
+        "Hungary",
+        "Japan",
+        "Korea",
+        "United States"
+      ],
+      "entity_ids": [
+        "China",
+        "Graphite",
+        "Indonesia",
+        "Japan",
+        "SouthKorea",
+        "UnitedStates"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "3569bbe664709f791c98faf981fa830549297f2e7c455e9f8b7fd7283c55e46e"
+    },
+    "GCMO2026_p169_C1": {
+      "kind": "Chart",
+      "description": "Dua panel batang bertumpuk membandingkan proyeksi permintaan graphite menurut sektor dan wilayah.",
+      "labels": [
+        "EV batteries",
+        "Battery storage",
+        "Other batteries",
+        "Electrodes (EAF)",
+        "Other uses",
+        "China",
+        "Asia ex-China",
+        "North America",
+        "Europe",
+        "Other"
+      ],
+      "entity_ids": [
+        "Graphite",
+        "ElectricVehicle",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "c98f69649027f9c39cfc8ce6530832b036a138ffdf69e3df75e4e4a58619bbaf"
+    },
+    "GCMO2026_p170_C1": {
+      "kind": "Chart",
+      "description": "Dua panel batang menunjukkan pasokan graphite total dan graphite baterai menurut wilayah, dengan titik kebutuhan skenario serta tambahan proyek anoda sintetis.",
+      "labels": [
+        "China",
+        "Africa",
+        "Asia (except China)",
+        "North America",
+        "Europe",
+        "Russia",
+        "Other regions",
+        "Additional synthetic anode projects",
+        "STEPS",
+        "HDS",
+        "CPS"
+      ],
+      "entity_ids": [
+        "Graphite",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "5ea9a9b3b47bd53c6e1c97d503cb9981233b75c53919386bb163e3de88f40a8d"
+    },
+    "GCMO2026_p171_C1": {
+      "kind": "Chart",
+      "description": "Batang bertumpuk membandingkan kontribusi negara terhadap pertumbuhan pasokan graphite hasil tambang, spherical alami, dan sintetis.",
+      "labels": [
+        "Other",
+        "India",
+        "Indonesia",
+        "Japan",
+        "Brazil",
+        "Canada",
+        "Madagascar",
+        "Tanzania",
+        "Mozambique",
+        "China",
+        "Total growth",
+        "Mined supply",
+        "Spherical natural",
+        "Synthetic"
+      ],
+      "entity_ids": [
+        "Graphite",
+        "India",
+        "Indonesia",
+        "Japan",
+        "China"
+      ],
+      "confidence": 0.85,
+      "reviewed": true,
+      "image_sha256": "7c2f7637a4c112244cfc0135f2b7a74908ff46bf65e09774057c148cc8b1bdc2"
+    }
+  }
+}
