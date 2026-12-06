@@ -1,5 +1,7 @@
-import Placeholder from "@/components/Placeholder";
+import SparqlConsole from "./SparqlConsole";
+
+export const metadata = { title: "SPARQL Console, KGMM" };
 
 export default function SparqlPage() {
-  return <Placeholder title="SPARQL Console" task="Task 10" pic="Justin" />;
+  return <SparqlConsole />;
 }

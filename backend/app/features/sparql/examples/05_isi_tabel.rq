@@ -1,0 +1,6 @@
+# baris tabel 2.1 (rencana penghapusan kendaraan ice) sesuai urutan
+SELECT ?urutan ?isi WHERE {
+  kgr:BSET2024_TABLE_2.1 kgmm:hasRow ?row .
+  ?row kgmm:readingOrder ?urutan ; kgmm:textContent ?isi .
+}
+ORDER BY ?urutan
