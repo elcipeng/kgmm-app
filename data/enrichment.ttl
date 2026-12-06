@@ -1,0 +1,760 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ent: <http://example.org/kgmm/entity/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ent:Argentina dcterms:description "country in South America"@en ;
+    dcterms:source wd:Q414 ;
+    owl:sameAs wd:Q414 ;
+    wdt:P1082 47327407.0 ;
+    wdt:P17 wd:Q414 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Argentina.svg> ;
+    wdt:P297 "AR" ;
+    wdt:P30 wd:Q18 ;
+    wdt:P31 wd:Q10551526,
+        wd:Q140892892,
+        wd:Q3624078,
+        wd:Q6256,
+        wd:Q6266 ;
+    wdt:P36 wd:Q1486 ;
+    wdt:P571 "1816-07-09"^^xsd:date ;
+    wdt:P856 <https://www.argentina.gob.ar/> .
+
+ent:Australia dcterms:description "country in Oceania"@en ;
+    dcterms:source wd:Q408 ;
+    owl:sameAs wd:Q408 ;
+    wdt:P1082 27614411.0 ;
+    wdt:P17 wd:Q408 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Australia%20satellite%20plane.jpg> ;
+    wdt:P297 "AU" ;
+    wdt:P30 wd:Q55643 ;
+    wdt:P31 wd:Q3624078,
+        wd:Q43702,
+        wd:Q6256 ;
+    wdt:P36 wd:Q3114 ;
+    wdt:P571 "1901-01-01"^^xsd:date ;
+    wdt:P856 <https://www.australia.gov.au/> .
+
+ent:BEV dcterms:description "vehicle using only rechargeable electric batteries as energy source"@en ;
+    dcterms:source wd:Q1076882 ;
+    owl:sameAs wd:Q1076882 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Nissan%20LEAF%20got%20thirsty%20trimmed.jpg> ;
+    wdt:P31 wd:Q140424465 .
+
+ent:BYD dcterms:description "Chinese battery and electric vehicles manufacturer"@en ;
+    dcterms:source wd:Q2608329 ;
+    owl:sameAs wd:Q2608329 ;
+    wdt:P159 wd:Q15174 ;
+    wdt:P17 wd:Q148 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/BYD%20Company%20Limited%20headquarters%2001.png> ;
+    wdt:P31 wd:Q4830453,
+        wd:Q6881511,
+        wd:Q778575,
+        wd:Q891723 ;
+    wdt:P452 wd:Q190117,
+        wd:Q73768396,
+        wd:Q99529212 ;
+    wdt:P571 "1995-02-10"^^xsd:date ;
+    wdt:P856 <https://www.bydglobal.com/> .
+
+ent:CATL dcterms:description "Chinese battery company"@en ;
+    dcterms:source wd:Q18653563 ;
+    owl:sameAs wd:Q18653563 ;
+    wdt:P159 wd:Q68919 ;
+    wdt:P17 wd:Q148 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/CATL,%20IAA%202024,%20Hanover%20(P1190827).jpg> ;
+    wdt:P31 wd:Q136675338,
+        wd:Q21980538,
+        wd:Q4830453 ;
+    wdt:P452 wd:Q99529212 ;
+    wdt:P571 "2011"^^xsd:gYear ;
+    wdt:P856 <https://www.catl.com> .
+
+ent:CMOC dcterms:description "Chinese mining company"@en ;
+    dcterms:source wd:Q5099785 ;
+    owl:sameAs wd:Q5099785 ;
+    wdt:P159 wd:Q1199008,
+        wd:Q187136,
+        wd:Q43684 ;
+    wdt:P17 wd:Q148 ;
+    wdt:P31 wd:Q891723 ;
+    wdt:P452 wd:Q44497 ;
+    wdt:P856 <https://en.cmoc.com/>,
+        <https://www.cmoc.com/> .
+
+ent:Chile dcterms:description "country in South America"@en ;
+    dcterms:source wd:Q298 ;
+    owl:sameAs wd:Q298 ;
+    wdt:P1082 19458000.0 ;
+    wdt:P17 wd:Q298 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Macizo%20Paine%20al%20Amanecer%20Torres%20del%20Paine.jpg> ;
+    wdt:P297 "CL" ;
+    wdt:P30 wd:Q18 ;
+    wdt:P31 wd:Q1323642,
+        wd:Q3624078,
+        wd:Q5255892,
+        wd:Q6256,
+        wd:Q6266 ;
+    wdt:P36 wd:Q2887 ;
+    wdt:P571 "1810-09-18"^^xsd:date ;
+    wdt:P856 <https://www.gob.cl/> .
+
+ent:China dcterms:description "country in East Asia"@en ;
+    dcterms:source wd:Q148 ;
+    owl:sameAs wd:Q148 ;
+    wdt:P1082 1404890000.0 ;
+    wdt:P17 wd:Q148 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Badaling%20China%20Great-Wall-of-China-01.jpg> ;
+    wdt:P297 "CN" ;
+    wdt:P30 wd:Q48 ;
+    wdt:P31 wd:Q3624078,
+        wd:Q6256 ;
+    wdt:P36 wd:Q956 ;
+    wdt:P571 "1949-10-01"^^xsd:date ;
+    wdt:P856 <https://english.www.gov.cn/>,
+        <https://www.gov.cn/> .
+
+ent:Cobalt dcterms:description "chemical element with symbol Co and atomic number 27"@en ;
+    dcterms:source wd:Q740 ;
+    owl:sameAs wd:Q740 ;
+    wdt:P1086 27.0 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Kobalt%20electrolytic%20and%201cm3%20cube.jpg> ;
+    wdt:P246 "Co" ;
+    wdt:P31 wd:Q11344 .
+
+ent:Copper dcterms:description "chemical element with symbol Cu and atomic number 29"@en ;
+    dcterms:source wd:Q753 ;
+    owl:sameAs wd:Q753 ;
+    wdt:P1086 29.0 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Cuivre%20Michigan.jpg> ;
+    wdt:P246 "Cu" ;
+    wdt:P31 wd:Q11344,
+        wd:Q1929547,
+        wd:Q2512777 .
+
+ent:DRCongo dcterms:description "country in Central Africa"@en ;
+    dcterms:source wd:Q974 ;
+    owl:sameAs wd:Q974 ;
+    wdt:P1082 105789731.0 ;
+    wdt:P17 wd:Q974 ;
+    wdt:P297 "CD" ;
+    wdt:P30 wd:Q15 ;
+    wdt:P31 wd:Q3624078,
+        wd:Q6256 ;
+    wdt:P36 wd:Q3838 ;
+    wdt:P571 "1960-06-30"^^xsd:date .
+
+ent:ElectricCar dcterms:description "automobile propelled by an electric motor using energy stored in rechargeable batteries"@en ;
+    dcterms:source wd:Q193692 ;
+    owl:sameAs wd:Q193692 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Electric%20Car%20recharging.jpg> ;
+    wdt:P571 "1835"^^xsd:gYear .
+
+ent:ElectricVehicle dcterms:description "vehicle propelled by one or more electric motors"@en ;
+    dcterms:source wd:Q13629441 ;
+    owl:sameAs wd:Q13629441 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/17-11-14-Fahrzeug-Glasgow%20RR79924.jpg>,
+        <http://commons.wikimedia.org/wiki/Special:FilePath/EF65-1104.jpg>,
+        <http://commons.wikimedia.org/wiki/Special:FilePath/Eviation%20Alice,%20Paris%20Air%20Show%202019,%20Le%20Bourget%20(SIAE8856).jpg>,
+        <http://commons.wikimedia.org/wiki/Special:FilePath/HelloCycling%20Station.jpg>,
+        <http://commons.wikimedia.org/wiki/Special:FilePath/Tram%20in%20Milan.jpg> ;
+    wdt:P31 wd:Q334166 .
+
+ent:EuropeanUnion dcterms:description "political and economic union of 27 European states"@en ;
+    dcterms:source wd:Q458 ;
+    owl:sameAs wd:Q458 ;
+    wdt:P1082 445891011.0,
+        450380320.0 ;
+    wdt:P159 wd:Q1842,
+        wd:Q239,
+        wd:Q6602 ;
+    wdt:P17 wd:Q1072012 ;
+    wdt:P30 wd:Q46 ;
+    wdt:P31 wd:Q120121699,
+        wd:Q1335818,
+        wd:Q170156,
+        wd:Q4120211 ;
+    wdt:P36 wd:Q239,
+        wd:Q6602 ;
+    wdt:P571 "1993-11-01"^^xsd:date ;
+    wdt:P856 <https://european-union.europa.eu/> .
+
+ent:Ford dcterms:description "American multinational automotive company"@en ;
+    dcterms:source wd:Q44294 ;
+    owl:sameAs wd:Q44294 ;
+    wdt:P159 wd:Q430464 ;
+    wdt:P17 wd:Q30 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/FordGlassHouse.jpg> ;
+    wdt:P31 wd:Q219577,
+        wd:Q43229,
+        wd:Q4830453,
+        wd:Q786820,
+        wd:Q891723 ;
+    wdt:P452 wd:Q190117 ;
+    wdt:P571 "1903-06-16"^^xsd:date ;
+    wdt:P856 <https://www.ford.com> .
+
+ent:Glencore dcterms:description "metals and minerals, and energy products company"@en ;
+    dcterms:source wd:Q169339 ;
+    owl:sameAs wd:Q169339 ;
+    wdt:P159 wd:Q64087 ;
+    wdt:P17 wd:Q39 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Glencore%20Headquarters%20in%20Baar,%20Switzerland.jpg> ;
+    wdt:P31 wd:Q4830453,
+        wd:Q783794,
+        wd:Q891723 ;
+    wdt:P452 wd:Q1945600,
+        wd:Q29585707 ;
+    wdt:P571 "1974"^^xsd:gYear ;
+    wdt:P856 <https://www.glencore.com/> .
+
+ent:Graphite dcterms:description "allotrope of carbon, mineral, substance"@en ;
+    dcterms:source wd:Q5309 ;
+    owl:sameAs wd:Q5309 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/GraphiteUSGOV.jpg> ;
+    wdt:P31 wd:Q12089225 .
+
+ent:Huayou dcterms:description "Chinese cobalt company"@en ;
+    dcterms:source wd:Q30636714 ;
+    owl:sameAs wd:Q30636714 ;
+    wdt:P17 wd:Q148 ;
+    wdt:P31 wd:Q783794 ;
+    wdt:P452 wd:Q44497 ;
+    wdt:P571 "2002"^^xsd:gYear ;
+    wdt:P856 <http://en.huayou.com> .
+
+ent:IEA dcterms:description "autonomous intergovernmental organisation"@en ;
+    dcterms:source wd:Q826700 ;
+    owl:sameAs wd:Q826700 ;
+    wdt:P159 wd:Q2940373,
+        wd:Q90 ;
+    wdt:P17 wd:Q142 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/IEA%20International%20Energy%20Agency%20Map.png> ;
+    wdt:P31 wd:Q245065 ;
+    wdt:P571 "1974-11-18"^^xsd:date ;
+    wdt:P856 <https://www.iea.org/> .
+
+ent:India dcterms:description "country in South Asia"@en ;
+    dcterms:source wd:Q668 ;
+    owl:sameAs wd:Q668 ;
+    wdt:P1082 1326093247.0 ;
+    wdt:P17 wd:Q668 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/India-locator-map-blank.svg> ;
+    wdt:P297 "IN" ;
+    wdt:P30 wd:Q48 ;
+    wdt:P31 wd:Q3624078,
+        wd:Q6256 ;
+    wdt:P36 wd:Q987 ;
+    wdt:P571 "1947-08-15"^^xsd:date ;
+    wdt:P856 <http://india.gov.in/> .
+
+ent:Indonesia dcterms:description "island country in Southeast Asia and Oceania"@en ;
+    dcterms:source wd:Q252 ;
+    owl:sameAs wd:Q252 ;
+    wdt:P1082 275439000.0 ;
+    wdt:P17 wd:Q252 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Indonesian%20Culture.jpg> ;
+    wdt:P297 "ID" ;
+    wdt:P30 wd:Q48 ;
+    wdt:P31 wd:Q112099,
+        wd:Q11815167,
+        wd:Q1520223,
+        wd:Q3624078,
+        wd:Q6256 ;
+    wdt:P36 wd:Q3630 ;
+    wdt:P571 "1945-08-17"^^xsd:date ;
+    wdt:P856 <https://indonesia.go.id> .
+
+ent:Japan dcterms:description "island country in East Asia"@en ;
+    dcterms:source wd:Q17 ;
+    owl:sameAs wd:Q17 ;
+    wdt:P1082 123802000.0 ;
+    wdt:P17 wd:Q17 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Satellite%20image%20of%20Japan%20in%20May%202003.jpg> ;
+    wdt:P297 "JP" ;
+    wdt:P30 wd:Q48 ;
+    wdt:P31 wd:Q112099,
+        wd:Q3624078,
+        wd:Q6256 ;
+    wdt:P36 wd:Q1490 ;
+    wdt:P571 "1947-05-03"^^xsd:date .
+
+ent:LFP dcterms:description "type of Li-ion battery using LiFePO₄"@en ;
+    dcterms:source wd:Q901551 ;
+    owl:sameAs wd:Q901551 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/CATL%20Lifepo4%20302Ah.jpg> ;
+    wdt:P31 wd:Q73060694 .
+
+ent:LGES dcterms:description "South Korean battery maker"@en ;
+    dcterms:source wd:Q109464416 ;
+    owl:sameAs wd:Q109464416 ;
+    wdt:P159 wd:Q8684 ;
+    wdt:P17 wd:Q884 ;
+    wdt:P31 wd:Q4830453 ;
+    wdt:P452 wd:Q99529212 ;
+    wdt:P856 <https://www.lgensol.com> .
+
+ent:Lithium dcterms:description "chemical element with symbol Li and atomic number 3"@en ;
+    dcterms:source wd:Q568 ;
+    owl:sameAs wd:Q568 ;
+    wdt:P1086 3.0 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Purified%20lithium%20in%20an%20ampoule%20under%20argon,%20dark%20background.png> ;
+    wdt:P246 "Li" ;
+    wdt:P31 wd:Q1130479,
+        wd:Q11344,
+        wd:Q11777618 .
+
+ent:LithiumIon dcterms:description "rechargeable battery type"@en ;
+    dcterms:source wd:Q2822895 ;
+    owl:sameAs wd:Q2822895 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Lithium-Ion%20Cell%20cylindric.JPG>,
+        <http://commons.wikimedia.org/wiki/Special:FilePath/Lithium-Ionen-Accumulator.jpg> ;
+    wdt:P31 wd:Q73060694 .
+
+ent:Manganese dcterms:description "chemical element, symbol Mn and atomic number 25"@en ;
+    dcterms:source wd:Q731 ;
+    owl:sameAs wd:Q731 ;
+    wdt:P1086 25.0 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Manganese%20electrolytic%20and%201cm3%20cube.jpg> ;
+    wdt:P246 "Mn" ;
+    wdt:P31 wd:Q11344 .
+
+ent:NCA dcterms:description "group of chemical compounds"@en ;
+    dcterms:source wd:Q86728773 ;
+    owl:sameAs wd:Q86728773 .
+
+ent:NMC dcterms:description "mixed metal oxides of lithium, nickel, manganese and cobalt, used for storing ions in lithium-ion batteries"@en ;
+    dcterms:source wd:Q22668727 ;
+    owl:sameAs wd:Q22668727 .
+
+ent:Nickel dcterms:description "chemical element with symbol Ni and atomic number 28"@en ;
+    dcterms:source wd:Q744 ;
+    owl:sameAs wd:Q744 ;
+    wdt:P1086 28.0 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Electrolytic%20nickel.jpg> ;
+    wdt:P246 "Ni" ;
+    wdt:P31 wd:Q11344 .
+
+ent:PHEV dcterms:description "vehicle containing an internal combustion engine and one or more electric engines whose battery can be recharged from an external electric power source"@en ;
+    dcterms:source wd:Q1483388 ;
+    owl:sameAs wd:Q1483388 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/2011%20Chevrolet%20Volt%202%20--%2004-21-2010.jpg> .
+
+ent:Panasonic dcterms:description "Japanese multinational electronics corporation"@en ;
+    dcterms:source wd:Q53247 ;
+    owl:sameAs wd:Q53247 ;
+    wdt:P159 wd:Q496080 ;
+    wdt:P17 wd:Q17 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/PanasonicHeadquarters.JPG> ;
+    wdt:P31 wd:Q11294827,
+        wd:Q161726,
+        wd:Q4830453,
+        wd:Q6881511,
+        wd:Q891723 ;
+    wdt:P452 wd:Q11650,
+        wd:Q212920,
+        wd:Q2986369,
+        wd:Q941594 ;
+    wdt:P571 "1918-03-13"^^xsd:date ;
+    wdt:P856 <https://holdings.panasonic/> .
+
+ent:Recycling dcterms:description "recycling process"@en ;
+    dcterms:source wd:Q810941 ;
+    owl:sameAs wd:Q810941 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Bebat%20battery%20mechanical%20sorting.jpg> .
+
+ent:SKOn dcterms:description "South Korean battery company"@en ;
+    dcterms:source wd:Q131187782 ;
+    owl:sameAs wd:Q131187782 ;
+    wdt:P17 wd:Q884 ;
+    wdt:P31 wd:Q4830453 .
+
+ent:SamsungSDI dcterms:description "South Korean company, manufacturer of screens, batteries, and electronics materials"@en ;
+    dcterms:source wd:Q21120876 ;
+    owl:sameAs wd:Q21120876 ;
+    wdt:P159 wd:Q18459 ;
+    wdt:P17 wd:Q884 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/OLED%20Display.jpg> ;
+    wdt:P31 wd:Q4830453,
+        wd:Q6881511,
+        wd:Q891723 ;
+    wdt:P452 wd:Q99529212 ;
+    wdt:P571 "1970-01-20"^^xsd:date ;
+    wdt:P856 <http://www.samsungsdi.co.kr> .
+
+ent:SodiumIon dcterms:description "type of rechargeable battery"@en ;
+    dcterms:source wd:Q391088 ;
+    owl:sameAs wd:Q391088 .
+
+ent:SolidState dcterms:description "battery that uses both solid electrodes and solid electrolytes"@en ;
+    dcterms:source wd:Q7557794 ;
+    owl:sameAs wd:Q7557794 .
+
+ent:SouthKorea dcterms:description "country in East Asia"@en ;
+    dcterms:source wd:Q884 ;
+    owl:sameAs wd:Q884 ;
+    wdt:P1082 51466201.0 ;
+    wdt:P17 wd:Q884 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/South%20Korea%20-%20Location%20Map%20(2013)%20-%20KOR%20-%20UNOCHA.svg> ;
+    wdt:P297 "KR" ;
+    wdt:P30 wd:Q48 ;
+    wdt:P31 wd:Q1520223,
+        wd:Q3624078,
+        wd:Q6256 ;
+    wdt:P36 wd:Q8684 ;
+    wdt:P571 "1948-08-15"^^xsd:date ;
+    wdt:P856 <https://www.korea.go.kr/main>,
+        <https://www.korea.net/> .
+
+ent:Tesla dcterms:description "American automotive and clean energy company"@en ;
+    dcterms:source wd:Q478214 ;
+    owl:sameAs wd:Q478214 ;
+    wdt:P159 wd:Q16559 ;
+    wdt:P17 wd:Q801 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Gigafactory%20Texas%20Building%201%20June%202022.jpg> ;
+    wdt:P31 wd:Q167037,
+        wd:Q4830453,
+        wd:Q6881511 ;
+    wdt:P452 wd:Q15847894,
+        wd:Q190117,
+        wd:Q99529212 ;
+    wdt:P571 "2003-07-01"^^xsd:date ;
+    wdt:P856 <https://www.tesla.com/> .
+
+ent:UnitedStates dcterms:description "country located primarily in North America"@en ;
+    dcterms:source wd:Q30 ;
+    owl:sameAs wd:Q30 ;
+    wdt:P1082 340110988.0 ;
+    wdt:P17 wd:Q30 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/United%20States%20-%20Location%20Map%20(2013)%20-%20USA%20-%20UNOCHA.svg> ;
+    wdt:P297 "US" ;
+    wdt:P30 wd:Q49 ;
+    wdt:P31 wd:Q3624078,
+        wd:Q6256 ;
+    wdt:P36 wd:Q61 ;
+    wdt:P571 "1784-05-12"^^xsd:date .
+
+ent:Volkswagen dcterms:description "German automotive manufacturing conglomerate"@en ;
+    dcterms:source wd:Q156578 ;
+    owl:sameAs wd:Q156578 ;
+    wdt:P159 wd:Q3014 ;
+    wdt:P17 wd:Q183 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/VW%20Werk%20Altes%20Heizkraftwerk%20WB%20edit.jpg> ;
+    wdt:P31 wd:Q161726,
+        wd:Q4830453,
+        wd:Q778575,
+        wd:Q786820,
+        wd:Q891723 ;
+    wdt:P452 wd:Q190117 ;
+    wdt:P571 "1937-05-28"^^xsd:date ;
+    wdt:P856 <https://www.volkswagenag.com/>,
+        <https://www.volkswagenag.com/de.html>,
+        <https://www.volkswagenag.com/en.html> .
+
+ent:Zimbabwe dcterms:description "sovereign state in southern Africa"@en ;
+    dcterms:source wd:Q954 ;
+    owl:sameAs wd:Q954 ;
+    wdt:P1082 15178979.0 ;
+    wdt:P17 wd:Q954 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Zimbabwe%20-%20Location%20Map%20(2013)%20-%20ZWE%20-%20UNOCHA.svg> ;
+    wdt:P297 "ZW" ;
+    wdt:P30 wd:Q15 ;
+    wdt:P31 wd:Q123480,
+        wd:Q3624078,
+        wd:Q6256,
+        wd:Q7270 ;
+    wdt:P36 wd:Q3921 ;
+    wdt:P571 "1980-04-18"^^xsd:date ;
+    wdt:P856 <https://www.zim.gov.zw/index.php/> .
+
+wdt:P1082 rdfs:label "population"@en .
+
+wdt:P1086 rdfs:label "atomic number"@en .
+
+wdt:P159 rdfs:label "headquarters location"@en .
+
+wdt:P17 rdfs:label "country"@en .
+
+wdt:P18 rdfs:label "image"@en .
+
+wdt:P246 rdfs:label "element symbol"@en .
+
+wdt:P297 rdfs:label "ISO 3166-1 alpha-2 code"@en .
+
+wdt:P30 rdfs:label "continent"@en .
+
+wdt:P31 rdfs:label "instance of"@en .
+
+wdt:P36 rdfs:label "capital"@en .
+
+wdt:P452 rdfs:label "industry"@en .
+
+wdt:P571 rdfs:label "inception"@en .
+
+wdt:P856 rdfs:label "official website"@en .
+
+wd:Q10551526 rdfs:label "confessional state"@en .
+
+wd:Q1072012 rdfs:label "internationality"@en .
+
+wd:Q11294827 rdfs:label "camera manufacturer"@en .
+
+wd:Q1130479 rdfs:label "lithophile element"@en .
+
+wd:Q11650 rdfs:label "electronics"@en .
+
+wd:Q11777618 rdfs:label "active metal"@en .
+
+wd:Q11815167 rdfs:label "archipelagic state"@en .
+
+wd:Q1199008 rdfs:label "Luanchuan County"@en .
+
+wd:Q120121699 rdfs:label "political economic union"@en .
+
+wd:Q12089225 rdfs:label "mineral species"@en .
+
+wd:Q123480 rdfs:label "landlocked country"@en .
+
+wd:Q1323642 rdfs:label "transcontinental country"@en .
+
+wd:Q1335818 rdfs:label "supranational union"@en .
+
+wd:Q136675338 rdfs:label "manufacturing company"@en .
+
+wd:Q140424465 rdfs:label "type of vehicle"@en .
+
+wd:Q140892892 rdfs:label "country sometimes considered transcontinental"@en .
+
+wd:Q142 rdfs:label "France"@en .
+
+wd:Q1486 rdfs:label "Buenos Aires"@en .
+
+wd:Q1490 rdfs:label "Tokyo"@en .
+
+wd:Q15174 rdfs:label "Shenzhen"@en .
+
+wd:Q15847894 rdfs:label "solar industry"@en .
+
+wd:Q16559 rdfs:label "Austin"@en .
+
+wd:Q167037 rdfs:label "corporation"@en .
+
+wd:Q170156 rdfs:label "confederation"@en .
+
+wd:Q183 rdfs:label "Germany"@en .
+
+wd:Q1842 rdfs:label "Luxembourg"@en .
+
+wd:Q18459 rdfs:label "Yongin"@en .
+
+wd:Q187136 rdfs:label "Luoyang"@en .
+
+wd:Q1929547 rdfs:label "chalcophile element"@en .
+
+wd:Q1945600 rdfs:label "mining industry"@en .
+
+wd:Q212920 rdfs:label "home appliance"@en .
+
+wd:Q219577 rdfs:label "holding company"@en .
+
+wd:Q21980538 rdfs:label "commercial organization"@en .
+
+wd:Q245065 rdfs:label "intergovernmental organization"@en .
+
+wd:Q2512777 rdfs:label "simple substance"@en .
+
+wd:Q2887 rdfs:label "Santiago"@en .
+
+wd:Q2940373 rdfs:label "Carré Suffren"@en .
+
+wd:Q29585707 rdfs:label "security and commodity contracts brokerage"@en .
+
+wd:Q2986369 rdfs:label "semiconductor industry"@en .
+
+wd:Q3014 rdfs:label "Wolfsburg"@en .
+
+wd:Q3114 rdfs:label "Canberra"@en .
+
+wd:Q334166 rdfs:label "mode of transport"@en .
+
+wd:Q3630 rdfs:label "Jakarta"@en .
+
+wd:Q3838 rdfs:label "Kinshasa"@en .
+
+wd:Q39 rdfs:label "Switzerland"@en .
+
+wd:Q3921 rdfs:label "Harare"@en .
+
+wd:Q4120211 rdfs:label "regional organization"@en .
+
+wd:Q430464 rdfs:label "Dearborn"@en .
+
+wd:Q43229 rdfs:label "organization"@en .
+
+wd:Q43684 rdfs:label "Henan"@en .
+
+wd:Q43702 rdfs:label "federation"@en .
+
+wd:Q46 rdfs:label "Europe"@en .
+
+wd:Q49 rdfs:label "North America"@en .
+
+wd:Q496080 rdfs:label "Kadoma"@en .
+
+wd:Q5255892 rdfs:label "democratic republic"@en .
+
+wd:Q55643 rdfs:label "Oceania"@en .
+
+wd:Q61 rdfs:label "Washington, D.C."@en .
+
+wd:Q64087 rdfs:label "Baar"@en .
+
+wd:Q68919 rdfs:label "Ningde"@en .
+
+wd:Q7270 rdfs:label "republic"@en .
+
+wd:Q73768396 rdfs:label "consumer electronics industry"@en .
+
+wd:Q801 rdfs:label "Israel"@en .
+
+wd:Q90 rdfs:label "Paris"@en .
+
+wd:Q941594 rdfs:label "video game industry"@en .
+
+wd:Q956 rdfs:label "Beijing"@en .
+
+wd:Q987 rdfs:label "New Delhi"@en .
+
+wd:Q1076882 rdfs:label "battery electric vehicle"@en .
+
+wd:Q109464416 rdfs:label "LG Energy Solution"@en .
+
+wd:Q112099 rdfs:label "island country"@en .
+
+wd:Q131187782 rdfs:label "SK On"@en .
+
+wd:Q13629441 rdfs:label "electric vehicle"@en .
+
+wd:Q1483388 rdfs:label "plug-in hybrid"@en .
+
+wd:Q15 rdfs:label "Africa"@en .
+
+wd:Q1520223 rdfs:label "constitutional republic"@en .
+
+wd:Q156578 rdfs:label "Volkswagen Group"@en .
+
+wd:Q161726 rdfs:label "multinational corporation"@en .
+
+wd:Q169339 rdfs:label "Glencore"@en .
+
+wd:Q18 rdfs:label "South America"@en .
+
+wd:Q18653563 rdfs:label "Contemporary Amperex Technology Co. Limited"@en .
+
+wd:Q193692 rdfs:label "electric car"@en .
+
+wd:Q21120876 rdfs:label "Samsung SDI"@en .
+
+wd:Q22668727 rdfs:label "lithium nickel manganese cobalt oxides"@en .
+
+wd:Q239 rdfs:label "Brussels"@en .
+
+wd:Q2608329 rdfs:label "BYD Company Limited"@en .
+
+wd:Q2822895 rdfs:label "lithium-ion battery"@en .
+
+wd:Q30636714 rdfs:label "Zhejiang Huayou Cobalt"@en .
+
+wd:Q391088 rdfs:label "sodium-ion battery"@en .
+
+wd:Q44294 rdfs:label "Ford Motor Company"@en .
+
+wd:Q44497 rdfs:label "mining"@en .
+
+wd:Q458 rdfs:label "European Union"@en .
+
+wd:Q478214 rdfs:label "Tesla"@en .
+
+wd:Q5099785 rdfs:label "CMOC Group Limited"@en .
+
+wd:Q5309 rdfs:label "graphite"@en .
+
+wd:Q53247 rdfs:label "Panasonic Holdings Corporation"@en .
+
+wd:Q568 rdfs:label "lithium"@en .
+
+wd:Q6266 rdfs:label "nation"@en .
+
+wd:Q6602 rdfs:label "Strasbourg"@en .
+
+wd:Q73060694 rdfs:label "battery chemistry type"@en .
+
+wd:Q731 rdfs:label "manganese"@en .
+
+wd:Q740 rdfs:label "cobalt"@en .
+
+wd:Q744 rdfs:label "nickel"@en .
+
+wd:Q753 rdfs:label "copper"@en .
+
+wd:Q7557794 rdfs:label "solid-state battery"@en .
+
+wd:Q778575 rdfs:label "conglomerate"@en .
+
+wd:Q783794 rdfs:label "company"@en .
+
+wd:Q786820 rdfs:label "automobile manufacturer"@en .
+
+wd:Q810941 rdfs:label "battery recycling"@en .
+
+wd:Q826700 rdfs:label "International Energy Agency"@en .
+
+wd:Q86728773 rdfs:label "lithium nickel cobalt aluminium oxides"@en .
+
+wd:Q8684 rdfs:label "Seoul"@en .
+
+wd:Q901551 rdfs:label "lithium iron phosphate battery"@en .
+
+wd:Q252 rdfs:label "Indonesia"@en .
+
+wd:Q298 rdfs:label "Chile"@en .
+
+wd:Q408 rdfs:label "Australia"@en .
+
+wd:Q414 rdfs:label "Argentina"@en .
+
+wd:Q668 rdfs:label "India"@en .
+
+wd:Q954 rdfs:label "Zimbabwe"@en .
+
+wd:Q974 rdfs:label "Democratic Republic of the Congo"@en .
+
+wd:Q17 rdfs:label "Japan"@en .
+
+wd:Q190117 rdfs:label "automotive industry"@en .
+
+wd:Q30 rdfs:label "United States"@en .
+
+wd:Q6881511 rdfs:label "enterprise"@en .
+
+wd:Q11344 rdfs:label "chemical element"@en .
+
+wd:Q48 rdfs:label "Asia"@en .
+
+wd:Q99529212 rdfs:label "battery industry"@en .
+
+wd:Q884 rdfs:label "South Korea"@en .
+
+wd:Q148 rdfs:label "People's Republic of China"@en .
+
+wd:Q891723 rdfs:label "public company"@en .
+
+wd:Q4830453 rdfs:label "business"@en .
+
+wd:Q3624078 rdfs:label "sovereign state"@en .
+
+wd:Q6256 rdfs:label "country"@en .
+

@@ -1,0 +1,62 @@
+entity_id,pattern,case,alt_label
+IEA,IEA,cs,IEA
+IEA,International Energy Agency,ci,
+China,Chinese,ci,
+UnitedStates,United States,ci,
+UnitedStates,US,cs,US
+UnitedStates,U\.S\.,cs,
+EuropeanUnion,EU,cs,EU
+India,Indian,ci,
+Indonesia,Indonesian,ci,
+Japan,Japanese,ci,
+SouthKorea,(South )?Korea,ci,Korea
+SouthKorea,Korean,ci,
+DRCongo,DRC,cs,DRC
+DRCongo,DR Congo,ci,DR Congo
+DRCongo,Congolese,ci,
+Australia,Australian,ci,
+Chile,Chilean,ci,
+Argentina,Argentine|Argentinian,ci,
+Zimbabwe,Zimbabwean,ci,
+CATL,CATL,cs,
+CATL,Contemporary Amperex( Technology)?,ci,Contemporary Amperex Technology
+BYD,BYD,cs,BYD
+LGES,LG Energy Solution,ci,
+LGES,LGES|LG ES,cs,LGES
+Panasonic,Panasonic,ci,Panasonic
+SamsungSDI,Samsung SDI,ci,
+SKOn,SK On,cs,
+Tesla,Tesla,cs,
+Volkswagen,Volkswagen,ci,Volkswagen
+Ford,Ford,cs,Ford
+Huayou,Huayou,ci,Huayou
+Glencore,Glencore,cs,
+CMOC,CMOC,cs,
+Lithium,lithium,ci,
+Nickel,nickel,ci,
+Cobalt,cobalt,ci,
+Graphite,graphite,ci,
+Copper,copper,ci,
+Manganese,manganese,ci,
+LFP,LFP,cs,LFP
+LFP,lithium[ -]iron[ -]phosphate( batter(y|ies))?,ci,lithium iron phosphate
+NMC,NMC|NCM,cs,NMC
+NMC,lithium nickel manganese cobalt oxides?,ci,lithium nickel manganese cobalt oxide
+NMC,lithium nickel cobalt manganese oxides?,ci,
+NMC,nickel-manganese-cobalt,ci,
+NCA,NCA,cs,NCA
+NCA,lithium nickel cobalt aluminium oxides?,ci,lithium nickel cobalt aluminium oxide
+SodiumIon,sodium[ -]ion( batter(y|ies))?,ci,sodium-ion
+SodiumIon,Na-ion,ci,
+SolidState,(all-)?solid[ -]state( batter(y|ies))?,ci,solid-state battery
+SolidState,SSBs?,cs,SSB
+LithiumIon,lithium[ -]ion( batter(y|ies))?,ci,lithium-ion
+LithiumIon,Li-ion,ci,Li-ion
+ElectricVehicle,electric vehicles?,ci,
+ElectricVehicle,EVs?,cs,EV
+ElectricCar,electric cars?,ci,
+BEV,BEVs?,cs,BEV
+BEV,battery electric vehicles?,ci,
+PHEV,PHEVs?,cs,PHEV
+PHEV,plug-in hybrid( electric)?( vehicles?)?,ci,plug-in hybrid
+Recycling,(battery )?recycling,ci,
