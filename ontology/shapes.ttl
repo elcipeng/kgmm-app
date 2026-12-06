@@ -1,0 +1,147 @@
+@prefix kgmm: <http://example.org/kgmm/ontology#> .
+@prefix shape: <http://example.org/kgmm/shapes#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+shape:Document a sh:NodeShape ; sh:targetClass kgmm:Document ;
+    sh:nodeKind sh:IRI ;
+    sh:property [ sh:path kgmm:docId ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path kgmm:title ; sh:minCount 1 ; sh:minLength 1 ] .
+
+shape:Page a sh:NodeShape ; sh:targetClass kgmm:Page ;
+    sh:property [ sh:path kgmm:pageNumber ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:positiveInteger ; sh:minInclusive 1 ] ;
+    sh:property [ sh:path kgmm:pageOf ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kgmm:Document ] ;
+    sh:sparql [ sh:message "Halaman harus terjangkau dari dokumen pageOf melalui contains+." ;
+        sh:select """PREFIX kgmm: <http://example.org/kgmm/ontology#>
+          SELECT $this WHERE { $this kgmm:pageOf ?doc . FILTER NOT EXISTS { ?doc kgmm:contains+ $this } }""" ] .
+
+shape:Section a sh:NodeShape ; sh:targetClass kgmm:Chapter, kgmm:Subsection ;
+    sh:property [ sh:path kgmm:title ; sh:minCount 1 ; sh:minLength 1 ] ;
+    sh:sparql [ sh:message "Bagian dokumen harus terjangkau melalui contains+." ;
+        sh:select """PREFIX kgmm: <http://example.org/kgmm/ontology#>
+          SELECT $this WHERE { FILTER NOT EXISTS { ?doc a kgmm:Document ; kgmm:contains+ $this } }""" ] .
+
+shape:Asset a sh:NodeShape ; sh:targetClass kgmm:MultimodalAsset ;
+    sh:nodeKind sh:IRI ; sh:pattern "^http://example[.]org/kgmm/resource/[A-Za-z0-9_][A-Za-z0-9_.-]*$" ;
+    sh:property [ sh:path kgmm:onPage ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kgmm:Page ] ;
+    sh:sparql [ sh:message "Aset harus berada dalam contains+ dari dokumen halaman sumbernya." ;
+        sh:select """PREFIX kgmm: <http://example.org/kgmm/ontology#>
+          SELECT $this WHERE { $this kgmm:onPage/kgmm:pageOf ?doc . FILTER NOT EXISTS { ?doc kgmm:contains+ $this } }""" ] .
+
+shape:DisjointClasses a sh:NodeShape ;
+    sh:targetClass kgmm:Document, kgmm:StructuralSection, kgmm:MultimodalAsset,
+        kgmm:TableRow, kgmm:VisualTextualLink, kgmm:DomainEntity, kgmm:Assertion ;
+    sh:sparql [ sh:message "Satu node memiliki dua kelas yang dinyatakan saling terpisah di ontologi." ;
+        sh:select """PREFIX kgmm: <http://example.org/kgmm/ontology#>
+          PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+          PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+          PREFIX owl: <http://www.w3.org/2002/07/owl#>
+          SELECT $this WHERE {
+            ?set a owl:AllDisjointClasses ; owl:members ?list .
+            ?list rdf:rest*/rdf:first ?left, ?right . FILTER(STR(?left) < STR(?right))
+            $this a/rdfs:subClassOf* ?left, ?right . }""" ] .
+
+shape:Text a sh:NodeShape ; sh:targetClass kgmm:TextChunk ;
+    sh:property [ sh:path kgmm:textContent ; sh:minCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path kgmm:nextChunk ; sh:maxCount 1 ; sh:class kgmm:TextChunk ] ;
+    sh:property [ sh:path kgmm:refersToTable ; sh:class kgmm:Table ] .
+
+# Targets are separate shapes so incomplete integration can explicitly warn on
+# these missing downstream files without weakening the asset rules above.
+shape:VisualTarget a sh:NodeShape ; sh:targetObjectsOf kgmm:refersToFigure ; sh:class kgmm:VisualAsset .
+shape:EntityTarget a sh:NodeShape ; sh:targetObjectsOf kgmm:mentions, kgmm:depicts, kgmm:hasEntity ; sh:class kgmm:DomainEntity .
+shape:ExplainedTarget a sh:NodeShape ; sh:targetObjectsOf kgmm:explains, kgmm:linkTarget ; sh:class kgmm:MultimodalAsset .
+shape:TextReferenceSource a sh:NodeShape ; sh:targetSubjectsOf kgmm:refersToFigure, kgmm:refersToTable, kgmm:explains ; sh:class kgmm:TextChunk .
+shape:DepictionSource a sh:NodeShape ; sh:targetSubjectsOf kgmm:depicts ; sh:class kgmm:VisualAsset .
+
+shape:Visual a sh:NodeShape ; sh:targetClass kgmm:VisualAsset ;
+    sh:or ( [ sh:class kgmm:Chart ] [ sh:class kgmm:Diagram ] [ sh:class kgmm:Image ] ) ;
+    sh:property [ sh:path kgmm:caption ; sh:minCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path kgmm:imagePath ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^assets/figures/[A-Za-z0-9_.-]+[.](png|jpg|jpeg|webp)$" ] ;
+    sh:property [ sh:path kgmm:bbox ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^[0-9]+([.][0-9]+)?,[0-9]+([.][0-9]+)?,[0-9]+([.][0-9]+)?,[0-9]+([.][0-9]+)?$" ] ;
+    sh:property [ sh:path kgmm:generatedDescription ; sh:minCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path kgmm:extractedBy ; sh:minCount 1 ; sh:hasValue kgmm:VLM ] ;
+    sh:property [ sh:path kgmm:confidence ; sh:minCount 1 ] ;
+    sh:sparql [ sh:message "bbox harus memiliki x0 < x1 dan y0 < y1." ;
+        sh:select """PREFIX kgmm: <http://example.org/kgmm/ontology#>
+          PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+          SELECT $this WHERE {
+            $this kgmm:bbox ?box .
+            BIND(STRAFTER(STR(?box), ',') AS ?rest1)
+            BIND(STRAFTER(?rest1, ',') AS ?rest2)
+            FILTER(xsd:decimal(STRBEFORE(STR(?box), ',')) >= xsd:decimal(STRBEFORE(?rest2, ','))
+              || xsd:decimal(STRBEFORE(?rest1, ',')) >= xsd:decimal(STRAFTER(?rest2, ',')))
+          }""" ] .
+
+shape:Numbered a sh:NodeShape ; sh:targetClass kgmm:VisualAsset, kgmm:Table ;
+    sh:property [ sh:path kgmm:isNumbered ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] ;
+    sh:sparql [ sh:message "Aset bernomor wajib assetNumber; aset tanpa nomor tidak boleh mengisi assetNumber." ;
+        sh:select """PREFIX kgmm: <http://example.org/kgmm/ontology#>
+          SELECT $this WHERE {
+            { $this kgmm:isNumbered true . FILTER NOT EXISTS { $this kgmm:assetNumber ?number . FILTER(STRLEN(STR(?number)) > 0) } }
+            UNION { $this kgmm:isNumbered false ; kgmm:assetNumber ?number }
+          }""" ] ;
+    sh:property [ sh:path kgmm:assetNumber ; sh:maxCount 1 ; sh:datatype xsd:string ] .
+
+shape:Row a sh:NodeShape ; sh:targetClass kgmm:TableRow ;
+    sh:property [ sh:path [ sh:inversePath kgmm:hasRow ] ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kgmm:Table ] ;
+    sh:property [ sh:path kgmm:textContent ; sh:minCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path kgmm:readingOrder ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:nonNegativeInteger ; sh:minInclusive 0 ] .
+shape:Table a sh:NodeShape ; sh:targetClass kgmm:Table ;
+    sh:property [ sh:path kgmm:hasRow ; sh:class kgmm:TableRow ] ;
+    sh:property [ sh:path kgmm:caption ; sh:minCount 1 ; sh:minLength 1 ] .
+
+shape:Confidence a sh:NodeShape ; sh:targetSubjectsOf kgmm:confidence ;
+    sh:property [ sh:path kgmm:confidence ; sh:maxCount 1 ; sh:datatype xsd:decimal ; sh:minInclusive 0 ; sh:maxInclusive 1 ] .
+shape:Extraction a sh:NodeShape ; sh:targetSubjectsOf kgmm:extractedBy ;
+    sh:property [ sh:path kgmm:extractedBy ; sh:in (kgmm:TextParser kgmm:LayoutModel kgmm:VLM kgmm:LLM kgmm:Manual) ] .
+
+shape:Link a sh:NodeShape ; sh:targetClass kgmm:VisualTextualLink ;
+    sh:property [ sh:path kgmm:linkSource ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kgmm:TextChunk ] ;
+    sh:property [ sh:path kgmm:linkTarget ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path kgmm:linkMethod ; sh:minCount 1 ; sh:maxCount 1 ; sh:in (kgmm:ExplicitReference kgmm:LayoutProximity kgmm:CaptionMatch kgmm:ManualLink) ] ;
+    sh:property [ sh:path kgmm:confidence ; sh:minCount 1 ] ;
+    sh:sparql [ sh:message "Tautan eksplisit wajib memiliki edge refersToFigure atau refersToTable yang sama." ;
+        sh:select """PREFIX kgmm: <http://example.org/kgmm/ontology#>
+          SELECT $this WHERE { $this kgmm:linkMethod kgmm:ExplicitReference ; kgmm:linkSource ?s ; kgmm:linkTarget ?t .
+            FILTER NOT EXISTS { ?s (kgmm:refersToFigure|kgmm:refersToTable) ?t } }""" ] .
+
+shape:DomainEntity a sh:NodeShape ; sh:targetClass kgmm:DomainEntity ;
+    sh:nodeKind sh:IRI ; sh:pattern "^http://example[.]org/kgmm/entity/[A-Za-z0-9_][A-Za-z0-9_.-]*$" ;
+    sh:or ( [ sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:minLength 1 ] ]
+            [ sh:property [ sh:path skos:prefLabel ; sh:minCount 1 ; sh:minLength 1 ] ] ) ;
+    sh:property [ sh:path owl:sameAs ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path skos:closeMatch ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path kgmm:coOccursWith ; sh:class kgmm:DomainEntity ] ;
+    sh:sparql [ sh:message "coOccursWith tidak boleh menunjuk entitas itu sendiri." ;
+        sh:select """PREFIX kgmm: <http://example.org/kgmm/ontology#>
+          SELECT $this WHERE { $this kgmm:coOccursWith $this }""" ] .
+
+shape:Assertion a sh:NodeShape ; sh:targetClass kgmm:Assertion ;
+    sh:property [ sh:path kgmm:assertSubject ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kgmm:DomainEntity ] ;
+    sh:property [ sh:path kgmm:assertObject ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kgmm:DomainEntity ] ;
+    sh:property [ sh:path kgmm:assertPredicate ; sh:minCount 1 ; sh:maxCount 1 ;
+      sh:in (kgmm:investsIn kgmm:operatesIn kgmm:locatedIn kgmm:producesMineral kgmm:requiresMineral kgmm:isChemistryOf kgmm:producesChemistry kgmm:enactedBy kgmm:affects kgmm:coOccursWith) ] ;
+    sh:property [ sh:path kgmm:evidence ; sh:minCount 1 ; sh:class kgmm:MultimodalAsset ] ;
+    sh:sparql [ sh:message "Assertion harus memiliki edge langsung yang sesuai subjek, predikat, objek." ;
+        sh:select """PREFIX kgmm: <http://example.org/kgmm/ontology#>
+          SELECT $this WHERE { $this kgmm:assertSubject ?s ; kgmm:assertPredicate ?p ; kgmm:assertObject ?o .
+            FILTER NOT EXISTS { ?s ?p ?o } }""" ] .
+
+shape:DomainRelations a sh:NodeShape ;
+    sh:targetSubjectsOf kgmm:investsIn, kgmm:operatesIn, kgmm:locatedIn, kgmm:producesMineral,
+        kgmm:requiresMineral, kgmm:isChemistryOf, kgmm:producesChemistry, kgmm:enactedBy, kgmm:affects, kgmm:coOccursWith ;
+    sh:sparql [ sh:message "Subjek relasi domain tidak memiliki kelas yang disyaratkan ontologi." ;
+        sh:select """PREFIX kgmm: <http://example.org/kgmm/ontology#>
+          PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+          SELECT $this WHERE { $this ?property ?value . ?property rdfs:domain ?expected .
+            FILTER NOT EXISTS { $this a/rdfs:subClassOf* ?expected } }""" ] ;
+    sh:sparql [ sh:message "Objek relasi domain tidak memiliki kelas yang disyaratkan ontologi." ;
+        sh:select """PREFIX kgmm: <http://example.org/kgmm/ontology#>
+          PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+          SELECT $this WHERE { $this ?property ?value . ?property rdfs:range ?expected .
+            FILTER NOT EXISTS { ?value a/rdfs:subClassOf* ?expected } }""" ] .
