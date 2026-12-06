@@ -1,0 +1,5985 @@
+@prefix ent: <http://example.org/kgmm/entity/> .
+@prefix kgmm: <http://example.org/kgmm/ontology#> .
+@prefix kgr: <http://example.org/kgmm/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+kgr:BSET2024_FIGURE_1.20 kgmm:mentions ent:LithiumIon .
+
+kgr:BSET2024_FIGURE_1.21 kgmm:mentions ent:LithiumIon .
+
+kgr:BSET2024_FIGURE_1.22 kgmm:mentions ent:LithiumIon .
+
+kgr:BSET2024_FIGURE_1.3 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_FIGURE_1.4 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_FIGURE_1.6 kgmm:mentions ent:ElectricCar .
+
+kgr:BSET2024_FIGURE_1.7 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_FIGURE_2.11 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_FIGURE_2.32 kgmm:mentions ent:LithiumIon .
+
+kgr:BSET2024_FIGURE_2.5 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_FIGURE_2.6 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_FIGURE_2.7 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_FIGURE_2.8 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_FIGURE_2.9 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_TABLE_1.2_R18 kgmm:mentions ent:UnitedStates .
+
+kgr:BSET2024_TABLE_1.2_R21 kgmm:mentions ent:China .
+
+kgr:BSET2024_TABLE_1.2_R26 kgmm:mentions ent:China .
+
+kgr:BSET2024_TABLE_1.2_R3 kgmm:mentions ent:LithiumIon .
+
+kgr:BSET2024_TABLE_1.2_R4 kgmm:mentions ent:SodiumIon .
+
+kgr:BSET2024_TABLE_1.3_R19 kgmm:mentions ent:India .
+
+kgr:BSET2024_TABLE_1.3_R20 kgmm:mentions ent:Japan .
+
+kgr:BSET2024_TABLE_1.3_R21 kgmm:mentions ent:SouthKorea .
+
+kgr:BSET2024_TABLE_1.3_R22 kgmm:mentions ent:UnitedStates .
+
+kgr:BSET2024_TABLE_1.3_R7 kgmm:mentions ent:Australia .
+
+kgr:BSET2024_TABLE_1.3_R8 kgmm:mentions ent:China .
+
+kgr:BSET2024_TABLE_1.3_R9 kgmm:mentions ent:EuropeanUnion .
+
+kgr:BSET2024_TABLE_1.4_R10 kgmm:mentions ent:Japan .
+
+kgr:BSET2024_TABLE_1.4_R11 kgmm:mentions ent:SouthKorea .
+
+kgr:BSET2024_TABLE_1.4_R13 kgmm:mentions ent:UnitedStates .
+
+kgr:BSET2024_TABLE_1.4_R4 kgmm:mentions ent:Australia .
+
+kgr:BSET2024_TABLE_1.4_R6 kgmm:mentions ent:China .
+
+kgr:BSET2024_TABLE_1.4_R8 kgmm:mentions ent:India .
+
+kgr:BSET2024_TABLE_1.5_R10 kgmm:mentions ent:India .
+
+kgr:BSET2024_TABLE_1.5_R12 kgmm:mentions ent:Japan .
+
+kgr:BSET2024_TABLE_1.5_R13 kgmm:mentions ent:SouthKorea .
+
+kgr:BSET2024_TABLE_1.5_R15 kgmm:mentions ent:UnitedStates .
+
+kgr:BSET2024_TABLE_1.5_R20 kgmm:mentions ent:EuropeanUnion .
+
+kgr:BSET2024_TABLE_1.5_R25 kgmm:mentions ent:China .
+
+kgr:BSET2024_TABLE_1.5_R6 kgmm:mentions ent:Australia .
+
+kgr:BSET2024_TABLE_1.5_R8 kgmm:mentions ent:China .
+
+kgr:BSET2024_TABLE_2.1_R11 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_TABLE_2.1_R13 kgmm:mentions ent:Ford .
+
+kgr:BSET2024_TABLE_2.1_R18 kgmm:mentions ent:BEV,
+        ent:ElectricVehicle .
+
+kgr:BSET2024_TABLE_2.1_R20 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_TABLE_2.1_R23 kgmm:mentions ent:BEV,
+        ent:Volkswagen .
+
+kgr:BSET2024_TABLE_2.1_R3 kgmm:mentions ent:Chile .
+
+kgr:BSET2024_TABLE_2.1_R5 kgmm:mentions ent:EuropeanUnion .
+
+kgr:BSET2024_TABLE_2.2_R13 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_TABLE_2.2_R17 kgmm:mentions ent:ElectricCar,
+        ent:ElectricVehicle .
+
+kgr:BSET2024_TABLE_2.2_R18 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_TABLE_2.2_R19 kgmm:mentions ent:China .
+
+kgr:BSET2024_TABLE_2.2_R22 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_TABLE_2.2_R37 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_TABLE_2.2_R7 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p114_T1 kgmm:mentions ent:China .
+
+kgr:BSET2024_p115_T1 kgmm:mentions ent:IEA .
+
+kgr:BSET2024_p115_T4 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p116_T2 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p118_T2 kgmm:mentions ent:LFP .
+
+kgr:BSET2024_p22_T2 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p23_T3 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p24_T2 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p30_T3 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p31_T4 kgmm:mentions ent:Recycling .
+
+kgr:BSET2024_p50_T1 kgmm:mentions ent:Australia .
+
+kgr:BSET2024_p50_T2 kgmm:mentions ent:UnitedStates .
+
+kgr:BSET2024_p50_T3 kgmm:mentions ent:EuropeanUnion .
+
+kgr:BSET2024_p50_T5 kgmm:mentions ent:India,
+        ent:SouthKorea .
+
+kgr:BSET2024_p51_T2 kgmm:mentions ent:Japan .
+
+kgr:BSET2024_p57_T1 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p64_T1 kgmm:mentions ent:Lithium .
+
+kgr:BSET2024_p73_T3 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p74_T1 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p74_T2 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p75_T1 kgmm:mentions ent:China .
+
+kgr:BSET2024_p75_T2 kgmm:mentions ent:BEV .
+
+kgr:BSET2024_p76_T1 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p79_T5 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p81_T3 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p82_T3 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p83_T1 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p83_T2 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p85_T1 kgmm:mentions ent:ElectricVehicle .
+
+kgr:BSET2024_p85_T3 kgmm:mentions ent:China .
+
+kgr:GCMO2026_p144_T1 kgmm:mentions ent:Lithium .
+
+kgr:GCMO2026_p146_T1 kgmm:mentions ent:Lithium .
+
+kgr:GCMO2026_p149_T3 kgmm:mentions ent:Nickel .
+
+kgr:GCMO2026_p150_T2 kgmm:mentions ent:Indonesia .
+
+kgr:GCMO2026_p150_T3 kgmm:mentions ent:Nickel .
+
+kgr:GCMO2026_p153_T3 kgmm:mentions ent:ElectricVehicle .
+
+kgr:GCMO2026_p156_T3 kgmm:mentions ent:Cobalt .
+
+kgr:GCMO2026_p162_T4 kgmm:mentions ent:DRCongo .
+
+kgr:GCMO2026_p165_T1 kgmm:mentions ent:China .
+
+kgr:GCMO2026_p166_T2 kgmm:mentions ent:Graphite .
+
+kgr:GCMO2026_p167_T3 kgmm:mentions ent:Graphite .
+
+kgr:GCMO2026_p170_T1 kgmm:mentions ent:Graphite .
+
+kgr:GCMO2026_p173_T1 kgmm:mentions ent:Graphite .
+
+kgr:GCMO2026_p173_T2 kgmm:mentions ent:Graphite .
+
+kgr:GCMO2026_p173_T3 kgmm:mentions ent:Graphite .
+
+kgr:GCMO2026_p173_T4 kgmm:mentions ent:Graphite .
+
+kgr:GCMO2026_p59_T1 kgmm:mentions ent:ElectricCar .
+
+kgr:GCMO2026_p61_T3 kgmm:mentions ent:Copper .
+
+kgr:GCMO2026_p61_T4 kgmm:mentions ent:Copper .
+
+kgr:GCMO2026_p62_T1 kgmm:mentions ent:Copper .
+
+kgr:GCMO2026_p62_T2 kgmm:mentions ent:Copper .
+
+kgr:GCMO2026_p62_T3 kgmm:mentions ent:Copper .
+
+kgr:GEVO2026_FIGURE_7.9 kgmm:mentions ent:LithiumIon .
+
+kgr:GEVO2026_TABLE_9.1 kgmm:mentions ent:ElectricVehicle .
+
+kgr:GEVO2026_TABLE_9.1_R0 kgmm:mentions ent:ElectricVehicle .
+
+kgr:GEVO2026_TABLE_9.1_R11 kgmm:mentions ent:BEV .
+
+kgr:GEVO2026_TABLE_9.1_R2 kgmm:mentions ent:Indonesia .
+
+kgr:GEVO2026_TABLE_9.1_R20 kgmm:mentions ent:ElectricCar .
+
+kgr:GEVO2026_TABLE_9.1_R25 kgmm:mentions ent:ElectricVehicle .
+
+kgr:GEVO2026_TABLE_9.1_R3 kgmm:mentions ent:BEV .
+
+kgr:GEVO2026_TABLE_9.1_R43 kgmm:mentions ent:ElectricCar .
+
+kgr:GEVO2026_TABLE_9.1_R7 kgmm:mentions ent:BEV .
+
+kgr:GEVO2026_p101_T4 kgmm:mentions ent:SodiumIon .
+
+kgr:GEVO2026_p150_T2 kgmm:mentions ent:UnitedStates .
+
+kgr:GEVO2026_p210_T2 kgmm:mentions ent:Indonesia .
+
+kgr:GEVO2026_p222_T3 kgmm:mentions ent:ElectricVehicle .
+
+kgr:GEVO2026_p225_T4 kgmm:mentions ent:ElectricVehicle .
+
+kgr:GEVO2026_p226_T1 kgmm:mentions ent:ElectricVehicle .
+
+kgr:GEVO2026_p226_T3 kgmm:mentions ent:Recycling .
+
+kgr:asrt_Argentina_coOccursWith_Australia a kgmm:Assertion ;
+    kgmm:assertObject ent:Australia ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Argentina ;
+    kgmm:evidence kgr:BSET2024_p65_T1,
+        kgr:GCMO2026_p141_T1,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p145_T3,
+        kgr:GCMO2026_p146_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Argentina_coOccursWith_Chile a kgmm:Assertion ;
+    kgmm:assertObject ent:Chile ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Argentina ;
+    kgmm:evidence kgr:GCMO2026_p141_T1,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p146_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Argentina_coOccursWith_China a kgmm:Assertion ;
+    kgmm:assertObject ent:China ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Argentina ;
+    kgmm:evidence kgr:GCMO2026_p141_T1,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p145_T3,
+        kgr:GCMO2026_p146_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Argentina_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Argentina ;
+    kgmm:evidence kgr:BSET2024_p65_T1,
+        kgr:GCMO2026_p141_T1,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p145_T3,
+        kgr:GCMO2026_p146_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Argentina_coOccursWith_Tesla a kgmm:Assertion ;
+    kgmm:assertObject ent:Tesla ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Argentina ;
+    kgmm:evidence kgr:BSET2024_p65_T1,
+        kgr:GCMO2026_p146_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Argentina_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Argentina ;
+    kgmm:evidence kgr:BSET2024_p65_T1,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p146_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Australia_coOccursWith_Chile a kgmm:Assertion ;
+    kgmm:assertObject ent:Chile ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Australia ;
+    kgmm:evidence kgr:GCMO2026_p141_T1,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p146_T2,
+        kgr:GCMO2026_p146_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Australia_coOccursWith_China a kgmm:Assertion ;
+    kgmm:assertObject ent:China ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Australia ;
+    kgmm:evidence kgr:BSET2024_p31_T1,
+        kgr:GCMO2026_p139_T1,
+        kgr:GCMO2026_p141_T1,
+        kgr:GCMO2026_p141_T2,
+        kgr:GCMO2026_p141_T3,
+        kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p145_T3,
+        kgr:GCMO2026_p146_T2,
+        kgr:GCMO2026_p152_T1,
+        kgr:GCMO2026_p161_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Australia_coOccursWith_Cobalt a kgmm:Assertion ;
+    kgmm:assertObject ent:Cobalt ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Australia ;
+    kgmm:evidence kgr:BSET2024_p58_T2,
+        kgr:GCMO2026_p161_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Australia_coOccursWith_DRCongo a kgmm:Assertion ;
+    kgmm:assertObject ent:DRCongo ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Australia ;
+    kgmm:evidence kgr:BSET2024_p58_T2,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p161_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Australia_coOccursWith_ElectricVehicle a kgmm:Assertion ;
+    kgmm:assertObject ent:ElectricVehicle ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Australia ;
+    kgmm:evidence kgr:BSET2024_p31_T1,
+        kgr:BSET2024_p65_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Australia_coOccursWith_Indonesia a kgmm:Assertion ;
+    kgmm:assertObject ent:Indonesia ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Australia ;
+    kgmm:evidence kgr:BSET2024_p58_T2,
+        kgr:GCMO2026_p139_T1,
+        kgr:GCMO2026_p141_T3,
+        kgr:GCMO2026_p142_T2,
+        kgr:GCMO2026_p146_T2,
+        kgr:GCMO2026_p152_T1,
+        kgr:GCMO2026_p154_T1,
+        kgr:GCMO2026_p161_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Australia_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Australia ;
+    kgmm:evidence kgr:BSET2024_p58_T2,
+        kgr:BSET2024_p65_T1,
+        kgr:GCMO2026_p139_T1,
+        kgr:GCMO2026_p141_T1,
+        kgr:GCMO2026_p141_T2,
+        kgr:GCMO2026_p141_T3,
+        kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p142_T2,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p145_T3,
+        kgr:GCMO2026_p146_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Australia_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Australia ;
+    kgmm:evidence kgr:BSET2024_p58_T2,
+        kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p152_T1,
+        kgr:GCMO2026_p154_T1,
+        kgr:GCMO2026_p161_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Australia_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Australia ;
+    kgmm:evidence kgr:BSET2024_p31_T1,
+        kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p145_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Australia_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Australia ;
+    kgmm:evidence kgr:BSET2024_p49_T1,
+        kgr:BSET2024_p65_T1,
+        kgr:GCMO2026_p139_T1,
+        kgr:GCMO2026_p141_T3,
+        kgr:GCMO2026_p142_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Australia_coOccursWith_Tesla a kgmm:Assertion ;
+    kgmm:assertObject ent:Tesla ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Australia ;
+    kgmm:evidence kgr:BSET2024_p65_T1,
+        kgr:GCMO2026_p146_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Australia_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Australia ;
+    kgmm:evidence kgr:BSET2024_p31_T1,
+        kgr:BSET2024_p65_T1,
+        kgr:GCMO2026_p141_T3,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p146_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Australia_coOccursWith_Zimbabwe a kgmm:Assertion ;
+    kgmm:assertObject ent:Zimbabwe ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Australia ;
+    kgmm:evidence kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p143_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Australia_producesMineral_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:producesMineral ;
+    kgmm:assertSubject ent:Australia ;
+    kgmm:evidence kgr:BSET2024_p58_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "Australia produces almost 45% of the world's lithium" .
+
+kgr:asrt_BEV_coOccursWith_ElectricCar a kgmm:Assertion ;
+    kgmm:assertObject ent:ElectricCar ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:BEV ;
+    kgmm:evidence kgr:GCMO2026_p63_T1,
+        kgr:GCMO2026_p64_T3,
+        kgr:GEVO2026_p93_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_BEV_coOccursWith_ElectricVehicle a kgmm:Assertion ;
+    kgmm:assertObject ent:ElectricVehicle ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:BEV ;
+    kgmm:evidence kgr:BSET2024_TABLE_2.1,
+        kgr:GCMO2026_p64_T3,
+        kgr:GEVO2026_p93_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_BEV_coOccursWith_PHEV a kgmm:Assertion ;
+    kgmm:assertObject ent:PHEV ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:BEV ;
+    kgmm:evidence kgr:GCMO2026_p64_T3,
+        kgr:GEVO2026_p93_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_BEV_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:BEV ;
+    kgmm:evidence kgr:GCMO2026_p63_T1,
+        kgr:GEVO2026_p93_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_BYD_coOccursWith_CATL a kgmm:Assertion ;
+    kgmm:assertObject ent:CATL ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:BYD ;
+    kgmm:evidence kgr:BSET2024_p29_T4,
+        kgr:GEVO2026_p100_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_BYD_coOccursWith_China a kgmm:Assertion ;
+    kgmm:assertObject ent:China ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:BYD ;
+    kgmm:evidence kgr:BSET2024_p29_T4,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p102_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_BYD_coOccursWith_ElectricVehicle a kgmm:Assertion ;
+    kgmm:assertObject ent:ElectricVehicle ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:BYD ;
+    kgmm:evidence kgr:BSET2024_p29_T4,
+        kgr:GEVO2026_p102_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CATL_coOccursWith_China a kgmm:Assertion ;
+    kgmm:assertObject ent:China ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:evidence kgr:BSET2024_p115_T2,
+        kgr:BSET2024_p29_T4,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p224_T2,
+        kgr:GEVO2026_p94_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CATL_coOccursWith_Cobalt a kgmm:Assertion ;
+    kgmm:assertObject ent:Cobalt ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:evidence kgr:BSET2024_p64_T3,
+        kgr:GEVO2026_p94_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CATL_coOccursWith_ElectricCar a kgmm:Assertion ;
+    kgmm:assertObject ent:ElectricCar ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:evidence kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p145_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CATL_coOccursWith_ElectricVehicle a kgmm:Assertion ;
+    kgmm:assertObject ent:ElectricVehicle ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:evidence kgr:BSET2024_p29_T4,
+        kgr:GEVO2026_p144_T1,
+        kgr:GEVO2026_p224_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CATL_coOccursWith_LGES a kgmm:Assertion ;
+    kgmm:assertObject ent:LGES ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:evidence kgr:BSET2024_p64_T3,
+        kgr:GEVO2026_p144_T1,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CATL_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:evidence kgr:BSET2024_p115_T2,
+        kgr:BSET2024_p64_T3,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p94_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CATL_coOccursWith_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:evidence kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p224_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CATL_coOccursWith_Panasonic a kgmm:Assertion ;
+    kgmm:assertObject ent:Panasonic ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:evidence kgr:GEVO2026_p144_T1,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CATL_coOccursWith_SKOn a kgmm:Assertion ;
+    kgmm:assertObject ent:SKOn ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:evidence kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CATL_coOccursWith_SamsungSDI a kgmm:Assertion ;
+    kgmm:assertObject ent:SamsungSDI ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:evidence kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CATL_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:evidence kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T1,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CATL_coOccursWith_Tesla a kgmm:Assertion ;
+    kgmm:assertObject ent:Tesla ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:evidence kgr:GEVO2026_p144_T1,
+        kgr:GEVO2026_p145_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CATL_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:evidence kgr:GEVO2026_p144_T1,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CATL_investsIn_CMOC a kgmm:Assertion ;
+    kgmm:assertObject ent:CMOC ;
+    kgmm:assertPredicate kgmm:investsIn ;
+    kgmm:assertSubject ent:CATL ;
+    kgmm:evidence kgr:BSET2024_p64_T3 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "CATL also announce d in November 2022 a 25% stake worth USD 3.7 billion in CMOC, the second-largest cobalt producer in DRC" .
+
+kgr:asrt_CMOC_coOccursWith_Cobalt a kgmm:Assertion ;
+    kgmm:assertObject ent:Cobalt ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CMOC ;
+    kgmm:evidence kgr:BSET2024_p64_T3,
+        kgr:GCMO2026_p160_T4,
+        kgr:GCMO2026_p161_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CMOC_coOccursWith_DRCongo a kgmm:Assertion ;
+    kgmm:assertObject ent:DRCongo ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CMOC ;
+    kgmm:evidence kgr:BSET2024_p64_T3,
+        kgr:GCMO2026_p160_T4,
+        kgr:GCMO2026_p161_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CMOC_coOccursWith_Glencore a kgmm:Assertion ;
+    kgmm:assertObject ent:Glencore ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CMOC ;
+    kgmm:evidence kgr:GCMO2026_p160_T4,
+        kgr:GCMO2026_p161_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CMOC_coOccursWith_Indonesia a kgmm:Assertion ;
+    kgmm:assertObject ent:Indonesia ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:CMOC ;
+    kgmm:evidence kgr:GCMO2026_p160_T4,
+        kgr:GCMO2026_p161_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_CMOC_operatesIn_DRCongo a kgmm:Assertion ;
+    kgmm:assertObject ent:DRCongo ;
+    kgmm:assertPredicate kgmm:operatesIn ;
+    kgmm:assertSubject ent:CMOC ;
+    kgmm:evidence kgr:BSET2024_p64_T3 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "CMOC, the second-largest cobalt producer in DRC" .
+
+kgr:asrt_CMOC_producesMineral_Cobalt a kgmm:Assertion ;
+    kgmm:assertObject ent:Cobalt ;
+    kgmm:assertPredicate kgmm:producesMineral ;
+    kgmm:assertSubject ent:CMOC ;
+    kgmm:evidence kgr:BSET2024_p64_T3,
+        kgr:GCMO2026_p161_T1 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "CMOC's cobalt production was up 0.3% year-on-year",
+        "CMOC, the second-largest cobalt producer in DRC" .
+
+kgr:asrt_Chile_coOccursWith_China a kgmm:Assertion ;
+    kgmm:assertObject ent:China ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Chile ;
+    kgmm:evidence kgr:GCMO2026_p141_T1,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p146_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Chile_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Chile ;
+    kgmm:evidence kgr:GCMO2026_p141_T1,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p146_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Chile_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Chile ;
+    kgmm:evidence kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p146_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_GraphiteExportControls_affects_Graphite a kgmm:Assertion ;
+    kgmm:assertObject ent:Graphite ;
+    kgmm:assertPredicate kgmm:affects ;
+    kgmm:assertSubject ent:China_GraphiteExportControls ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:GCMO2026_p168_T1 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "China strengthened export controls on graphite",
+        "Following the introduction of export controls on natural and synthetic graphite in 2023 and 2024" .
+
+kgr:asrt_China_GraphiteExportControls_coOccursWith_Graphite a kgmm:Assertion ;
+    kgmm:assertObject ent:Graphite ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China_GraphiteExportControls ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:GCMO2026_p168_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_GraphiteExportControls_enactedBy_China a kgmm:Assertion ;
+    kgmm:assertObject ent:China ;
+    kgmm:assertPredicate kgmm:enactedBy ;
+    kgmm:assertSubject ent:China_GraphiteExportControls ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:GCMO2026_p168_T1 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "China strengthened export controls on graphite",
+        "Following the introduction of export controls on natural and synthetic graphite in 2023 and 2024" .
+
+kgr:asrt_China_coOccursWith_China_GraphiteExportControls a kgmm:Assertion ;
+    kgmm:assertObject ent:China_GraphiteExportControls ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:GCMO2026_p168_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_Cobalt a kgmm:Assertion ;
+    kgmm:assertObject ent:Cobalt ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p57_T2,
+        kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p63_T3,
+        kgr:GCMO2026_p158_T2,
+        kgr:GCMO2026_p161_T3,
+        kgr:GCMO2026_p162_T1,
+        kgr:GCMO2026_p162_T2,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p94_T1,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_Copper a kgmm:Assertion ;
+    kgmm:assertObject ent:Copper ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:GCMO2026_p161_T3,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_DRCongo a kgmm:Assertion ;
+    kgmm:assertObject ent:DRCongo ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p63_T2,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p161_T3,
+        kgr:GCMO2026_p162_T2,
+        kgr:GCMO2026_p162_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_ElectricCar a kgmm:Assertion ;
+    kgmm:assertObject ent:ElectricCar ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p23_T1,
+        kgr:BSET2024_p23_T2,
+        kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p28_T3,
+        kgr:BSET2024_p29_T3,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p84_T2,
+        kgr:GCMO2026_p64_T1,
+        kgr:GCMO2026_p64_T2,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p144_T2,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p147_T2,
+        kgr:GEVO2026_p220_T2,
+        kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_ElectricVehicle a kgmm:Assertion ;
+    kgmm:assertObject ent:ElectricVehicle ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p22_T1,
+        kgr:BSET2024_p23_T1,
+        kgr:BSET2024_p23_T2,
+        kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p26_T3,
+        kgr:BSET2024_p28_T3,
+        kgr:BSET2024_p29_T1,
+        kgr:BSET2024_p29_T3,
+        kgr:BSET2024_p29_T4,
+        kgr:BSET2024_p29_T5,
+        kgr:BSET2024_p31_T1,
+        kgr:BSET2024_p57_T2,
+        kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p61_T1,
+        kgr:BSET2024_p76_T2,
+        kgr:BSET2024_p76_T3,
+        kgr:BSET2024_p77_T1,
+        kgr:BSET2024_p77_T2,
+        kgr:BSET2024_p78_T2,
+        kgr:BSET2024_p79_T1,
+        kgr:BSET2024_p81_T2,
+        kgr:BSET2024_p82_T2,
+        kgr:BSET2024_p85_T2,
+        kgr:GCMO2026_p140_T1,
+        kgr:GCMO2026_p162_T2,
+        kgr:GCMO2026_p162_T3,
+        kgr:GCMO2026_p169_T1,
+        kgr:GCMO2026_p171_T1,
+        kgr:GEVO2026_p101_T2,
+        kgr:GEVO2026_p102_T3,
+        kgr:GEVO2026_p143_T2,
+        kgr:GEVO2026_p146_T2,
+        kgr:GEVO2026_p147_T1,
+        kgr:GEVO2026_p148_T1,
+        kgr:GEVO2026_p149_T1,
+        kgr:GEVO2026_p149_T3,
+        kgr:GEVO2026_p220_T1,
+        kgr:GEVO2026_p220_T2,
+        kgr:GEVO2026_p221_T1,
+        kgr:GEVO2026_p221_T2,
+        kgr:GEVO2026_p224_T2,
+        kgr:GEVO2026_p92_T1,
+        kgr:GEVO2026_p92_T2,
+        kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2,
+        kgr:GEVO2026_p95_T2,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p96_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_EuropeanUnion a kgmm:Assertion ;
+    kgmm:assertObject ent:EuropeanUnion ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p114_T2,
+        kgr:BSET2024_p23_T1,
+        kgr:BSET2024_p28_T4,
+        kgr:BSET2024_p29_T1,
+        kgr:BSET2024_p29_T3,
+        kgr:BSET2024_p31_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p81_T2,
+        kgr:GCMO2026_p60_T1,
+        kgr:GCMO2026_p60_T2,
+        kgr:GCMO2026_p60_T3,
+        kgr:GCMO2026_p64_T1,
+        kgr:GCMO2026_p64_T2,
+        kgr:GEVO2026_p143_T1,
+        kgr:GEVO2026_p143_T2,
+        kgr:GEVO2026_p143_T3,
+        kgr:GEVO2026_p144_T2,
+        kgr:GEVO2026_p145_T3,
+        kgr:GEVO2026_p148_T3,
+        kgr:GEVO2026_p221_T1,
+        kgr:GEVO2026_p221_T2,
+        kgr:GEVO2026_p225_T2,
+        kgr:GEVO2026_p92_T2,
+        kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2,
+        kgr:GEVO2026_p96_T2,
+        kgr:GEVO2026_p96_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_Graphite a kgmm:Assertion ;
+    kgmm:assertObject ent:Graphite ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p57_T2,
+        kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p63_T3,
+        kgr:GCMO2026_p164_T1,
+        kgr:GCMO2026_p166_T3,
+        kgr:GCMO2026_p166_T4,
+        kgr:GCMO2026_p167_T1,
+        kgr:GCMO2026_p167_T2,
+        kgr:GCMO2026_p168_T1,
+        kgr:GCMO2026_p168_T2,
+        kgr:GCMO2026_p168_T3,
+        kgr:GCMO2026_p169_T1,
+        kgr:GCMO2026_p171_T1,
+        kgr:GCMO2026_p171_T2,
+        kgr:GCMO2026_p172_T1,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p101_T2,
+        kgr:GEVO2026_p149_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_IEA a kgmm:Assertion ;
+    kgmm:assertObject ent:IEA ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p28_T4,
+        kgr:BSET2024_p81_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_India a kgmm:Assertion ;
+    kgmm:assertObject ent:India ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p23_T2,
+        kgr:BSET2024_p29_T1,
+        kgr:GCMO2026_p164_T1,
+        kgr:GCMO2026_p168_T3,
+        kgr:GCMO2026_p60_T1,
+        kgr:GCMO2026_p60_T3,
+        kgr:GEVO2026_p221_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_Indonesia a kgmm:Assertion ;
+    kgmm:assertObject ent:Indonesia ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p23_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p63_T3,
+        kgr:GCMO2026_p139_T1,
+        kgr:GCMO2026_p141_T3,
+        kgr:GCMO2026_p146_T2,
+        kgr:GCMO2026_p148_T2,
+        kgr:GCMO2026_p149_T2,
+        kgr:GCMO2026_p150_T1,
+        kgr:GCMO2026_p151_T1,
+        kgr:GCMO2026_p151_T2,
+        kgr:GCMO2026_p152_T1,
+        kgr:GCMO2026_p153_T2,
+        kgr:GCMO2026_p154_T2,
+        kgr:GCMO2026_p158_T2,
+        kgr:GCMO2026_p161_T3,
+        kgr:GCMO2026_p162_T2,
+        kgr:GCMO2026_p164_T1,
+        kgr:GEVO2026_p148_T3,
+        kgr:GEVO2026_p97_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_Japan a kgmm:Assertion ;
+    kgmm:assertObject ent:Japan ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p113_T2,
+        kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p60_T2,
+        kgr:BSET2024_p61_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p78_T2,
+        kgr:GCMO2026_p153_T2,
+        kgr:GCMO2026_p164_T1,
+        kgr:GEVO2026_p102_T3,
+        kgr:GEVO2026_p143_T1,
+        kgr:GEVO2026_p143_T3,
+        kgr:GEVO2026_p144_T2,
+        kgr:GEVO2026_p145_T3,
+        kgr:GEVO2026_p147_T2,
+        kgr:GEVO2026_p148_T2,
+        kgr:GEVO2026_p148_T3,
+        kgr:GEVO2026_p149_T3,
+        kgr:GEVO2026_p220_T1,
+        kgr:GEVO2026_p220_T2,
+        kgr:GEVO2026_p97_T1,
+        kgr:GEVO2026_p98_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_LFP a kgmm:Assertion ;
+    kgmm:assertObject ent:LFP ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p113_T2,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p22_T1,
+        kgr:BSET2024_p26_T3,
+        kgr:BSET2024_p26_T4,
+        kgr:BSET2024_p78_T2,
+        kgr:BSET2024_p79_T1,
+        kgr:BSET2024_p79_T3,
+        kgr:BSET2024_p81_T2,
+        kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p153_T2,
+        kgr:GEVO2026_p100_T1,
+        kgr:GEVO2026_p100_T2,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p100_T4,
+        kgr:GEVO2026_p147_T1,
+        kgr:GEVO2026_p148_T1,
+        kgr:GEVO2026_p149_T1,
+        kgr:GEVO2026_p150_T1,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p96_T2,
+        kgr:GEVO2026_p96_T3,
+        kgr:GEVO2026_p97_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_LGES a kgmm:Assertion ;
+    kgmm:assertObject ent:LGES ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p61_T1,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p96_T3,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p98_T3,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p115_T2,
+        kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p57_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:GCMO2026_p139_T1,
+        kgr:GCMO2026_p140_T1,
+        kgr:GCMO2026_p140_T2,
+        kgr:GCMO2026_p140_T3,
+        kgr:GCMO2026_p141_T1,
+        kgr:GCMO2026_p141_T2,
+        kgr:GCMO2026_p141_T3,
+        kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p145_T3,
+        kgr:GCMO2026_p146_T2,
+        kgr:GCMO2026_p171_T2,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p100_T2,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p143_T1,
+        kgr:GEVO2026_p149_T3,
+        kgr:GEVO2026_p94_T1,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p113_T1,
+        kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p22_T1,
+        kgr:BSET2024_p26_T4,
+        kgr:BSET2024_p27_T3,
+        kgr:BSET2024_p60_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p81_T2,
+        kgr:GEVO2026_FIGURE_7.15,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p100_T4,
+        kgr:GEVO2026_p101_T2,
+        kgr:GEVO2026_p147_T2,
+        kgr:GEVO2026_p149_T3,
+        kgr:GEVO2026_p224_T2,
+        kgr:GEVO2026_p225_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_Manganese a kgmm:Assertion ;
+    kgmm:assertObject ent:Manganese ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p79_T1,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_NCA a kgmm:Assertion ;
+    kgmm:assertObject ent:NCA ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p26_T4,
+        kgr:GEVO2026_p149_T2,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_NMC a kgmm:Assertion ;
+    kgmm:assertObject ent:NMC ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p113_T2,
+        kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p26_T3,
+        kgr:BSET2024_p26_T4,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p78_T2,
+        kgr:BSET2024_p79_T1,
+        kgr:GEVO2026_p100_T1,
+        kgr:GEVO2026_p148_T2,
+        kgr:GEVO2026_p149_T1,
+        kgr:GEVO2026_p149_T2,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p63_T3,
+        kgr:BSET2024_p78_T2,
+        kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p148_T2,
+        kgr:GCMO2026_p149_T2,
+        kgr:GCMO2026_p150_T1,
+        kgr:GCMO2026_p151_T1,
+        kgr:GCMO2026_p151_T2,
+        kgr:GCMO2026_p152_T1,
+        kgr:GCMO2026_p153_T2,
+        kgr:GCMO2026_p154_T2,
+        kgr:GCMO2026_p158_T2,
+        kgr:GCMO2026_p161_T3,
+        kgr:GCMO2026_p162_T1,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p149_T1,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p96_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_PHEV a kgmm:Assertion ;
+    kgmm:assertObject ent:PHEV ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_Panasonic a kgmm:Assertion ;
+    kgmm:assertObject ent:Panasonic ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p148_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p29_T1,
+        kgr:BSET2024_p31_T1,
+        kgr:BSET2024_p76_T2,
+        kgr:BSET2024_p78_T2,
+        kgr:BSET2024_p81_T1,
+        kgr:BSET2024_p81_T2,
+        kgr:BSET2024_p82_T2,
+        kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p145_T3,
+        kgr:GCMO2026_p162_T3,
+        kgr:GEVO2026_p147_T1,
+        kgr:GEVO2026_p224_T2,
+        kgr:GEVO2026_p224_T3,
+        kgr:GEVO2026_p225_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_SKOn a kgmm:Assertion ;
+    kgmm:assertObject ent:SKOn ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_SamsungSDI a kgmm:Assertion ;
+    kgmm:assertObject ent:SamsungSDI ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_SodiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:SodiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p27_T3,
+        kgr:BSET2024_p79_T3,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p100_T4,
+        kgr:GEVO2026_p101_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_SolidState a kgmm:Assertion ;
+    kgmm:assertObject ent:SolidState ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p26_T4,
+        kgr:GEVO2026_p102_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p113_T2,
+        kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p51_T1,
+        kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p60_T2,
+        kgr:BSET2024_p61_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:GCMO2026_p139_T1,
+        kgr:GCMO2026_p140_T1,
+        kgr:GCMO2026_p141_T3,
+        kgr:GCMO2026_p153_T2,
+        kgr:GEVO2026_p102_T3,
+        kgr:GEVO2026_p143_T1,
+        kgr:GEVO2026_p143_T3,
+        kgr:GEVO2026_p144_T2,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p145_T3,
+        kgr:GEVO2026_p146_T2,
+        kgr:GEVO2026_p147_T2,
+        kgr:GEVO2026_p148_T1,
+        kgr:GEVO2026_p148_T2,
+        kgr:GEVO2026_p148_T3,
+        kgr:GEVO2026_p149_T3,
+        kgr:GEVO2026_p97_T1,
+        kgr:GEVO2026_p98_T3,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_Tesla a kgmm:Assertion ;
+    kgmm:assertObject ent:Tesla ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p28_T3,
+        kgr:GCMO2026_p146_T2,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p148_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p114_T2,
+        kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p22_T1,
+        kgr:BSET2024_p23_T1,
+        kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p26_T3,
+        kgr:BSET2024_p27_T3,
+        kgr:BSET2024_p28_T3,
+        kgr:BSET2024_p28_T4,
+        kgr:BSET2024_p29_T1,
+        kgr:BSET2024_p29_T3,
+        kgr:BSET2024_p29_T5,
+        kgr:BSET2024_p31_T1,
+        kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p60_T2,
+        kgr:BSET2024_p61_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p78_T2,
+        kgr:BSET2024_p84_T2,
+        kgr:GCMO2026_p141_T3,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p146_T2,
+        kgr:GCMO2026_p164_T1,
+        kgr:GCMO2026_p168_T2,
+        kgr:GCMO2026_p168_T3,
+        kgr:GCMO2026_p60_T2,
+        kgr:GEVO2026_p102_T3,
+        kgr:GEVO2026_p143_T1,
+        kgr:GEVO2026_p143_T2,
+        kgr:GEVO2026_p143_T3,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p145_T3,
+        kgr:GEVO2026_p147_T2,
+        kgr:GEVO2026_p148_T2,
+        kgr:GEVO2026_p148_T3,
+        kgr:GEVO2026_p150_T3,
+        kgr:GEVO2026_p221_T1,
+        kgr:GEVO2026_p221_T2,
+        kgr:GEVO2026_p92_T2,
+        kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2,
+        kgr:GEVO2026_p96_T2,
+        kgr:GEVO2026_p96_T3,
+        kgr:GEVO2026_p97_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p98_T3,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_coOccursWith_Zimbabwe a kgmm:Assertion ;
+    kgmm:assertObject ent:Zimbabwe ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:GCMO2026_p140_T2,
+        kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p143_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_China_producesMineral_Graphite a kgmm:Assertion ;
+    kgmm:assertObject ent:Graphite ;
+    kgmm:assertPredicate kgmm:producesMineral ;
+    kgmm:assertSubject ent:China ;
+    kgmm:evidence kgr:BSET2024_p63_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "The mining of nickel, cobalt and graphite is dominated by Indonesia, the Democratic Republic of the Congo and China respectively." .
+
+kgr:asrt_Cobalt_coOccursWith_Copper a kgmm:Assertion ;
+    kgmm:assertObject ent:Copper ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p64_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:GCMO2026_p158_T1,
+        kgr:GCMO2026_p158_T3,
+        kgr:GCMO2026_p161_T3,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p222_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_DRC_CobaltExportBan a kgmm:Assertion ;
+    kgmm:assertObject ent:DRC_CobaltExportBan ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:GCMO2026_p156_T1,
+        kgr:GEVO2026_p94_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_DRCongo a kgmm:Assertion ;
+    kgmm:assertObject ent:DRCongo ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p58_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p64_T3,
+        kgr:GCMO2026_p156_T1,
+        kgr:GCMO2026_p157_T1,
+        kgr:GCMO2026_p157_T2,
+        kgr:GCMO2026_p158_T1,
+        kgr:GCMO2026_p158_T3,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p160_T4,
+        kgr:GCMO2026_p161_T1,
+        kgr:GCMO2026_p161_T2,
+        kgr:GCMO2026_p161_T3,
+        kgr:GCMO2026_p162_T2,
+        kgr:GEVO2026_p94_T2,
+        kgr:GEVO2026_p94_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_ElectricCar a kgmm:Assertion ;
+    kgmm:assertObject ent:ElectricCar ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_ElectricVehicle a kgmm:Assertion ;
+    kgmm:assertObject ent:ElectricVehicle ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T1,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p57_T2,
+        kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p64_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:GCMO2026_p159_T1,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p160_T2,
+        kgr:GCMO2026_p162_T2,
+        kgr:GEVO2026_p222_T1,
+        kgr:GEVO2026_p222_T2,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p94_T3,
+        kgr:GEVO2026_p95_T1,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_Glencore a kgmm:Assertion ;
+    kgmm:assertObject ent:Glencore ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:GCMO2026_p158_T1,
+        kgr:GCMO2026_p160_T4,
+        kgr:GCMO2026_p161_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_Graphite a kgmm:Assertion ;
+    kgmm:assertObject ent:Graphite ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p116_T4,
+        kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p117_T3,
+        kgr:BSET2024_p57_T2,
+        kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p63_T3,
+        kgr:GCMO2026_p21_T1,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p94_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_IEA a kgmm:Assertion ;
+    kgmm:assertObject ent:IEA ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p80_T4 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_Indonesia a kgmm:Assertion ;
+    kgmm:assertObject ent:Indonesia ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p58_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p63_T3,
+        kgr:GCMO2026_p149_T1,
+        kgr:GCMO2026_p156_T1,
+        kgr:GCMO2026_p156_T2,
+        kgr:GCMO2026_p158_T2,
+        kgr:GCMO2026_p158_T3,
+        kgr:GCMO2026_p158_T4,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p160_T4,
+        kgr:GCMO2026_p161_T1,
+        kgr:GCMO2026_p161_T2,
+        kgr:GCMO2026_p161_T3,
+        kgr:GCMO2026_p162_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_LFP a kgmm:Assertion ;
+    kgmm:assertObject ent:LFP ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p80_T4,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p160_T2,
+        kgr:GEVO2026_p95_T1,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p116_T3,
+        kgr:BSET2024_p116_T4,
+        kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p117_T3,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p57_T2,
+        kgr:BSET2024_p58_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p64_T2,
+        kgr:BSET2024_p64_T3,
+        kgr:BSET2024_p80_T4,
+        kgr:GCMO2026_p158_T1,
+        kgr:GCMO2026_p160_T2,
+        kgr:GCMO2026_p160_T3,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p222_T1,
+        kgr:GEVO2026_p222_T2,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p94_T1,
+        kgr:GEVO2026_p94_T2,
+        kgr:GEVO2026_p94_T3,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p116_T3,
+        kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p94_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_Manganese a kgmm:Assertion ;
+    kgmm:assertObject ent:Manganese ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p116_T3,
+        kgr:BSET2024_p116_T4,
+        kgr:BSET2024_p117_T3,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p26_T5,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T3,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p21_T1,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_NCA a kgmm:Assertion ;
+    kgmm:assertObject ent:NCA ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T1,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_NMC a kgmm:Assertion ;
+    kgmm:assertObject ent:NMC ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T1,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p26_T5,
+        kgr:BSET2024_p61_T2,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p160_T2,
+        kgr:GEVO2026_p95_T1,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p116_T3,
+        kgr:BSET2024_p116_T4,
+        kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p117_T3,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T1,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p26_T5,
+        kgr:BSET2024_p58_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p63_T3,
+        kgr:BSET2024_p80_T4,
+        kgr:GCMO2026_p149_T1,
+        kgr:GCMO2026_p156_T2,
+        kgr:GCMO2026_p158_T2,
+        kgr:GCMO2026_p158_T4,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p160_T2,
+        kgr:GCMO2026_p161_T2,
+        kgr:GCMO2026_p161_T3,
+        kgr:GCMO2026_p162_T1,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p222_T1,
+        kgr:GEVO2026_p222_T2,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p94_T3,
+        kgr:GEVO2026_p95_T1,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p117_T3,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:GEVO2026_p222_T2,
+        kgr:GEVO2026_p223_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_SodiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:SodiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:GEVO2026_p94_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_SolidState a kgmm:Assertion ;
+    kgmm:assertObject ent:SolidState ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T5,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p80_T4 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p61_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Cobalt_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Cobalt ;
+    kgmm:evidence kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:GCMO2026_p158_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Copper_coOccursWith_DRCongo a kgmm:Assertion ;
+    kgmm:assertObject ent:DRCongo ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Copper ;
+    kgmm:evidence kgr:BSET2024_p63_T2,
+        kgr:GCMO2026_p158_T1,
+        kgr:GCMO2026_p158_T3,
+        kgr:GCMO2026_p161_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Copper_coOccursWith_ElectricVehicle a kgmm:Assertion ;
+    kgmm:assertObject ent:ElectricVehicle ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Copper ;
+    kgmm:evidence kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p64_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:BSET2024_p82_T4,
+        kgr:GEVO2026_p222_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Copper_coOccursWith_Graphite a kgmm:Assertion ;
+    kgmm:assertObject ent:Graphite ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Copper ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Copper_coOccursWith_Indonesia a kgmm:Assertion ;
+    kgmm:assertObject ent:Indonesia ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Copper ;
+    kgmm:evidence kgr:BSET2024_p63_T2,
+        kgr:GCMO2026_p158_T3,
+        kgr:GCMO2026_p161_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Copper_coOccursWith_LFP a kgmm:Assertion ;
+    kgmm:assertObject ent:LFP ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Copper ;
+    kgmm:evidence kgr:BSET2024_p27_T2,
+        kgr:BSET2024_p80_T4 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Copper_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Copper ;
+    kgmm:evidence kgr:BSET2024_p27_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T2,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p64_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:GCMO2026_p158_T1,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p222_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Copper_coOccursWith_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Copper ;
+    kgmm:evidence kgr:BSET2024_p27_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T2,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p63_T1,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p80_T4 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Copper_coOccursWith_Manganese a kgmm:Assertion ;
+    kgmm:assertObject ent:Manganese ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Copper ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T3,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Copper_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Copper ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:GCMO2026_p161_T3,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p222_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Copper_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Copper ;
+    kgmm:evidence kgr:BSET2024_p80_T4,
+        kgr:GEVO2026_p222_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Copper_coOccursWith_SodiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:SodiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Copper ;
+    kgmm:evidence kgr:BSET2024_p27_T2,
+        kgr:BSET2024_p63_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Copper_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Copper ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:GCMO2026_p158_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_DRC_CobaltExportBan_affects_Cobalt a kgmm:Assertion ;
+    kgmm:assertObject ent:Cobalt ;
+    kgmm:assertPredicate kgmm:affects ;
+    kgmm:assertSubject ent:DRC_CobaltExportBan ;
+    kgmm:evidence kgr:GCMO2026_p156_T1,
+        kgr:GEVO2026_p94_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "Cobalt prices also doubled over the past year, principally following the Democratic Republic of the Congo's (DRC) temporary export ban announced in late February 2025",
+        "The cobalt market is expected to shift into deficit from 2026 due to DRC export restrictions" .
+
+kgr:asrt_DRC_CobaltExportBan_coOccursWith_DRCongo a kgmm:Assertion ;
+    kgmm:assertObject ent:DRCongo ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:DRC_CobaltExportBan ;
+    kgmm:evidence kgr:GCMO2026_p156_T1,
+        kgr:GEVO2026_p94_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_DRC_CobaltExportBan_enactedBy_DRCongo a kgmm:Assertion ;
+    kgmm:assertObject ent:DRCongo ;
+    kgmm:assertPredicate kgmm:enactedBy ;
+    kgmm:assertSubject ent:DRC_CobaltExportBan ;
+    kgmm:evidence kgr:GCMO2026_p156_T1,
+        kgr:GEVO2026_p94_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "the DRC implemented an export ban on",
+        "the Democratic Republic of the Congo's (DRC) temporary export ban announced in late February 2025" .
+
+kgr:asrt_DRCongo_coOccursWith_ElectricVehicle a kgmm:Assertion ;
+    kgmm:assertObject ent:ElectricVehicle ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:DRCongo ;
+    kgmm:evidence kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p162_T2,
+        kgr:GCMO2026_p162_T3,
+        kgr:GEVO2026_p94_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_DRCongo_coOccursWith_Glencore a kgmm:Assertion ;
+    kgmm:assertObject ent:Glencore ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:DRCongo ;
+    kgmm:evidence kgr:GCMO2026_p158_T1,
+        kgr:GCMO2026_p160_T4,
+        kgr:GCMO2026_p161_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_DRCongo_coOccursWith_Graphite a kgmm:Assertion ;
+    kgmm:assertObject ent:Graphite ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:DRCongo ;
+    kgmm:evidence kgr:BSET2024_p63_T2,
+        kgr:GEVO2026_p94_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_DRCongo_coOccursWith_Indonesia a kgmm:Assertion ;
+    kgmm:assertObject ent:Indonesia ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:DRCongo ;
+    kgmm:evidence kgr:BSET2024_p58_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:GCMO2026_p156_T1,
+        kgr:GCMO2026_p158_T3,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p160_T4,
+        kgr:GCMO2026_p161_T1,
+        kgr:GCMO2026_p161_T2,
+        kgr:GCMO2026_p161_T3,
+        kgr:GCMO2026_p162_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_DRCongo_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:DRCongo ;
+    kgmm:evidence kgr:BSET2024_p58_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p64_T3,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p158_T1,
+        kgr:GEVO2026_p94_T2,
+        kgr:GEVO2026_p94_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_DRCongo_coOccursWith_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:DRCongo ;
+    kgmm:evidence kgr:BSET2024_p63_T2,
+        kgr:GEVO2026_p94_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_DRCongo_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:DRCongo ;
+    kgmm:evidence kgr:BSET2024_p58_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p161_T2,
+        kgr:GCMO2026_p161_T3,
+        kgr:GEVO2026_p94_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_DRCongo_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:DRCongo ;
+    kgmm:evidence kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p157_T3,
+        kgr:GCMO2026_p158_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_DRCongo_producesMineral_Cobalt a kgmm:Assertion ;
+    kgmm:assertObject ent:Cobalt ;
+    kgmm:assertPredicate kgmm:producesMineral ;
+    kgmm:assertSubject ent:DRCongo ;
+    kgmm:evidence kgr:BSET2024_p58_T2,
+        kgr:BSET2024_p63_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "Democratic Republic of the Congo (DRC) accounts for 65% of the global cobalt production",
+        "The mining of nickel, cobalt and graphite is dominated by Indonesia, the Democratic Republic of the Congo and China respectively." .
+
+kgr:asrt_ElectricCar_coOccursWith_ElectricVehicle a kgmm:Assertion ;
+    kgmm:assertObject ent:ElectricVehicle ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_TABLE_2.2,
+        kgr:BSET2024_p23_T1,
+        kgr:BSET2024_p23_T2,
+        kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p25_T1,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p28_T2,
+        kgr:BSET2024_p28_T3,
+        kgr:BSET2024_p29_T3,
+        kgr:BSET2024_p31_T2,
+        kgr:BSET2024_p73_T1,
+        kgr:BSET2024_p73_T2,
+        kgr:BSET2024_p83_T3,
+        kgr:GCMO2026_p64_T3,
+        kgr:GEVO2026_p209_T1,
+        kgr:GEVO2026_p209_T3,
+        kgr:GEVO2026_p210_T1,
+        kgr:GEVO2026_p220_T2,
+        kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_EuropeanUnion a kgmm:Assertion ;
+    kgmm:assertObject ent:EuropeanUnion ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_p23_T1,
+        kgr:BSET2024_p29_T3,
+        kgr:BSET2024_p61_T2,
+        kgr:GCMO2026_p64_T1,
+        kgr:GCMO2026_p64_T2,
+        kgr:GEVO2026_p144_T2,
+        kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_Graphite a kgmm:Assertion ;
+    kgmm:assertObject ent:Graphite ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_p28_T2,
+        kgr:BSET2024_p61_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_Indonesia a kgmm:Assertion ;
+    kgmm:assertObject ent:Indonesia ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_p23_T2,
+        kgr:GEVO2026_p209_T2,
+        kgr:GEVO2026_p210_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_Japan a kgmm:Assertion ;
+    kgmm:assertObject ent:Japan ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p144_T2,
+        kgr:GEVO2026_p147_T2,
+        kgr:GEVO2026_p220_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_LFP a kgmm:Assertion ;
+    kgmm:assertObject ent:LFP ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_p27_T1,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p101_T1,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_p25_T1,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p101_T1,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_p25_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p101_T1,
+        kgr:GEVO2026_p147_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_Manganese a kgmm:Assertion ;
+    kgmm:assertObject ent:Manganese ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_NMC a kgmm:Assertion ;
+    kgmm:assertObject ent:NMC ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p101_T1,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_PHEV a kgmm:Assertion ;
+    kgmm:assertObject ent:PHEV ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:GCMO2026_p64_T3,
+        kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_SodiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:SodiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_p27_T1,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p101_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p144_T2,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p145_T2,
+        kgr:GEVO2026_p147_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_Tesla a kgmm:Assertion ;
+    kgmm:assertObject ent:Tesla ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_p28_T3,
+        kgr:GEVO2026_p145_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricCar_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricCar ;
+    kgmm:evidence kgr:BSET2024_p23_T1,
+        kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p28_T2,
+        kgr:BSET2024_p28_T3,
+        kgr:BSET2024_p29_T3,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p84_T2,
+        kgr:GCMO2026_p63_T1,
+        kgr:GCMO2026_p64_T4,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p145_T2,
+        kgr:GEVO2026_p147_T2,
+        kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_EuropeanUnion a kgmm:Assertion ;
+    kgmm:assertObject ent:EuropeanUnion ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p23_T1,
+        kgr:BSET2024_p29_T1,
+        kgr:BSET2024_p29_T3,
+        kgr:BSET2024_p30_T1,
+        kgr:BSET2024_p30_T2,
+        kgr:BSET2024_p31_T1,
+        kgr:BSET2024_p81_T2,
+        kgr:GEVO2026_p143_T2,
+        kgr:GEVO2026_p221_T1,
+        kgr:GEVO2026_p221_T2,
+        kgr:GEVO2026_p92_T2,
+        kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2,
+        kgr:GEVO2026_p96_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_Graphite a kgmm:Assertion ;
+    kgmm:assertObject ent:Graphite ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p28_T2,
+        kgr:BSET2024_p57_T2,
+        kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p62_T1,
+        kgr:GCMO2026_p166_T1,
+        kgr:GCMO2026_p169_T1,
+        kgr:GCMO2026_p171_T1,
+        kgr:GEVO2026_p101_T2,
+        kgr:GEVO2026_p149_T1,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p94_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_IEA a kgmm:Assertion ;
+    kgmm:assertObject ent:IEA ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p80_T4 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_India a kgmm:Assertion ;
+    kgmm:assertObject ent:India ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p23_T2,
+        kgr:BSET2024_p29_T1,
+        kgr:BSET2024_p30_T2,
+        kgr:GEVO2026_p221_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_Indonesia a kgmm:Assertion ;
+    kgmm:assertObject ent:Indonesia ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p23_T2,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p162_T2,
+        kgr:GEVO2026_p210_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_Japan a kgmm:Assertion ;
+    kgmm:assertObject ent:Japan ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p61_T1,
+        kgr:BSET2024_p78_T2,
+        kgr:GEVO2026_p102_T3,
+        kgr:GEVO2026_p146_T1,
+        kgr:GEVO2026_p149_T3,
+        kgr:GEVO2026_p220_T1,
+        kgr:GEVO2026_p220_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_LFP a kgmm:Assertion ;
+    kgmm:assertObject ent:LFP ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p116_T1,
+        kgr:BSET2024_p117_T1,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p22_T1,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p26_T3,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p59_T1,
+        kgr:BSET2024_p60_T1,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p77_T3,
+        kgr:BSET2024_p78_T1,
+        kgr:BSET2024_p78_T2,
+        kgr:BSET2024_p79_T1,
+        kgr:BSET2024_p79_T4,
+        kgr:BSET2024_p80_T1,
+        kgr:BSET2024_p80_T4,
+        kgr:BSET2024_p81_T2,
+        kgr:BSET2024_p84_T1,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p160_T2,
+        kgr:GEVO2026_p147_T1,
+        kgr:GEVO2026_p148_T1,
+        kgr:GEVO2026_p149_T1,
+        kgr:GEVO2026_p95_T1,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p96_T2,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_LGES a kgmm:Assertion ;
+    kgmm:assertObject ent:LGES ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p61_T1,
+        kgr:GEVO2026_p144_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T1,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p57_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p64_T2,
+        kgr:BSET2024_p65_T1,
+        kgr:BSET2024_p79_T4,
+        kgr:BSET2024_p80_T1,
+        kgr:BSET2024_p80_T3,
+        kgr:BSET2024_p80_T4,
+        kgr:GCMO2026_p140_T1,
+        kgr:GCMO2026_p145_T1,
+        kgr:GCMO2026_p160_T2,
+        kgr:GEVO2026_p146_T1,
+        kgr:GEVO2026_p149_T3,
+        kgr:GEVO2026_p222_T1,
+        kgr:GEVO2026_p222_T2,
+        kgr:GEVO2026_p223_T1,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p94_T3,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p116_T1,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p22_T1,
+        kgr:BSET2024_p25_T1,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p60_T1,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p77_T3,
+        kgr:BSET2024_p78_T1,
+        kgr:BSET2024_p79_T4,
+        kgr:BSET2024_p80_T4,
+        kgr:BSET2024_p81_T2,
+        kgr:GEVO2026_p101_T2,
+        kgr:GEVO2026_p102_T2,
+        kgr:GEVO2026_p102_T4,
+        kgr:GEVO2026_p146_T1,
+        kgr:GEVO2026_p149_T3,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p224_T2,
+        kgr:GEVO2026_p225_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_Manganese a kgmm:Assertion ;
+    kgmm:assertObject ent:Manganese ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p79_T1,
+        kgr:GCMO2026_p160_T1,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_NCA a kgmm:Assertion ;
+    kgmm:assertObject ent:NCA ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T1,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p84_T1,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_NMC a kgmm:Assertion ;
+    kgmm:assertObject ent:NMC ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T1,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p26_T3,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p60_T1,
+        kgr:BSET2024_p77_T3,
+        kgr:BSET2024_p78_T1,
+        kgr:BSET2024_p78_T2,
+        kgr:BSET2024_p79_T1,
+        kgr:BSET2024_p84_T1,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p160_T2,
+        kgr:GEVO2026_p149_T1,
+        kgr:GEVO2026_p95_T1,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p116_T1,
+        kgr:BSET2024_p117_T1,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T1,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p77_T3,
+        kgr:BSET2024_p78_T1,
+        kgr:BSET2024_p78_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p160_T2,
+        kgr:GEVO2026_p149_T1,
+        kgr:GEVO2026_p222_T1,
+        kgr:GEVO2026_p222_T2,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p94_T3,
+        kgr:GEVO2026_p95_T1,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_PHEV a kgmm:Assertion ;
+    kgmm:assertObject ent:PHEV ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:GCMO2026_p64_T3,
+        kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_Panasonic a kgmm:Assertion ;
+    kgmm:assertObject ent:Panasonic ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:GEVO2026_p144_T1,
+        kgr:GEVO2026_p148_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p117_T1,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p29_T1,
+        kgr:BSET2024_p31_T1,
+        kgr:BSET2024_p59_T1,
+        kgr:BSET2024_p60_T1,
+        kgr:BSET2024_p76_T2,
+        kgr:BSET2024_p78_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:BSET2024_p81_T2,
+        kgr:BSET2024_p82_T1,
+        kgr:BSET2024_p82_T2,
+        kgr:GCMO2026_p162_T3,
+        kgr:GEVO2026_p147_T1,
+        kgr:GEVO2026_p222_T2,
+        kgr:GEVO2026_p223_T1,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p224_T1,
+        kgr:GEVO2026_p224_T2,
+        kgr:GEVO2026_p225_T3,
+        kgr:GEVO2026_p226_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_SKOn a kgmm:Assertion ;
+    kgmm:assertObject ent:SKOn ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p65_T1,
+        kgr:GEVO2026_p98_T4 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_SodiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:SodiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p79_T4,
+        kgr:BSET2024_p84_T1,
+        kgr:GEVO2026_p101_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_SolidState a kgmm:Assertion ;
+    kgmm:assertObject ent:SolidState ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p115_T3,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p80_T3,
+        kgr:BSET2024_p80_T4,
+        kgr:GEVO2026_p102_T2,
+        kgr:GEVO2026_p102_T3,
+        kgr:GEVO2026_p102_T4 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p61_T1,
+        kgr:BSET2024_p65_T1,
+        kgr:GCMO2026_p140_T1,
+        kgr:GEVO2026_p102_T3,
+        kgr:GEVO2026_p146_T2,
+        kgr:GEVO2026_p148_T1,
+        kgr:GEVO2026_p149_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_Tesla a kgmm:Assertion ;
+    kgmm:assertObject ent:Tesla ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p28_T3,
+        kgr:BSET2024_p65_T1,
+        kgr:GEVO2026_p144_T1,
+        kgr:GEVO2026_p148_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_ElectricVehicle_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:ElectricVehicle ;
+    kgmm:evidence kgr:BSET2024_p22_T1,
+        kgr:BSET2024_p23_T1,
+        kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p26_T3,
+        kgr:BSET2024_p28_T2,
+        kgr:BSET2024_p28_T3,
+        kgr:BSET2024_p29_T1,
+        kgr:BSET2024_p29_T3,
+        kgr:BSET2024_p29_T5,
+        kgr:BSET2024_p31_T1,
+        kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p61_T1,
+        kgr:BSET2024_p65_T1,
+        kgr:BSET2024_p78_T2,
+        kgr:GEVO2026_p102_T3,
+        kgr:GEVO2026_p143_T2,
+        kgr:GEVO2026_p144_T1,
+        kgr:GEVO2026_p146_T1,
+        kgr:GEVO2026_p221_T1,
+        kgr:GEVO2026_p221_T2,
+        kgr:GEVO2026_p92_T2,
+        kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2,
+        kgr:GEVO2026_p96_T2,
+        kgr:GEVO2026_p99_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_EuropeanUnion_coOccursWith_India a kgmm:Assertion ;
+    kgmm:assertObject ent:India ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:EuropeanUnion ;
+    kgmm:evidence kgr:BSET2024_p29_T1,
+        kgr:BSET2024_p30_T2,
+        kgr:BSET2024_p48_T1,
+        kgr:GCMO2026_p60_T1,
+        kgr:GCMO2026_p60_T3,
+        kgr:GEVO2026_p221_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_EuropeanUnion_coOccursWith_Japan a kgmm:Assertion ;
+    kgmm:assertObject ent:Japan ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:EuropeanUnion ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p143_T1,
+        kgr:GEVO2026_p143_T3,
+        kgr:GEVO2026_p144_T2,
+        kgr:GEVO2026_p145_T3,
+        kgr:GEVO2026_p148_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_EuropeanUnion_coOccursWith_LFP a kgmm:Assertion ;
+    kgmm:assertObject ent:LFP ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:EuropeanUnion ;
+    kgmm:evidence kgr:BSET2024_p81_T2,
+        kgr:GEVO2026_p96_T2,
+        kgr:GEVO2026_p96_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_EuropeanUnion_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:EuropeanUnion ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p143_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_EuropeanUnion_coOccursWith_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:EuropeanUnion ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p81_T2,
+        kgr:GEVO2026_p225_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_EuropeanUnion_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:EuropeanUnion ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p96_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_EuropeanUnion_coOccursWith_PHEV a kgmm:Assertion ;
+    kgmm:assertObject ent:PHEV ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:EuropeanUnion ;
+    kgmm:evidence kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_EuropeanUnion_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:EuropeanUnion ;
+    kgmm:evidence kgr:BSET2024_p29_T1,
+        kgr:BSET2024_p31_T1,
+        kgr:BSET2024_p81_T2,
+        kgr:GEVO2026_p225_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_EuropeanUnion_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:EuropeanUnion ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p143_T1,
+        kgr:GEVO2026_p143_T3,
+        kgr:GEVO2026_p144_T2,
+        kgr:GEVO2026_p145_T3,
+        kgr:GEVO2026_p148_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_EuropeanUnion_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:EuropeanUnion ;
+    kgmm:evidence kgr:BSET2024_p114_T2,
+        kgr:BSET2024_p23_T1,
+        kgr:BSET2024_p28_T4,
+        kgr:BSET2024_p29_T1,
+        kgr:BSET2024_p29_T3,
+        kgr:BSET2024_p31_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:GCMO2026_p60_T2,
+        kgr:GEVO2026_p143_T1,
+        kgr:GEVO2026_p143_T2,
+        kgr:GEVO2026_p143_T3,
+        kgr:GEVO2026_p145_T3,
+        kgr:GEVO2026_p148_T3,
+        kgr:GEVO2026_p221_T1,
+        kgr:GEVO2026_p221_T2,
+        kgr:GEVO2026_p92_T2,
+        kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2,
+        kgr:GEVO2026_p96_T2,
+        kgr:GEVO2026_p96_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Ford_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Ford ;
+    kgmm:evidence kgr:GEVO2026_p145_T2,
+        kgr:GEVO2026_p96_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Glencore_coOccursWith_Indonesia a kgmm:Assertion ;
+    kgmm:assertObject ent:Indonesia ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Glencore ;
+    kgmm:evidence kgr:GCMO2026_p160_T4,
+        kgr:GCMO2026_p161_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Glencore_operatesIn_DRCongo a kgmm:Assertion ;
+    kgmm:assertObject ent:DRCongo ;
+    kgmm:assertPredicate kgmm:operatesIn ;
+    kgmm:assertSubject ent:Glencore ;
+    kgmm:evidence kgr:GCMO2026_p158_T1 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "a potential 40% stake acquisition in Glencore's DRC assets" .
+
+kgr:asrt_Glencore_producesMineral_Cobalt a kgmm:Assertion ;
+    kgmm:assertObject ent:Cobalt ;
+    kgmm:assertPredicate kgmm:producesMineral ;
+    kgmm:assertSubject ent:Glencore ;
+    kgmm:evidence kgr:GCMO2026_p161_T1 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "For 2026, CMOC received 31 200 tonnes of the total quota of 96 000 tonnes, including the DRC's strategic quota to be distributed by ARECOMS to projects of national strategic importance, while Glencore received 22 800 tonnes." .
+
+kgr:asrt_Graphite_coOccursWith_India a kgmm:Assertion ;
+    kgmm:assertObject ent:India ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Graphite ;
+    kgmm:evidence kgr:GCMO2026_p164_T1,
+        kgr:GCMO2026_p168_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Graphite_coOccursWith_Indonesia a kgmm:Assertion ;
+    kgmm:assertObject ent:Indonesia ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Graphite ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p63_T3,
+        kgr:GCMO2026_p164_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Graphite_coOccursWith_Japan a kgmm:Assertion ;
+    kgmm:assertObject ent:Japan ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Graphite ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:GCMO2026_p164_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Graphite_coOccursWith_LFP a kgmm:Assertion ;
+    kgmm:assertObject ent:LFP ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Graphite ;
+    kgmm:evidence kgr:BSET2024_p62_T1,
+        kgr:GEVO2026_p149_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Graphite_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Graphite ;
+    kgmm:evidence kgr:BSET2024_p116_T4,
+        kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p117_T3,
+        kgr:BSET2024_p57_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p63_T2,
+        kgr:GCMO2026_p171_T2,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p94_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Graphite_coOccursWith_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Graphite ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p63_T2,
+        kgr:GEVO2026_p101_T2,
+        kgr:GEVO2026_p223_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Graphite_coOccursWith_Manganese a kgmm:Assertion ;
+    kgmm:assertObject ent:Manganese ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Graphite ;
+    kgmm:evidence kgr:BSET2024_p116_T4,
+        kgr:BSET2024_p117_T3,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:GCMO2026_p21_T1,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Graphite_coOccursWith_NMC a kgmm:Assertion ;
+    kgmm:assertObject ent:NMC ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Graphite ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p149_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Graphite_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Graphite ;
+    kgmm:evidence kgr:BSET2024_p116_T4,
+        kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p117_T3,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p63_T3,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p149_T1,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p94_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Graphite_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Graphite ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p117_T3,
+        kgr:GEVO2026_p223_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Graphite_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Graphite ;
+    kgmm:evidence kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p61_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Graphite_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Graphite ;
+    kgmm:evidence kgr:BSET2024_p28_T2,
+        kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:GCMO2026_p164_T1,
+        kgr:GCMO2026_p168_T2,
+        kgr:GCMO2026_p168_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Huayou_operatesIn_Zimbabwe a kgmm:Assertion ;
+    kgmm:assertObject ent:Zimbabwe ;
+    kgmm:assertPredicate kgmm:operatesIn ;
+    kgmm:assertSubject ent:Huayou ;
+    kgmm:evidence kgr:GCMO2026_p142_T1 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "Huayou factory in Zimbabwe." .
+
+kgr:asrt_IEA_coOccursWith_LFP a kgmm:Assertion ;
+    kgmm:assertObject ent:LFP ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:IEA ;
+    kgmm:evidence kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p80_T4 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_IEA_coOccursWith_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:IEA ;
+    kgmm:evidence kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p80_T4 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_IEA_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:IEA ;
+    kgmm:evidence kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p80_T4 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_IEA_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:IEA ;
+    kgmm:evidence kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p80_T4,
+        kgr:BSET2024_p81_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_India_coOccursWith_Indonesia a kgmm:Assertion ;
+    kgmm:assertObject ent:Indonesia ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:India ;
+    kgmm:evidence kgr:BSET2024_p23_T2,
+        kgr:GCMO2026_p164_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_India_coOccursWith_Japan a kgmm:Assertion ;
+    kgmm:assertObject ent:Japan ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:India ;
+    kgmm:evidence kgr:GCMO2026_p164_T1,
+        kgr:GCMO2026_p60_T4 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_India_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:India ;
+    kgmm:evidence kgr:BSET2024_p29_T1,
+        kgr:GCMO2026_p164_T1,
+        kgr:GCMO2026_p168_T3,
+        kgr:GCMO2026_p60_T4,
+        kgr:GEVO2026_p221_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Indonesia_NickelOreExportBan_affects_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:affects ;
+    kgmm:assertSubject ent:Indonesia_NickelOreExportBan ;
+    kgmm:evidence kgr:BSET2024_p117_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "the Indonesian government prohibited exports of nickel ore" .
+
+kgr:asrt_Indonesia_NickelOreExportBan_enactedBy_Indonesia a kgmm:Assertion ;
+    kgmm:assertObject ent:Indonesia ;
+    kgmm:assertPredicate kgmm:enactedBy ;
+    kgmm:assertSubject ent:Indonesia_NickelOreExportBan ;
+    kgmm:evidence kgr:BSET2024_p117_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "the Indonesian government prohibited exports of nickel ore" .
+
+kgr:asrt_Indonesia_coOccursWith_Japan a kgmm:Assertion ;
+    kgmm:assertObject ent:Japan ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Indonesia ;
+    kgmm:evidence kgr:GCMO2026_p153_T2,
+        kgr:GCMO2026_p164_T1,
+        kgr:GEVO2026_p148_T3,
+        kgr:GEVO2026_p97_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Indonesia_coOccursWith_LFP a kgmm:Assertion ;
+    kgmm:assertObject ent:LFP ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Indonesia ;
+    kgmm:evidence kgr:GCMO2026_p153_T2,
+        kgr:GCMO2026_p160_T1,
+        kgr:GEVO2026_p97_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Indonesia_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Indonesia ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p58_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:GCMO2026_p139_T1,
+        kgr:GCMO2026_p141_T3,
+        kgr:GCMO2026_p142_T2,
+        kgr:GCMO2026_p146_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Indonesia_coOccursWith_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Indonesia ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p31_T3,
+        kgr:BSET2024_p63_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Indonesia_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Indonesia ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p58_T2,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p63_T3,
+        kgr:GCMO2026_p148_T1,
+        kgr:GCMO2026_p148_T2,
+        kgr:GCMO2026_p148_T3,
+        kgr:GCMO2026_p149_T1,
+        kgr:GCMO2026_p149_T2,
+        kgr:GCMO2026_p150_T1,
+        kgr:GCMO2026_p151_T1,
+        kgr:GCMO2026_p151_T2,
+        kgr:GCMO2026_p152_T1,
+        kgr:GCMO2026_p153_T1,
+        kgr:GCMO2026_p153_T2,
+        kgr:GCMO2026_p154_T1,
+        kgr:GCMO2026_p154_T2,
+        kgr:GCMO2026_p156_T2,
+        kgr:GCMO2026_p158_T2,
+        kgr:GCMO2026_p158_T4,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p161_T2,
+        kgr:GCMO2026_p161_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Indonesia_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Indonesia ;
+    kgmm:evidence kgr:GCMO2026_p139_T1,
+        kgr:GCMO2026_p141_T3,
+        kgr:GCMO2026_p142_T2,
+        kgr:GCMO2026_p153_T2,
+        kgr:GEVO2026_p148_T3,
+        kgr:GEVO2026_p97_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Indonesia_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Indonesia ;
+    kgmm:evidence kgr:GCMO2026_p141_T3,
+        kgr:GCMO2026_p146_T2,
+        kgr:GCMO2026_p164_T1,
+        kgr:GEVO2026_p148_T3,
+        kgr:GEVO2026_p97_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Indonesia_producesMineral_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:producesMineral ;
+    kgmm:assertSubject ent:Indonesia ;
+    kgmm:evidence kgr:BSET2024_p63_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "The mining of nickel, cobalt and graphite is dominated by Indonesia, the Democratic Republic of the Congo and China respectively." .
+
+kgr:asrt_Japan_coOccursWith_LFP a kgmm:Assertion ;
+    kgmm:assertObject ent:LFP ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Japan ;
+    kgmm:evidence kgr:BSET2024_p113_T2,
+        kgr:BSET2024_p78_T2,
+        kgr:GCMO2026_p153_T2,
+        kgr:GEVO2026_p97_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Japan_coOccursWith_LGES a kgmm:Assertion ;
+    kgmm:assertObject ent:LGES ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Japan ;
+    kgmm:evidence kgr:BSET2024_p61_T1,
+        kgr:GEVO2026_p98_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Japan_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Japan ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p143_T1,
+        kgr:GEVO2026_p146_T1,
+        kgr:GEVO2026_p149_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Japan_coOccursWith_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Japan ;
+    kgmm:evidence kgr:BSET2024_p49_T1,
+        kgr:BSET2024_p60_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p146_T1,
+        kgr:GEVO2026_p147_T2,
+        kgr:GEVO2026_p149_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Japan_coOccursWith_NMC a kgmm:Assertion ;
+    kgmm:assertObject ent:NMC ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Japan ;
+    kgmm:evidence kgr:BSET2024_p113_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p78_T2,
+        kgr:GEVO2026_p148_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Japan_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Japan ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p78_T2,
+        kgr:GCMO2026_p153_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Japan_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Japan ;
+    kgmm:evidence kgr:BSET2024_p113_T2,
+        kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p49_T1,
+        kgr:BSET2024_p60_T2,
+        kgr:BSET2024_p61_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:GCMO2026_p153_T2,
+        kgr:GEVO2026_p102_T3,
+        kgr:GEVO2026_p143_T1,
+        kgr:GEVO2026_p143_T3,
+        kgr:GEVO2026_p144_T2,
+        kgr:GEVO2026_p145_T3,
+        kgr:GEVO2026_p147_T2,
+        kgr:GEVO2026_p148_T2,
+        kgr:GEVO2026_p148_T3,
+        kgr:GEVO2026_p149_T3,
+        kgr:GEVO2026_p97_T1,
+        kgr:GEVO2026_p98_T1,
+        kgr:GEVO2026_p98_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Japan_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Japan ;
+    kgmm:evidence kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p60_T2,
+        kgr:BSET2024_p61_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p78_T2,
+        kgr:GCMO2026_p164_T1,
+        kgr:GCMO2026_p60_T4,
+        kgr:GEVO2026_p102_T3,
+        kgr:GEVO2026_p143_T1,
+        kgr:GEVO2026_p143_T3,
+        kgr:GEVO2026_p145_T3,
+        kgr:GEVO2026_p146_T1,
+        kgr:GEVO2026_p147_T2,
+        kgr:GEVO2026_p148_T2,
+        kgr:GEVO2026_p148_T3,
+        kgr:GEVO2026_p97_T1,
+        kgr:GEVO2026_p98_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LFP_coOccursWith_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LFP ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p27_T2,
+        kgr:BSET2024_p28_T1,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p79_T4,
+        kgr:BSET2024_p80_T1,
+        kgr:BSET2024_p80_T4,
+        kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p160_T2,
+        kgr:GEVO2026_p100_T2,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p101_T1,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LFP_coOccursWith_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LFP ;
+    kgmm:evidence kgr:BSET2024_p116_T1,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p22_T1,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T4,
+        kgr:BSET2024_p27_T2,
+        kgr:BSET2024_p28_T1,
+        kgr:BSET2024_p60_T1,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p77_T3,
+        kgr:BSET2024_p78_T1,
+        kgr:BSET2024_p79_T2,
+        kgr:BSET2024_p79_T4,
+        kgr:BSET2024_p80_T4,
+        kgr:BSET2024_p81_T2,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p100_T4,
+        kgr:GEVO2026_p101_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LFP_coOccursWith_Manganese a kgmm:Assertion ;
+    kgmm:assertObject ent:Manganese ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LFP ;
+    kgmm:evidence kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p28_T1,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p79_T1,
+        kgr:GCMO2026_p160_T1,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LFP_coOccursWith_NCA a kgmm:Assertion ;
+    kgmm:assertObject ent:NCA ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LFP ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p26_T4,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p84_T1,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LFP_coOccursWith_NMC a kgmm:Assertion ;
+    kgmm:assertObject ent:NMC ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LFP ;
+    kgmm:evidence kgr:BSET2024_FIGURE_1.19,
+        kgr:BSET2024_p113_T2,
+        kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p26_T3,
+        kgr:BSET2024_p26_T4,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p59_T2,
+        kgr:BSET2024_p60_T1,
+        kgr:BSET2024_p77_T3,
+        kgr:BSET2024_p78_T1,
+        kgr:BSET2024_p78_T2,
+        kgr:BSET2024_p79_T1,
+        kgr:BSET2024_p84_T1,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p160_T2,
+        kgr:GEVO2026_p100_T1,
+        kgr:GEVO2026_p101_T1,
+        kgr:GEVO2026_p149_T1,
+        kgr:GEVO2026_p95_T1,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LFP_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LFP ;
+    kgmm:evidence kgr:BSET2024_p116_T1,
+        kgr:BSET2024_p117_T1,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p28_T1,
+        kgr:BSET2024_p59_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p77_T3,
+        kgr:BSET2024_p78_T1,
+        kgr:BSET2024_p78_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p153_T2,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p160_T2,
+        kgr:GEVO2026_p149_T1,
+        kgr:GEVO2026_p95_T1,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p96_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LFP_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LFP ;
+    kgmm:evidence kgr:BSET2024_p117_T1,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p119_T3,
+        kgr:BSET2024_p28_T1,
+        kgr:BSET2024_p59_T1,
+        kgr:BSET2024_p60_T1,
+        kgr:BSET2024_p78_T2,
+        kgr:BSET2024_p79_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:BSET2024_p81_T2,
+        kgr:GCMO2026_p142_T1,
+        kgr:GEVO2026_p147_T1,
+        kgr:GEVO2026_p225_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LFP_coOccursWith_SodiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:SodiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LFP ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p27_T2,
+        kgr:BSET2024_p79_T2,
+        kgr:BSET2024_p79_T3,
+        kgr:BSET2024_p79_T4,
+        kgr:BSET2024_p84_T1,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p100_T4,
+        kgr:GEVO2026_p101_T1,
+        kgr:GEVO2026_p225_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LFP_coOccursWith_SolidState a kgmm:Assertion ;
+    kgmm:assertObject ent:SolidState ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LFP ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T4,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p80_T4 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LFP_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LFP ;
+    kgmm:evidence kgr:BSET2024_p113_T2,
+        kgr:GCMO2026_p153_T2,
+        kgr:GEVO2026_p148_T1,
+        kgr:GEVO2026_p97_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LFP_coOccursWith_Tesla a kgmm:Assertion ;
+    kgmm:assertObject ent:Tesla ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LFP ;
+    kgmm:evidence kgr:BSET2024_p26_T2,
+        kgr:GEVO2026_p148_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LFP_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LFP ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p22_T1,
+        kgr:BSET2024_p26_T3,
+        kgr:BSET2024_p78_T2,
+        kgr:GEVO2026_p96_T2,
+        kgr:GEVO2026_p96_T3,
+        kgr:GEVO2026_p97_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LFP_isChemistryOf_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:isChemistryOf ;
+    kgmm:assertSubject ent:LFP ;
+    kgmm:evidence kgr:BSET2024_p119_T1 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "LFP batteries are significantly less expensive than other variants of lithium-ion batteries." .
+
+kgr:asrt_LFP_requiresMineral_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:requiresMineral ;
+    kgmm:assertSubject ent:LFP ;
+    kgmm:evidence kgr:BSET2024_p25_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "lithium iron phosphate (LFP)" .
+
+kgr:asrt_LGES_coOccursWith_Panasonic a kgmm:Assertion ;
+    kgmm:assertObject ent:Panasonic ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LGES ;
+    kgmm:evidence kgr:GEVO2026_p144_T1,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LGES_coOccursWith_SKOn a kgmm:Assertion ;
+    kgmm:assertObject ent:SKOn ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LGES ;
+    kgmm:evidence kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LGES_coOccursWith_SamsungSDI a kgmm:Assertion ;
+    kgmm:assertObject ent:SamsungSDI ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LGES ;
+    kgmm:evidence kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LGES_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LGES ;
+    kgmm:evidence kgr:BSET2024_p61_T1,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T3,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LGES_coOccursWith_Tesla a kgmm:Assertion ;
+    kgmm:assertObject ent:Tesla ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LGES ;
+    kgmm:evidence kgr:GEVO2026_p144_T1,
+        kgr:GEVO2026_p145_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LGES_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LGES ;
+    kgmm:evidence kgr:BSET2024_p61_T1,
+        kgr:GEVO2026_p144_T1,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p96_T3,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p98_T3,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LithiumIon_coOccursWith_Manganese a kgmm:Assertion ;
+    kgmm:assertObject ent:Manganese ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LithiumIon ;
+    kgmm:evidence kgr:BSET2024_p116_T3,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p28_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T3,
+        kgr:GEVO2026_p101_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LithiumIon_coOccursWith_NCA a kgmm:Assertion ;
+    kgmm:assertObject ent:NCA ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LithiumIon ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T4,
+        kgr:BSET2024_p62_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LithiumIon_coOccursWith_NMC a kgmm:Assertion ;
+    kgmm:assertObject ent:NMC ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LithiumIon ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T4,
+        kgr:BSET2024_p60_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p77_T3,
+        kgr:BSET2024_p78_T1,
+        kgr:GEVO2026_p101_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LithiumIon_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LithiumIon ;
+    kgmm:evidence kgr:BSET2024_p116_T1,
+        kgr:BSET2024_p116_T3,
+        kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p28_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p77_T3,
+        kgr:BSET2024_p78_T1,
+        kgr:BSET2024_p80_T4,
+        kgr:GEVO2026_p223_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LithiumIon_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LithiumIon ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p28_T1,
+        kgr:BSET2024_p60_T1,
+        kgr:BSET2024_p79_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:BSET2024_p81_T2,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p224_T2,
+        kgr:GEVO2026_p225_T2,
+        kgr:GEVO2026_p225_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LithiumIon_coOccursWith_SodiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:SodiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LithiumIon ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p27_T2,
+        kgr:BSET2024_p27_T3,
+        kgr:BSET2024_p63_T1,
+        kgr:BSET2024_p79_T2,
+        kgr:BSET2024_p79_T4,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p100_T4,
+        kgr:GEVO2026_p101_T1,
+        kgr:GEVO2026_p101_T2,
+        kgr:GEVO2026_p101_T3,
+        kgr:GEVO2026_p94_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LithiumIon_coOccursWith_SolidState a kgmm:Assertion ;
+    kgmm:assertObject ent:SolidState ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LithiumIon ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T4,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p80_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:GEVO2026_p102_T1,
+        kgr:GEVO2026_p102_T2,
+        kgr:GEVO2026_p102_T4,
+        kgr:GEVO2026_p102_T5 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LithiumIon_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LithiumIon ;
+    kgmm:evidence kgr:BSET2024_p49_T1,
+        kgr:BSET2024_p60_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p147_T2,
+        kgr:GEVO2026_p149_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_LithiumIon_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:LithiumIon ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p22_T1,
+        kgr:BSET2024_p27_T3,
+        kgr:BSET2024_p60_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p146_T1,
+        kgr:GEVO2026_p147_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Lithium_coOccursWith_LithiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:LithiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Lithium ;
+    kgmm:evidence kgr:BSET2024_p116_T3,
+        kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p25_T1,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p27_T2,
+        kgr:BSET2024_p28_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T2,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p79_T4,
+        kgr:BSET2024_p80_T4,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p101_T1,
+        kgr:GEVO2026_p101_T3,
+        kgr:GEVO2026_p102_T1,
+        kgr:GEVO2026_p102_T5,
+        kgr:GEVO2026_p146_T1,
+        kgr:GEVO2026_p149_T3,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p94_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Lithium_coOccursWith_Manganese a kgmm:Assertion ;
+    kgmm:assertObject ent:Manganese ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Lithium ;
+    kgmm:evidence kgr:BSET2024_p116_T3,
+        kgr:BSET2024_p116_T4,
+        kgr:BSET2024_p117_T3,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p28_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T3,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p101_T3,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Lithium_coOccursWith_NCA a kgmm:Assertion ;
+    kgmm:assertObject ent:NCA ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Lithium ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:GEVO2026_p95_T3,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Lithium_coOccursWith_NMC a kgmm:Assertion ;
+    kgmm:assertObject ent:NMC ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Lithium ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:GCMO2026_p160_T2,
+        kgr:GEVO2026_p101_T1,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Lithium_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Lithium ;
+    kgmm:evidence kgr:BSET2024_p116_T3,
+        kgr:BSET2024_p116_T4,
+        kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p117_T3,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p28_T1,
+        kgr:BSET2024_p58_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T3,
+        kgr:BSET2024_p63_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p160_T2,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p222_T1,
+        kgr:GEVO2026_p222_T2,
+        kgr:GEVO2026_p223_T2,
+        kgr:GEVO2026_p94_T3,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Lithium_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Lithium ;
+    kgmm:evidence kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p117_T3,
+        kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p28_T1,
+        kgr:BSET2024_p80_T4,
+        kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p145_T2,
+        kgr:GCMO2026_p145_T3,
+        kgr:GEVO2026_p222_T2,
+        kgr:GEVO2026_p223_T1,
+        kgr:GEVO2026_p223_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Lithium_coOccursWith_SodiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:SodiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Lithium ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p27_T2,
+        kgr:BSET2024_p79_T4,
+        kgr:GEVO2026_p100_T3,
+        kgr:GEVO2026_p101_T1,
+        kgr:GEVO2026_p101_T3,
+        kgr:GEVO2026_p94_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Lithium_coOccursWith_SolidState a kgmm:Assertion ;
+    kgmm:assertObject ent:SolidState ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Lithium ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p80_T3,
+        kgr:BSET2024_p80_T4,
+        kgr:GEVO2026_p102_T1,
+        kgr:GEVO2026_p102_T5 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Lithium_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Lithium ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p65_T1,
+        kgr:GCMO2026_p139_T1,
+        kgr:GCMO2026_p140_T1,
+        kgr:GCMO2026_p141_T3,
+        kgr:GCMO2026_p142_T2,
+        kgr:GEVO2026_p143_T1,
+        kgr:GEVO2026_p149_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Lithium_coOccursWith_Tesla a kgmm:Assertion ;
+    kgmm:assertObject ent:Tesla ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Lithium ;
+    kgmm:evidence kgr:BSET2024_p65_T1,
+        kgr:GCMO2026_p146_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Lithium_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Lithium ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p65_T1,
+        kgr:GCMO2026_p141_T3,
+        kgr:GCMO2026_p143_T1,
+        kgr:GCMO2026_p146_T2,
+        kgr:GCMO2026_p158_T1,
+        kgr:GEVO2026_p143_T1,
+        kgr:GEVO2026_p146_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Lithium_coOccursWith_Zimbabwe a kgmm:Assertion ;
+    kgmm:assertObject ent:Zimbabwe ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Lithium ;
+    kgmm:evidence kgr:GCMO2026_p140_T2,
+        kgr:GCMO2026_p142_T1,
+        kgr:GCMO2026_p143_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Manganese_coOccursWith_NCA a kgmm:Assertion ;
+    kgmm:assertObject ent:NCA ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Manganese ;
+    kgmm:evidence kgr:BSET2024_p62_T1,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Manganese_coOccursWith_NMC a kgmm:Assertion ;
+    kgmm:assertObject ent:NMC ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Manganese ;
+    kgmm:evidence kgr:BSET2024_p26_T5,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p79_T1,
+        kgr:GCMO2026_p160_T1,
+        kgr:GEVO2026_p96_T1,
+        kgr:GEVO2026_p97_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Manganese_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Manganese ;
+    kgmm:evidence kgr:BSET2024_p116_T3,
+        kgr:BSET2024_p116_T4,
+        kgr:BSET2024_p117_T3,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p26_T5,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p28_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p62_T3,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p22_T1,
+        kgr:GCMO2026_p23_T1,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Manganese_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Manganese ;
+    kgmm:evidence kgr:BSET2024_p117_T3,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p28_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Manganese_coOccursWith_SodiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:SodiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Manganese ;
+    kgmm:evidence kgr:BSET2024_p27_T1,
+        kgr:GEVO2026_p101_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Manganese_coOccursWith_SolidState a kgmm:Assertion ;
+    kgmm:assertObject ent:SolidState ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Manganese ;
+    kgmm:evidence kgr:BSET2024_p26_T5,
+        kgr:BSET2024_p62_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_NCA_coOccursWith_NMC a kgmm:Assertion ;
+    kgmm:assertObject ent:NMC ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:NCA ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T1,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p26_T4,
+        kgr:BSET2024_p84_T1,
+        kgr:GEVO2026_p149_T2,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_NCA_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:NCA ;
+    kgmm:evidence kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T1,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p62_T1,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_NCA_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:NCA ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p119_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_NCA_coOccursWith_SodiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:SodiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:NCA ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p84_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_NCA_coOccursWith_SolidState a kgmm:Assertion ;
+    kgmm:assertObject ent:SolidState ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:NCA ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T4,
+        kgr:BSET2024_p62_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_NCA_requiresMineral_Cobalt a kgmm:Assertion ;
+    kgmm:assertObject ent:Cobalt ;
+    kgmm:assertPredicate kgmm:requiresMineral ;
+    kgmm:assertSubject ent:NCA ;
+    kgmm:evidence kgr:BSET2024_p25_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "lithium nickel cobalt aluminium oxide (NCA)" .
+
+kgr:asrt_NCA_requiresMineral_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:requiresMineral ;
+    kgmm:assertSubject ent:NCA ;
+    kgmm:evidence kgr:BSET2024_p25_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "lithium nickel cobalt aluminium oxide (NCA)" .
+
+kgr:asrt_NCA_requiresMineral_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:requiresMineral ;
+    kgmm:assertSubject ent:NCA ;
+    kgmm:evidence kgr:BSET2024_p25_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "lithium nickel cobalt aluminium oxide (NCA)" .
+
+kgr:asrt_NMC_coOccursWith_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:NMC ;
+    kgmm:evidence kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T1,
+        kgr:BSET2024_p26_T2,
+        kgr:BSET2024_p26_T5,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p59_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p77_T3,
+        kgr:BSET2024_p78_T1,
+        kgr:BSET2024_p78_T2,
+        kgr:GCMO2026_p160_T1,
+        kgr:GCMO2026_p160_T2,
+        kgr:GEVO2026_p149_T1,
+        kgr:GEVO2026_p95_T1,
+        kgr:GEVO2026_p96_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_NMC_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:NMC ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p60_T1,
+        kgr:BSET2024_p78_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_NMC_coOccursWith_SodiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:SodiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:NMC ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p27_T1,
+        kgr:BSET2024_p84_T1,
+        kgr:GEVO2026_p101_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_NMC_coOccursWith_SolidState a kgmm:Assertion ;
+    kgmm:assertObject ent:SolidState ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:NMC ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T4,
+        kgr:BSET2024_p26_T5 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_NMC_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:NMC ;
+    kgmm:evidence kgr:BSET2024_p113_T2,
+        kgr:BSET2024_p61_T2,
+        kgr:GEVO2026_p148_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_NMC_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:NMC ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p26_T3,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p78_T2,
+        kgr:GEVO2026_p148_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_NMC_requiresMineral_Cobalt a kgmm:Assertion ;
+    kgmm:assertObject ent:Cobalt ;
+    kgmm:assertPredicate kgmm:requiresMineral ;
+    kgmm:assertSubject ent:NMC ;
+    kgmm:evidence kgr:BSET2024_p26_T5 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "NMC 111 has equal parts of nickel, manganese and cobalt." .
+
+kgr:asrt_NMC_requiresMineral_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:requiresMineral ;
+    kgmm:assertSubject ent:NMC ;
+    kgmm:evidence kgr:BSET2024_p25_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "lithium nickel manganese cobalt oxide (NMC)" .
+
+kgr:asrt_NMC_requiresMineral_Manganese a kgmm:Assertion ;
+    kgmm:assertObject ent:Manganese ;
+    kgmm:assertPredicate kgmm:requiresMineral ;
+    kgmm:assertSubject ent:NMC ;
+    kgmm:evidence kgr:BSET2024_p26_T5 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "NMC 111 has equal parts of nickel, manganese and cobalt." .
+
+kgr:asrt_NMC_requiresMineral_Nickel a kgmm:Assertion ;
+    kgmm:assertObject ent:Nickel ;
+    kgmm:assertPredicate kgmm:requiresMineral ;
+    kgmm:assertSubject ent:NMC ;
+    kgmm:evidence kgr:BSET2024_p26_T5 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "NMC 111 has equal parts of nickel, manganese and cobalt." .
+
+kgr:asrt_Nickel_coOccursWith_Recycling a kgmm:Assertion ;
+    kgmm:assertObject ent:Recycling ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Nickel ;
+    kgmm:evidence kgr:BSET2024_p117_T1,
+        kgr:BSET2024_p117_T2,
+        kgr:BSET2024_p117_T3,
+        kgr:BSET2024_p118_T1,
+        kgr:BSET2024_p119_T2,
+        kgr:BSET2024_p28_T1,
+        kgr:BSET2024_p78_T2,
+        kgr:BSET2024_p80_T4,
+        kgr:GCMO2026_p142_T1,
+        kgr:GEVO2026_p222_T2,
+        kgr:GEVO2026_p223_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Nickel_coOccursWith_SodiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:SodiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Nickel ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p27_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Nickel_coOccursWith_SolidState a kgmm:Assertion ;
+    kgmm:assertObject ent:SolidState ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Nickel ;
+    kgmm:evidence kgr:BSET2024_p25_T2,
+        kgr:BSET2024_p26_T5,
+        kgr:BSET2024_p62_T1,
+        kgr:BSET2024_p80_T4 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Nickel_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Nickel ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:GCMO2026_p153_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Nickel_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Nickel ;
+    kgmm:evidence kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p78_T2,
+        kgr:GEVO2026_p96_T3 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_PHEV_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:PHEV ;
+    kgmm:evidence kgr:GEVO2026_p93_T1,
+        kgr:GEVO2026_p93_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Panasonic_coOccursWith_SKOn a kgmm:Assertion ;
+    kgmm:assertObject ent:SKOn ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Panasonic ;
+    kgmm:evidence kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Panasonic_coOccursWith_SamsungSDI a kgmm:Assertion ;
+    kgmm:assertObject ent:SamsungSDI ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Panasonic ;
+    kgmm:evidence kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Panasonic_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Panasonic ;
+    kgmm:evidence kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p148_T1,
+        kgr:GEVO2026_p98_T1,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Panasonic_coOccursWith_Tesla a kgmm:Assertion ;
+    kgmm:assertObject ent:Tesla ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Panasonic ;
+    kgmm:evidence kgr:GEVO2026_p144_T1,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p148_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Panasonic_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Panasonic ;
+    kgmm:evidence kgr:GEVO2026_p144_T1,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Recycling_coOccursWith_SodiumIon a kgmm:Assertion ;
+    kgmm:assertObject ent:SodiumIon ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Recycling ;
+    kgmm:evidence kgr:BSET2024_p79_T2,
+        kgr:GEVO2026_p225_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Recycling_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Recycling ;
+    kgmm:evidence kgr:BSET2024_p119_T1,
+        kgr:BSET2024_p29_T1,
+        kgr:BSET2024_p31_T1,
+        kgr:BSET2024_p78_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_SKOn_coOccursWith_SamsungSDI a kgmm:Assertion ;
+    kgmm:assertObject ent:SamsungSDI ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:SKOn ;
+    kgmm:evidence kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_SKOn_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:SKOn ;
+    kgmm:evidence kgr:BSET2024_p65_T1,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T1,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_SKOn_coOccursWith_Tesla a kgmm:Assertion ;
+    kgmm:assertObject ent:Tesla ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:SKOn ;
+    kgmm:evidence kgr:BSET2024_p65_T1,
+        kgr:GEVO2026_p145_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_SKOn_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:SKOn ;
+    kgmm:evidence kgr:BSET2024_p65_T1,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_SamsungSDI_coOccursWith_SouthKorea a kgmm:Assertion ;
+    kgmm:assertObject ent:SouthKorea ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:SamsungSDI ;
+    kgmm:evidence kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_SamsungSDI_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:SamsungSDI ;
+    kgmm:evidence kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p98_T2,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_SouthKorea_coOccursWith_Tesla a kgmm:Assertion ;
+    kgmm:assertObject ent:Tesla ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:SouthKorea ;
+    kgmm:evidence kgr:BSET2024_p65_T1,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p148_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_SouthKorea_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:SouthKorea ;
+    kgmm:evidence kgr:BSET2024_p24_T1,
+        kgr:BSET2024_p58_T1,
+        kgr:BSET2024_p60_T2,
+        kgr:BSET2024_p61_T1,
+        kgr:BSET2024_p61_T2,
+        kgr:BSET2024_p65_T1,
+        kgr:GCMO2026_p141_T3,
+        kgr:GEVO2026_p102_T3,
+        kgr:GEVO2026_p143_T1,
+        kgr:GEVO2026_p143_T3,
+        kgr:GEVO2026_p145_T1,
+        kgr:GEVO2026_p145_T2,
+        kgr:GEVO2026_p145_T3,
+        kgr:GEVO2026_p147_T2,
+        kgr:GEVO2026_p148_T2,
+        kgr:GEVO2026_p148_T3,
+        kgr:GEVO2026_p97_T1,
+        kgr:GEVO2026_p98_T3,
+        kgr:GEVO2026_p99_T2 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Tesla_coOccursWith_UnitedStates a kgmm:Assertion ;
+    kgmm:assertObject ent:UnitedStates ;
+    kgmm:assertPredicate kgmm:coOccursWith ;
+    kgmm:assertSubject ent:Tesla ;
+    kgmm:evidence kgr:BSET2024_p28_T3,
+        kgr:BSET2024_p65_T1,
+        kgr:GCMO2026_p146_T2,
+        kgr:GEVO2026_p144_T1,
+        kgr:GEVO2026_p145_T1 ;
+    kgmm:extractedBy kgmm:TextParser .
+
+kgr:asrt_Zimbabwe_LithiumOreExportBan_affects_Lithium a kgmm:Assertion ;
+    kgmm:assertObject ent:Lithium ;
+    kgmm:assertPredicate kgmm:affects ;
+    kgmm:assertSubject ent:Zimbabwe_LithiumOreExportBan ;
+    kgmm:evidence kgr:GCMO2026_p140_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "Lithium prices rebounded sharply in early 2026, with lithium carbonate prices nearly doubling over a short period to about USD 20 000 per tonne of lithium carbonate equivalent. This reflected tightening upstream supply conditions caused by overseas bans on ore exports by Zimbabwe" .
+
+kgr:asrt_Zimbabwe_LithiumOreExportBan_enactedBy_Zimbabwe a kgmm:Assertion ;
+    kgmm:assertObject ent:Zimbabwe ;
+    kgmm:assertPredicate kgmm:enactedBy ;
+    kgmm:assertSubject ent:Zimbabwe_LithiumOreExportBan ;
+    kgmm:evidence kgr:GCMO2026_p140_T2 ;
+    kgmm:extractedBy kgmm:Manual ;
+    kgmm:quote "overseas bans on ore exports by Zimbabwe" .
+
+kgr:BSET2024_FIGURE_1.19 kgmm:mentions ent:LFP,
+        ent:NMC .
+
+kgr:BSET2024_p113_T1 kgmm:mentions ent:China,
+        ent:LithiumIon .
+
+kgr:BSET2024_p115_T3 kgmm:mentions ent:ElectricVehicle,
+        ent:SolidState .
+
+kgr:BSET2024_p119_T3 kgmm:mentions ent:LFP,
+        ent:Recycling .
+
+kgr:BSET2024_p30_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:EuropeanUnion .
+
+kgr:BSET2024_p31_T2 kgmm:mentions ent:ElectricCar,
+        ent:ElectricVehicle .
+
+kgr:BSET2024_p31_T3 kgmm:mentions ent:Indonesia,
+        ent:LithiumIon .
+
+kgr:BSET2024_p48_T1 kgmm:mentions ent:EuropeanUnion,
+        ent:India .
+
+kgr:BSET2024_p51_T1 kgmm:mentions ent:China,
+        ent:SouthKorea .
+
+kgr:BSET2024_p73_T1 kgmm:mentions ent:ElectricCar,
+        ent:ElectricVehicle .
+
+kgr:BSET2024_p73_T2 kgmm:mentions ent:ElectricCar,
+        ent:ElectricVehicle .
+
+kgr:BSET2024_p76_T3 kgmm:mentions ent:China,
+        ent:ElectricVehicle .
+
+kgr:BSET2024_p77_T1 kgmm:mentions ent:China,
+        ent:ElectricVehicle .
+
+kgr:BSET2024_p77_T2 kgmm:mentions ent:China,
+        ent:ElectricVehicle .
+
+kgr:BSET2024_p80_T2 kgmm:mentions ent:LithiumIon,
+        ent:SolidState .
+
+kgr:BSET2024_p82_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:Recycling .
+
+kgr:BSET2024_p82_T4 kgmm:mentions ent:Copper,
+        ent:ElectricVehicle .
+
+kgr:BSET2024_p83_T3 kgmm:mentions ent:ElectricCar,
+        ent:ElectricVehicle .
+
+kgr:BSET2024_p85_T2 kgmm:mentions ent:China,
+        ent:ElectricVehicle .
+
+kgr:GCMO2026_p140_T3 kgmm:mentions ent:China,
+        ent:Lithium .
+
+kgr:GCMO2026_p145_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:Lithium .
+
+kgr:GCMO2026_p145_T2 kgmm:mentions ent:Lithium,
+        ent:Recycling .
+
+kgr:GCMO2026_p146_T3 kgmm:mentions ent:Australia,
+        ent:Chile .
+
+kgr:GCMO2026_p148_T1 kgmm:mentions ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p148_T3 kgmm:mentions ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p153_T1 kgmm:mentions ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p157_T1 kgmm:mentions ent:Cobalt,
+        ent:DRCongo .
+
+kgr:GCMO2026_p157_T2 kgmm:mentions ent:Cobalt,
+        ent:DRCongo .
+
+kgr:GCMO2026_p157_T3 kgmm:mentions ent:DRCongo,
+        ent:UnitedStates .
+
+kgr:GCMO2026_p159_T1 kgmm:mentions ent:Cobalt,
+        ent:ElectricVehicle .
+
+kgr:GCMO2026_p160_T3 kgmm:mentions ent:Cobalt,
+        ent:Lithium .
+
+kgr:GCMO2026_p166_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:Graphite .
+
+kgr:GCMO2026_p166_T3 kgmm:mentions ent:China,
+        ent:Graphite .
+
+kgr:GCMO2026_p166_T4 kgmm:mentions ent:China,
+        ent:Graphite .
+
+kgr:GCMO2026_p167_T1 kgmm:mentions ent:China,
+        ent:Graphite .
+
+kgr:GCMO2026_p167_T2 kgmm:mentions ent:China,
+        ent:Graphite .
+
+kgr:GCMO2026_p172_T1 kgmm:mentions ent:China,
+        ent:Graphite .
+
+kgr:GCMO2026_p64_T4 kgmm:mentions ent:ElectricCar,
+        ent:UnitedStates .
+
+kgr:GEVO2026_FIGURE_7.15 kgmm:mentions ent:China,
+        ent:LithiumIon .
+
+kgr:GEVO2026_p150_T1 kgmm:mentions ent:China,
+        ent:LFP .
+
+kgr:GEVO2026_p150_T3 kgmm:mentions ent:China,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p209_T1 kgmm:mentions ent:ElectricCar,
+        ent:ElectricVehicle .
+
+kgr:GEVO2026_p209_T2 kgmm:mentions ent:ElectricCar,
+        ent:Indonesia .
+
+kgr:GEVO2026_p209_T3 kgmm:mentions ent:ElectricCar,
+        ent:ElectricVehicle .
+
+kgr:GEVO2026_p224_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:Recycling .
+
+kgr:GEVO2026_p224_T3 kgmm:mentions ent:China,
+        ent:Recycling .
+
+kgr:GEVO2026_p226_T2 kgmm:mentions ent:ElectricVehicle,
+        ent:Recycling .
+
+kgr:GEVO2026_p92_T1 kgmm:mentions ent:China,
+        ent:ElectricVehicle .
+
+kgr:GEVO2026_p95_T2 kgmm:mentions ent:China,
+        ent:ElectricVehicle .
+
+kgr:GEVO2026_p98_T4 kgmm:mentions ent:ElectricVehicle,
+        ent:SKOn .
+
+kgr:GEVO2026_p99_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:UnitedStates .
+
+ent:Huayou a kgmm:Company ;
+    rdfs:label "Zhejiang Huayou Cobalt"@en ;
+    kgmm:operatesIn ent:Zimbabwe ;
+    skos:altLabel "Huayou"@en .
+
+ent:Volkswagen a kgmm:Company ;
+    rdfs:label "Volkswagen Group"@en ;
+    skos:altLabel "Volkswagen"@en .
+
+ent:Indonesia_NickelOreExportBan a kgmm:Policy ;
+    rdfs:label "Indonesia nickel ore export ban"@en ;
+    kgmm:affects ent:Nickel ;
+    kgmm:enactedBy ent:Indonesia ;
+    rdfs:comment "Larangan ekspor bijih nikel Indonesia sejak 2020"@id .
+
+ent:Zimbabwe_LithiumOreExportBan a kgmm:Policy ;
+    rdfs:label "Zimbabwe lithium ore export ban"@en ;
+    kgmm:affects ent:Lithium ;
+    kgmm:enactedBy ent:Zimbabwe ;
+    rdfs:comment "Larangan ekspor bijih litium Zimbabwe"@id .
+
+kgr:BSET2024_p114_T2 kgmm:mentions ent:China,
+        ent:EuropeanUnion,
+        ent:UnitedStates .
+
+kgr:BSET2024_p115_T2 kgmm:mentions ent:CATL,
+        ent:China,
+        ent:Lithium .
+
+kgr:BSET2024_p29_T5 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:UnitedStates .
+
+kgr:BSET2024_p30_T2 kgmm:mentions ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:India .
+
+kgr:BSET2024_p59_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:LFP,
+        ent:Recycling .
+
+kgr:BSET2024_p59_T2 kgmm:mentions ent:LFP,
+        ent:NMC,
+        ent:Nickel .
+
+kgr:BSET2024_p62_T2 kgmm:mentions ent:Copper,
+        ent:Lithium,
+        ent:LithiumIon .
+
+kgr:BSET2024_p63_T1 kgmm:mentions ent:Copper,
+        ent:LithiumIon,
+        ent:SodiumIon .
+
+kgr:BSET2024_p76_T2 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:Recycling .
+
+kgr:BSET2024_p79_T3 kgmm:mentions ent:China,
+        ent:LFP,
+        ent:SodiumIon .
+
+kgr:BSET2024_p80_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:LFP,
+        ent:Lithium .
+
+kgr:BSET2024_p80_T3 kgmm:mentions ent:ElectricVehicle,
+        ent:Lithium,
+        ent:SolidState .
+
+kgr:BSET2024_p81_T1 kgmm:mentions ent:China,
+        ent:IEA,
+        ent:Recycling .
+
+kgr:BSET2024_p82_T2 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:Recycling .
+
+kgr:BSET2024_p84_T2 kgmm:mentions ent:China,
+        ent:ElectricCar,
+        ent:UnitedStates .
+
+kgr:GCMO2026_p141_T2 kgmm:mentions ent:Australia,
+        ent:China,
+        ent:Lithium .
+
+kgr:GCMO2026_p148_T2 kgmm:mentions ent:China,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p149_T1 kgmm:mentions ent:Cobalt,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p149_T2 kgmm:mentions ent:China,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p150_T1 kgmm:mentions ent:China,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p151_T1 kgmm:mentions ent:China,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p151_T2 kgmm:mentions ent:China,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p154_T1 kgmm:mentions ent:Australia,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p154_T2 kgmm:mentions ent:China,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p156_T2 kgmm:mentions ent:Cobalt,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p158_T4 kgmm:mentions ent:Cobalt,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p162_T1 kgmm:mentions ent:China,
+        ent:Cobalt,
+        ent:Nickel .
+
+kgr:GCMO2026_p168_T2 kgmm:mentions ent:China,
+        ent:Graphite,
+        ent:UnitedStates .
+
+kgr:GCMO2026_p169_T1 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:Graphite .
+
+kgr:GCMO2026_p171_T1 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:Graphite .
+
+kgr:GCMO2026_p171_T2 kgmm:mentions ent:China,
+        ent:Graphite,
+        ent:Lithium .
+
+kgr:GCMO2026_p21_T1 kgmm:mentions ent:Cobalt,
+        ent:Graphite,
+        ent:Manganese .
+
+kgr:GCMO2026_p60_T1 kgmm:mentions ent:China,
+        ent:EuropeanUnion,
+        ent:India .
+
+kgr:GCMO2026_p60_T2 kgmm:mentions ent:China,
+        ent:EuropeanUnion,
+        ent:UnitedStates .
+
+kgr:GCMO2026_p60_T3 kgmm:mentions ent:China,
+        ent:EuropeanUnion,
+        ent:India .
+
+kgr:GCMO2026_p60_T4 kgmm:mentions ent:India,
+        ent:Japan,
+        ent:UnitedStates .
+
+kgr:GCMO2026_p63_T1 kgmm:mentions ent:BEV,
+        ent:ElectricCar,
+        ent:UnitedStates .
+
+kgr:GCMO2026_p64_T1 kgmm:mentions ent:China,
+        ent:ElectricCar,
+        ent:EuropeanUnion .
+
+kgr:GCMO2026_p64_T2 kgmm:mentions ent:China,
+        ent:ElectricCar,
+        ent:EuropeanUnion .
+
+kgr:GEVO2026_p100_T1 kgmm:mentions ent:China,
+        ent:LFP,
+        ent:NMC .
+
+kgr:GEVO2026_p100_T2 kgmm:mentions ent:China,
+        ent:LFP,
+        ent:Lithium .
+
+kgr:GEVO2026_p102_T1 kgmm:mentions ent:Lithium,
+        ent:LithiumIon,
+        ent:SolidState .
+
+kgr:GEVO2026_p102_T2 kgmm:mentions ent:ElectricVehicle,
+        ent:LithiumIon,
+        ent:SolidState .
+
+kgr:GEVO2026_p102_T4 kgmm:mentions ent:ElectricVehicle,
+        ent:LithiumIon,
+        ent:SolidState .
+
+kgr:GEVO2026_p102_T5 kgmm:mentions ent:Lithium,
+        ent:LithiumIon,
+        ent:SolidState .
+
+kgr:GEVO2026_p146_T2 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:SouthKorea .
+
+kgr:GEVO2026_p149_T2 kgmm:mentions ent:China,
+        ent:NCA,
+        ent:NMC .
+
+kgr:GEVO2026_p210_T1 kgmm:mentions ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:Indonesia .
+
+kgr:GEVO2026_p220_T1 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:Japan .
+
+kgr:GEVO2026_p223_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:Lithium,
+        ent:Recycling .
+
+kgr:GEVO2026_p225_T1 kgmm:mentions ent:LFP,
+        ent:Recycling,
+        ent:SodiumIon .
+
+kgr:GEVO2026_p225_T3 kgmm:mentions ent:ElectricVehicle,
+        ent:LithiumIon,
+        ent:Recycling .
+
+ent:Ford a kgmm:Company ;
+    rdfs:label "Ford Motor Company"@en ;
+    kgmm:coOccursWith ent:UnitedStates ;
+    skos:altLabel "Ford"@en .
+
+kgr:BSET2024_p28_T4 kgmm:mentions ent:China,
+        ent:EuropeanUnion,
+        ent:IEA,
+        ent:UnitedStates .
+
+kgr:BSET2024_p49_T1 kgmm:mentions ent:Australia,
+        ent:Japan,
+        ent:LithiumIon,
+        ent:SouthKorea .
+
+kgr:GEVO2026_p145_T2 kgmm:mentions ent:ElectricCar,
+        ent:Ford,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+kgr:BSET2024_p27_T3 kgmm:mentions ent:China,
+        ent:LithiumIon,
+        ent:SodiumIon,
+        ent:UnitedStates .
+
+kgr:GCMO2026_p140_T2 kgmm:mentions ent:China,
+        ent:Lithium,
+        ent:Zimbabwe,
+        ent:Zimbabwe_LithiumOreExportBan .
+
+kgr:GCMO2026_p162_T3 kgmm:mentions ent:China,
+        ent:DRCongo,
+        ent:ElectricVehicle,
+        ent:Recycling .
+
+kgr:GCMO2026_p168_T1 kgmm:mentions ent:China,
+        ent:China_GraphiteExportControls,
+        ent:Graphite .
+
+ent:BYD a kgmm:Company ;
+    rdfs:label "BYD Company"@en ;
+    kgmm:coOccursWith ent:CATL,
+        ent:China,
+        ent:ElectricVehicle ;
+    skos:altLabel "BYD"@en .
+
+kgr:BSET2024_p116_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:LFP,
+        ent:LithiumIon,
+        ent:Nickel .
+
+kgr:BSET2024_p117_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:LFP,
+        ent:Nickel,
+        ent:Recycling .
+
+kgr:BSET2024_p25_T1 kgmm:mentions ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:Lithium,
+        ent:LithiumIon .
+
+kgr:BSET2024_p28_T2 kgmm:mentions ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:Graphite,
+        ent:UnitedStates .
+
+kgr:BSET2024_p29_T4 kgmm:mentions ent:BYD,
+        ent:CATL,
+        ent:China,
+        ent:ElectricVehicle .
+
+kgr:BSET2024_p64_T2 kgmm:mentions ent:Cobalt,
+        ent:Copper,
+        ent:ElectricVehicle,
+        ent:Lithium .
+
+kgr:BSET2024_p79_T2 kgmm:mentions ent:LFP,
+        ent:LithiumIon,
+        ent:Recycling,
+        ent:SodiumIon .
+
+kgr:GCMO2026_p140_T1 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:Lithium,
+        ent:SouthKorea .
+
+kgr:GCMO2026_p142_T2 kgmm:mentions ent:Australia,
+        ent:Indonesia,
+        ent:Lithium,
+        ent:SouthKorea .
+
+kgr:GCMO2026_p152_T1 kgmm:mentions ent:Australia,
+        ent:China,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p158_T2 kgmm:mentions ent:China,
+        ent:Cobalt,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p158_T3 kgmm:mentions ent:Cobalt,
+        ent:Copper,
+        ent:DRCongo,
+        ent:Indonesia .
+
+kgr:GCMO2026_p161_T2 kgmm:mentions ent:Cobalt,
+        ent:DRCongo,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:GCMO2026_p168_T3 kgmm:mentions ent:China,
+        ent:Graphite,
+        ent:India,
+        ent:UnitedStates .
+
+kgr:GCMO2026_p64_T3 kgmm:mentions ent:BEV,
+        ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:PHEV .
+
+kgr:GEVO2026_p100_T4 kgmm:mentions ent:China,
+        ent:LFP,
+        ent:LithiumIon,
+        ent:SodiumIon .
+
+kgr:GEVO2026_p101_T3 kgmm:mentions ent:Lithium,
+        ent:LithiumIon,
+        ent:Manganese,
+        ent:SodiumIon .
+
+kgr:GEVO2026_p143_T2 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p147_T1 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:LFP,
+        ent:Recycling .
+
+kgr:GEVO2026_p220_T2 kgmm:mentions ent:China,
+        ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:Japan .
+
+kgr:GEVO2026_p221_T2 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p222_T1 kgmm:mentions ent:Cobalt,
+        ent:ElectricVehicle,
+        ent:Lithium,
+        ent:Nickel .
+
+kgr:GEVO2026_p225_T2 kgmm:mentions ent:China,
+        ent:EuropeanUnion,
+        ent:LithiumIon,
+        ent:Recycling .
+
+kgr:GEVO2026_p92_T2 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p94_T1 kgmm:mentions ent:CATL,
+        ent:China,
+        ent:Cobalt,
+        ent:Lithium .
+
+ent:China_GraphiteExportControls a kgmm:Policy ;
+    rdfs:label "China graphite export controls"@en ;
+    kgmm:affects ent:Graphite ;
+    kgmm:coOccursWith ent:Graphite ;
+    kgmm:enactedBy ent:China ;
+    rdfs:comment "Kontrol ekspor grafit China 2023 dan 2024"@id .
+
+ent:DRC_CobaltExportBan a kgmm:Policy ;
+    rdfs:label "DRC cobalt export ban and quota"@en ;
+    kgmm:affects ent:Cobalt ;
+    kgmm:coOccursWith ent:DRCongo ;
+    kgmm:enactedBy ent:DRCongo ;
+    rdfs:comment "Larangan ekspor kobalt DRC Februari 2025, diganti kuota ekspor Oktober 2025"@id .
+
+kgr:GCMO2026_p156_T1 kgmm:mentions ent:Cobalt,
+        ent:DRC_CobaltExportBan,
+        ent:DRCongo,
+        ent:Indonesia .
+
+kgr:GEVO2026_p98_T1 kgmm:mentions ent:CATL,
+        ent:Japan,
+        ent:Panasonic,
+        ent:SKOn,
+        ent:SouthKorea .
+
+kgr:BSET2024_p23_T2 kgmm:mentions ent:China,
+        ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:India,
+        ent:Indonesia .
+
+kgr:GCMO2026_p145_T3 kgmm:mentions ent:Argentina,
+        ent:Australia,
+        ent:China,
+        ent:Lithium,
+        ent:Recycling .
+
+kgr:GEVO2026_p101_T2 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:Graphite,
+        ent:LithiumIon,
+        ent:SodiumIon .
+
+kgr:GEVO2026_p224_T2 kgmm:mentions ent:CATL,
+        ent:China,
+        ent:ElectricVehicle,
+        ent:LithiumIon,
+        ent:Recycling .
+
+kgr:BSET2024_p113_T2 kgmm:mentions ent:China,
+        ent:Japan,
+        ent:LFP,
+        ent:NMC,
+        ent:SouthKorea .
+
+kgr:BSET2024_p116_T3 kgmm:mentions ent:Cobalt,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Manganese,
+        ent:Nickel .
+
+kgr:BSET2024_p116_T4 kgmm:mentions ent:Cobalt,
+        ent:Graphite,
+        ent:Lithium,
+        ent:Manganese,
+        ent:Nickel .
+
+kgr:BSET2024_p22_T1 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:LFP,
+        ent:LithiumIon,
+        ent:UnitedStates .
+
+kgr:BSET2024_p23_T1 kgmm:mentions ent:China,
+        ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:UnitedStates .
+
+kgr:BSET2024_p26_T1 kgmm:mentions ent:Cobalt,
+        ent:ElectricVehicle,
+        ent:NCA,
+        ent:NMC,
+        ent:Nickel .
+
+kgr:BSET2024_p26_T3 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:LFP,
+        ent:NMC,
+        ent:UnitedStates .
+
+kgr:BSET2024_p27_T2 kgmm:mentions ent:Copper,
+        ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:SodiumIon .
+
+kgr:BSET2024_p28_T3 kgmm:mentions ent:China,
+        ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:Tesla,
+        ent:UnitedStates,
+        ent:Volkswagen .
+
+kgr:BSET2024_p29_T3 kgmm:mentions ent:China,
+        ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:UnitedStates .
+
+kgr:BSET2024_p57_T2 kgmm:mentions ent:China,
+        ent:Cobalt,
+        ent:ElectricVehicle,
+        ent:Graphite,
+        ent:Lithium .
+
+kgr:BSET2024_p60_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:LFP,
+        ent:LithiumIon,
+        ent:NMC,
+        ent:Recycling .
+
+kgr:BSET2024_p60_T2 kgmm:mentions ent:China,
+        ent:Japan,
+        ent:LithiumIon,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+kgr:BSET2024_p63_T3 kgmm:mentions ent:China,
+        ent:Cobalt,
+        ent:Graphite,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:BSET2024_p77_T3 kgmm:mentions ent:ElectricVehicle,
+        ent:LFP,
+        ent:LithiumIon,
+        ent:NMC,
+        ent:Nickel .
+
+kgr:BSET2024_p78_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:LFP,
+        ent:LithiumIon,
+        ent:NMC,
+        ent:Nickel .
+
+kgr:BSET2024_p79_T1 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:LFP,
+        ent:Manganese,
+        ent:NMC .
+
+kgr:BSET2024_p79_T4 kgmm:mentions ent:ElectricVehicle,
+        ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:SodiumIon .
+
+kgr:BSET2024_p84_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:LFP,
+        ent:NCA,
+        ent:NMC,
+        ent:SodiumIon .
+
+kgr:GCMO2026_p139_T1 kgmm:mentions ent:Australia,
+        ent:China,
+        ent:Indonesia,
+        ent:Lithium,
+        ent:SouthKorea .
+
+kgr:GCMO2026_p141_T1 kgmm:mentions ent:Argentina,
+        ent:Australia,
+        ent:Chile,
+        ent:China,
+        ent:Lithium .
+
+kgr:GCMO2026_p160_T4 kgmm:mentions ent:CMOC,
+        ent:Cobalt,
+        ent:DRCongo,
+        ent:Glencore,
+        ent:Indonesia .
+
+kgr:GCMO2026_p162_T2 kgmm:mentions ent:China,
+        ent:Cobalt,
+        ent:DRCongo,
+        ent:ElectricVehicle,
+        ent:Indonesia .
+
+kgr:GEVO2026_p143_T3 kgmm:mentions ent:China,
+        ent:EuropeanUnion,
+        ent:Japan,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p144_T2 kgmm:mentions ent:China,
+        ent:ElectricCar,
+        ent:EuropeanUnion,
+        ent:Japan,
+        ent:SouthKorea .
+
+kgr:GEVO2026_p145_T3 kgmm:mentions ent:China,
+        ent:EuropeanUnion,
+        ent:Japan,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p146_T1 kgmm:mentions ent:ElectricVehicle,
+        ent:Japan,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p148_T2 kgmm:mentions ent:China,
+        ent:Japan,
+        ent:NMC,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p221_T1 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:India,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p95_T1 kgmm:mentions ent:Cobalt,
+        ent:ElectricVehicle,
+        ent:LFP,
+        ent:NMC,
+        ent:Nickel .
+
+kgr:GEVO2026_p96_T2 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:LFP,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p98_T3 kgmm:mentions ent:China,
+        ent:Japan,
+        ent:LGES,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+ent:Argentina a kgmm:Country ;
+    rdfs:label "Argentina"@en ;
+    kgmm:coOccursWith ent:Australia,
+        ent:Chile,
+        ent:China,
+        ent:Lithium,
+        ent:Tesla,
+        ent:UnitedStates .
+
+ent:CMOC a kgmm:Company ;
+    rdfs:label "CMOC Group"@en ;
+    kgmm:coOccursWith ent:Cobalt,
+        ent:DRCongo,
+        ent:Glencore,
+        ent:Indonesia ;
+    kgmm:operatesIn ent:DRCongo ;
+    kgmm:producesMineral ent:Cobalt .
+
+kgr:BSET2024_p64_T3 kgmm:mentions ent:CATL,
+        ent:CMOC,
+        ent:Cobalt,
+        ent:DRCongo,
+        ent:LGES,
+        ent:Lithium .
+
+ent:Chile a kgmm:Country ;
+    rdfs:label "Chile"@en ;
+    kgmm:coOccursWith ent:China,
+        ent:Lithium,
+        ent:UnitedStates .
+
+ent:Glencore a kgmm:Company ;
+    rdfs:label "Glencore"@en ;
+    kgmm:coOccursWith ent:Indonesia ;
+    kgmm:operatesIn ent:DRCongo ;
+    kgmm:producesMineral ent:Cobalt .
+
+kgr:GCMO2026_p161_T1 kgmm:mentions ent:CMOC,
+        ent:Cobalt,
+        ent:DRCongo,
+        ent:Glencore,
+        ent:Indonesia .
+
+ent:BEV a kgmm:VehicleType ;
+    rdfs:label "battery electric vehicle"@en ;
+    kgmm:coOccursWith ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:PHEV,
+        ent:UnitedStates ;
+    skos:altLabel "BEV"@en .
+
+ent:Zimbabwe a kgmm:Country ;
+    rdfs:label "Zimbabwe"@en .
+
+kgr:BSET2024_p26_T5 kgmm:mentions ent:Cobalt,
+        ent:Manganese,
+        ent:NMC,
+        ent:Nickel,
+        ent:SolidState .
+
+kgr:GCMO2026_p158_T1 kgmm:mentions ent:Cobalt,
+        ent:Copper,
+        ent:DRCongo,
+        ent:Glencore,
+        ent:Lithium,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p94_T2 kgmm:mentions ent:Cobalt,
+        ent:DRC_CobaltExportBan,
+        ent:DRCongo,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:SodiumIon .
+
+kgr:GEVO2026_p96_T3 kgmm:mentions ent:China,
+        ent:EuropeanUnion,
+        ent:Ford,
+        ent:LFP,
+        ent:LGES,
+        ent:Nickel,
+        ent:UnitedStates .
+
+ent:PHEV a kgmm:VehicleType ;
+    rdfs:label "plug-in hybrid electric vehicle"@en ;
+    kgmm:coOccursWith ent:UnitedStates ;
+    skos:altLabel "PHEV"@en,
+        "plug-in hybrid"@en .
+
+kgr:BSET2024_p29_T1 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:India,
+        ent:Recycling,
+        ent:UnitedStates .
+
+kgr:BSET2024_p31_T1 kgmm:mentions ent:Australia,
+        ent:China,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:Recycling,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p102_T3 kgmm:mentions ent:BYD,
+        ent:China,
+        ent:ElectricVehicle,
+        ent:Japan,
+        ent:SolidState,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p148_T1 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:LFP,
+        ent:Panasonic,
+        ent:SouthKorea,
+        ent:Tesla .
+
+kgr:GEVO2026_p148_T3 kgmm:mentions ent:China,
+        ent:EuropeanUnion,
+        ent:Indonesia,
+        ent:Japan,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+ent:IEA a kgmm:Organization ;
+    rdfs:label "International Energy Agency"@en ;
+    kgmm:coOccursWith ent:LFP,
+        ent:LithiumIon,
+        ent:Nickel,
+        ent:Recycling ;
+    skos:altLabel "IEA"@en .
+
+ent:SamsungSDI a kgmm:Company ;
+    rdfs:label "Samsung SDI"@en ;
+    kgmm:coOccursWith ent:SouthKorea,
+        ent:UnitedStates .
+
+kgr:BSET2024_p117_T3 kgmm:mentions ent:Cobalt,
+        ent:Graphite,
+        ent:Lithium,
+        ent:Manganese,
+        ent:Nickel,
+        ent:Recycling .
+
+kgr:BSET2024_p24_T1 kgmm:mentions ent:China,
+        ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:Japan,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+kgr:BSET2024_p26_T4 kgmm:mentions ent:China,
+        ent:LFP,
+        ent:LithiumIon,
+        ent:NCA,
+        ent:NMC,
+        ent:SolidState .
+
+kgr:BSET2024_p28_T1 kgmm:mentions ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Manganese,
+        ent:Nickel,
+        ent:Recycling .
+
+kgr:BSET2024_p58_T1 kgmm:mentions ent:China,
+        ent:Cobalt,
+        ent:ElectricVehicle,
+        ent:Graphite,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+kgr:BSET2024_p61_T1 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:Japan,
+        ent:LGES,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+kgr:BSET2024_p81_T2 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:LFP,
+        ent:LithiumIon,
+        ent:Recycling .
+
+kgr:GCMO2026_p141_T3 kgmm:mentions ent:Australia,
+        ent:China,
+        ent:Indonesia,
+        ent:Lithium,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+kgr:GCMO2026_p153_T2 kgmm:mentions ent:China,
+        ent:Indonesia,
+        ent:Japan,
+        ent:LFP,
+        ent:Nickel,
+        ent:SouthKorea .
+
+kgr:GCMO2026_p160_T2 kgmm:mentions ent:Cobalt,
+        ent:ElectricVehicle,
+        ent:LFP,
+        ent:Lithium,
+        ent:NMC,
+        ent:Nickel .
+
+kgr:GCMO2026_p164_T1 kgmm:mentions ent:China,
+        ent:Graphite,
+        ent:India,
+        ent:Indonesia,
+        ent:Japan,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p101_T1 kgmm:mentions ent:ElectricCar,
+        ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:NMC,
+        ent:SodiumIon .
+
+kgr:GEVO2026_p143_T1 kgmm:mentions ent:China,
+        ent:EuropeanUnion,
+        ent:Japan,
+        ent:Lithium,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p144_T1 kgmm:mentions ent:CATL,
+        ent:ElectricVehicle,
+        ent:LGES,
+        ent:Panasonic,
+        ent:Tesla,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p147_T2 kgmm:mentions ent:China,
+        ent:ElectricCar,
+        ent:Japan,
+        ent:LithiumIon,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p149_T1 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:Graphite,
+        ent:LFP,
+        ent:NMC,
+        ent:Nickel .
+
+kgr:GEVO2026_p149_T3 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:Japan,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:SouthKorea .
+
+kgr:GEVO2026_p222_T2 kgmm:mentions ent:Cobalt,
+        ent:Copper,
+        ent:ElectricVehicle,
+        ent:Lithium,
+        ent:Nickel,
+        ent:Recycling .
+
+kgr:GEVO2026_p93_T1 kgmm:mentions ent:China,
+        ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:PHEV,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p94_T3 kgmm:mentions ent:Cobalt,
+        ent:DRCongo,
+        ent:ElectricVehicle,
+        ent:Graphite,
+        ent:Lithium,
+        ent:Nickel .
+
+kgr:GEVO2026_p95_T3 kgmm:mentions ent:China,
+        ent:Cobalt,
+        ent:ElectricVehicle,
+        ent:LFP,
+        ent:Lithium,
+        ent:NCA .
+
+kgr:GEVO2026_p97_T1 kgmm:mentions ent:China,
+        ent:Indonesia,
+        ent:Japan,
+        ent:LFP,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+kgr:GEVO2026_p97_T2 kgmm:mentions ent:Cobalt,
+        ent:ElectricVehicle,
+        ent:LFP,
+        ent:Lithium,
+        ent:Manganese,
+        ent:NMC .
+
+kgr:BSET2024_p26_T2 kgmm:mentions ent:Cobalt,
+        ent:ElectricVehicle,
+        ent:LFP,
+        ent:NCA,
+        ent:NMC,
+        ent:Nickel,
+        ent:Tesla .
+
+kgr:BSET2024_p58_T2 kgmm:mentions ent:Australia,
+        ent:Cobalt,
+        ent:DRCongo,
+        ent:Indonesia,
+        ent:Lithium,
+        ent:Nickel .
+
+kgr:GCMO2026_p142_T1 kgmm:mentions ent:Australia,
+        ent:China,
+        ent:Huayou,
+        ent:LFP,
+        ent:Lithium,
+        ent:Nickel,
+        ent:Recycling,
+        ent:Zimbabwe .
+
+ent:Panasonic a kgmm:Company ;
+    rdfs:label "Panasonic Holdings"@en ;
+    kgmm:coOccursWith ent:SKOn,
+        ent:SamsungSDI,
+        ent:SouthKorea,
+        ent:Tesla,
+        ent:UnitedStates ;
+    skos:altLabel "Panasonic"@en .
+
+kgr:GEVO2026_p93_T2 kgmm:mentions ent:BEV,
+        ent:China,
+        ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:PHEV,
+        ent:UnitedStates .
+
+ent:SKOn a kgmm:Company ;
+    rdfs:label "SK On"@en ;
+    kgmm:coOccursWith ent:SamsungSDI,
+        ent:SouthKorea,
+        ent:Tesla,
+        ent:UnitedStates .
+
+kgr:GCMO2026_p161_T3 kgmm:mentions ent:Australia,
+        ent:China,
+        ent:Cobalt,
+        ent:Copper,
+        ent:DRCongo,
+        ent:Indonesia,
+        ent:Nickel .
+
+kgr:BSET2024_p62_T3 kgmm:mentions ent:Cobalt,
+        ent:Copper,
+        ent:ElectricVehicle,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Manganese,
+        ent:Nickel .
+
+kgr:GCMO2026_p22_T1 kgmm:mentions ent:China,
+        ent:Cobalt,
+        ent:Copper,
+        ent:Graphite,
+        ent:Lithium,
+        ent:Manganese,
+        ent:Nickel .
+
+kgr:GCMO2026_p23_T1 kgmm:mentions ent:China,
+        ent:Cobalt,
+        ent:Copper,
+        ent:Graphite,
+        ent:Lithium,
+        ent:Manganese,
+        ent:Nickel .
+
+kgr:GEVO2026_p100_T3 kgmm:mentions ent:BYD,
+        ent:CATL,
+        ent:China,
+        ent:ElectricCar,
+        ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:SodiumIon .
+
+kgr:GEVO2026_p223_T2 kgmm:mentions ent:Cobalt,
+        ent:ElectricVehicle,
+        ent:Graphite,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Nickel,
+        ent:Recycling .
+
+kgr:GEVO2026_p98_T2 kgmm:mentions ent:CATL,
+        ent:China,
+        ent:LGES,
+        ent:Panasonic,
+        ent:SKOn,
+        ent:SamsungSDI,
+        ent:UnitedStates .
+
+ent:LGES a kgmm:Company ;
+    rdfs:label "LG Energy Solution"@en ;
+    kgmm:coOccursWith ent:Panasonic,
+        ent:SKOn,
+        ent:SamsungSDI,
+        ent:SouthKorea,
+        ent:Tesla,
+        ent:UnitedStates ;
+    skos:altLabel "LGES"@en .
+
+kgr:GCMO2026_p143_T1 kgmm:mentions ent:Argentina,
+        ent:Australia,
+        ent:Chile,
+        ent:China,
+        ent:DRCongo,
+        ent:Lithium,
+        ent:UnitedStates,
+        ent:Zimbabwe .
+
+kgr:BSET2024_p65_T1 kgmm:mentions ent:Argentina,
+        ent:Australia,
+        ent:ElectricVehicle,
+        ent:Lithium,
+        ent:SKOn,
+        ent:SouthKorea,
+        ent:Tesla,
+        ent:UnitedStates .
+
+kgr:GCMO2026_p160_T1 kgmm:mentions ent:Cobalt,
+        ent:DRCongo,
+        ent:ElectricVehicle,
+        ent:Indonesia,
+        ent:LFP,
+        ent:Manganese,
+        ent:NMC,
+        ent:Nickel .
+
+kgr:GCMO2026_p146_T2 kgmm:mentions ent:Argentina,
+        ent:Australia,
+        ent:Chile,
+        ent:China,
+        ent:Indonesia,
+        ent:Lithium,
+        ent:Tesla,
+        ent:UnitedStates .
+
+ent:India a kgmm:Country ;
+    rdfs:label "India"@en ;
+    kgmm:coOccursWith ent:Indonesia,
+        ent:Japan,
+        ent:UnitedStates .
+
+ent:CATL a kgmm:Company ;
+    rdfs:label "CATL"@en ;
+    kgmm:coOccursWith ent:China,
+        ent:Cobalt,
+        ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:LGES,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Panasonic,
+        ent:SKOn,
+        ent:SamsungSDI,
+        ent:SouthKorea,
+        ent:Tesla,
+        ent:UnitedStates ;
+    kgmm:investsIn ent:CMOC ;
+    skos:altLabel "Contemporary Amperex Technology"@en .
+
+kgr:BSET2024_p78_T2 kgmm:mentions ent:China,
+        ent:ElectricVehicle,
+        ent:Japan,
+        ent:LFP,
+        ent:NMC,
+        ent:Nickel,
+        ent:Recycling,
+        ent:UnitedStates .
+
+kgr:BSET2024_p119_T1 kgmm:mentions ent:China,
+        ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:NCA,
+        ent:NMC,
+        ent:Recycling,
+        ent:UnitedStates .
+
+kgr:BSET2024_p119_T2 kgmm:mentions ent:Cobalt,
+        ent:ElectricVehicle,
+        ent:LFP,
+        ent:Lithium,
+        ent:NCA,
+        ent:NMC,
+        ent:Nickel,
+        ent:Recycling .
+
+kgr:BSET2024_p27_T1 kgmm:mentions ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:LFP,
+        ent:Lithium,
+        ent:Manganese,
+        ent:NMC,
+        ent:Nickel,
+        ent:SodiumIon .
+
+kgr:GEVO2026_p99_T2 kgmm:mentions ent:CATL,
+        ent:China,
+        ent:LGES,
+        ent:Panasonic,
+        ent:SKOn,
+        ent:SamsungSDI,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+ent:Tesla a kgmm:Company ;
+    rdfs:label "Tesla"@en ;
+    kgmm:coOccursWith ent:UnitedStates .
+
+ent:NCA a kgmm:BatteryChemistry ;
+    rdfs:label "lithium nickel cobalt aluminium oxides"@en ;
+    kgmm:coOccursWith ent:NMC,
+        ent:Nickel,
+        ent:Recycling,
+        ent:SodiumIon,
+        ent:SolidState ;
+    kgmm:requiresMineral ent:Cobalt,
+        ent:Lithium,
+        ent:Nickel ;
+    skos:altLabel "NCA"@en,
+        "lithium nickel cobalt aluminium oxide"@en .
+
+ent:SolidState a kgmm:BatteryTechnology ;
+    rdfs:label "solid-state battery"@en ;
+    skos:altLabel "SSB"@en .
+
+kgr:BSET2024_p117_T2 kgmm:mentions ent:China,
+        ent:China_GraphiteExportControls,
+        ent:Cobalt,
+        ent:Graphite,
+        ent:Indonesia,
+        ent:Indonesia_NickelOreExportBan,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Nickel,
+        ent:Recycling .
+
+kgr:BSET2024_p118_T1 kgmm:mentions ent:China,
+        ent:Cobalt,
+        ent:ElectricVehicle,
+        ent:IEA,
+        ent:LFP,
+        ent:LithiumIon,
+        ent:Manganese,
+        ent:Nickel,
+        ent:Recycling .
+
+ent:Copper a kgmm:Mineral ;
+    rdfs:label "copper"@en ;
+    kgmm:coOccursWith ent:DRCongo,
+        ent:ElectricVehicle,
+        ent:Graphite,
+        ent:Indonesia,
+        ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Manganese,
+        ent:Nickel,
+        ent:Recycling,
+        ent:SodiumIon,
+        ent:UnitedStates .
+
+ent:Australia a kgmm:Country ;
+    rdfs:label "Australia"@en ;
+    kgmm:coOccursWith ent:Chile,
+        ent:China,
+        ent:Cobalt,
+        ent:DRCongo,
+        ent:ElectricVehicle,
+        ent:Indonesia,
+        ent:Lithium,
+        ent:Nickel,
+        ent:Recycling,
+        ent:SouthKorea,
+        ent:Tesla,
+        ent:UnitedStates,
+        ent:Zimbabwe ;
+    kgmm:producesMineral ent:Lithium .
+
+kgr:BSET2024_p63_T2 kgmm:mentions ent:China,
+        ent:Cobalt,
+        ent:Copper,
+        ent:DRCongo,
+        ent:Graphite,
+        ent:Indonesia,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Nickel .
+
+kgr:BSET2024_p80_T4 kgmm:mentions ent:Cobalt,
+        ent:Copper,
+        ent:ElectricVehicle,
+        ent:IEA,
+        ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Nickel,
+        ent:Recycling,
+        ent:SolidState .
+
+kgr:GEVO2026_p145_T1 kgmm:mentions ent:CATL,
+        ent:China,
+        ent:ElectricCar,
+        ent:LGES,
+        ent:Panasonic,
+        ent:SKOn,
+        ent:SamsungSDI,
+        ent:SouthKorea,
+        ent:Tesla,
+        ent:UnitedStates .
+
+kgr:BSET2024_p62_T1 kgmm:mentions ent:Cobalt,
+        ent:ElectricVehicle,
+        ent:Graphite,
+        ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Manganese,
+        ent:NCA,
+        ent:Nickel,
+        ent:SolidState .
+
+ent:Manganese a kgmm:Mineral ;
+    rdfs:label "manganese"@en ;
+    kgmm:coOccursWith ent:NCA,
+        ent:NMC,
+        ent:Nickel,
+        ent:Recycling,
+        ent:SodiumIon,
+        ent:SolidState .
+
+ent:SodiumIon a kgmm:BatteryTechnology ;
+    rdfs:label "sodium-ion battery"@en ;
+    skos:altLabel "sodium-ion"@en .
+
+kgr:GEVO2026_p96_T1 kgmm:mentions ent:China,
+        ent:Cobalt,
+        ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:LFP,
+        ent:Lithium,
+        ent:Manganese,
+        ent:NCA,
+        ent:NMC,
+        ent:Nickel .
+
+ent:DRCongo a kgmm:Country ;
+    rdfs:label "Democratic Republic of the Congo"@en ;
+    kgmm:coOccursWith ent:ElectricVehicle,
+        ent:Glencore,
+        ent:Graphite,
+        ent:Indonesia,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Nickel,
+        ent:UnitedStates ;
+    kgmm:producesMineral ent:Cobalt ;
+    skos:altLabel "DR Congo"@en,
+        "DRC"@en .
+
+kgr:BSET2024_p25_T2 kgmm:mentions ent:Cobalt,
+        ent:ElectricVehicle,
+        ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:NCA,
+        ent:NMC,
+        ent:Nickel,
+        ent:SodiumIon,
+        ent:SolidState .
+
+ent:EuropeanUnion a kgmm:Region ;
+    rdfs:label "European Union"@en ;
+    kgmm:coOccursWith ent:India,
+        ent:Japan,
+        ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Nickel,
+        ent:PHEV,
+        ent:Recycling,
+        ent:SouthKorea,
+        ent:UnitedStates ;
+    skos:altLabel "EU"@en .
+
+ent:Japan a kgmm:Country ;
+    rdfs:label "Japan"@en ;
+    kgmm:coOccursWith ent:LFP,
+        ent:LGES,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:NMC,
+        ent:Nickel,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+ent:NMC a kgmm:BatteryChemistry ;
+    rdfs:label "lithium nickel manganese cobalt oxides"@en ;
+    kgmm:coOccursWith ent:Nickel,
+        ent:Recycling,
+        ent:SodiumIon,
+        ent:SolidState,
+        ent:SouthKorea,
+        ent:UnitedStates ;
+    kgmm:requiresMineral ent:Cobalt,
+        ent:Lithium,
+        ent:Manganese,
+        ent:Nickel ;
+    skos:altLabel "NMC"@en,
+        "lithium nickel manganese cobalt oxide"@en .
+
+ent:ElectricCar a kgmm:VehicleType ;
+    rdfs:label "electric car"@en ;
+    kgmm:coOccursWith ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:Graphite,
+        ent:Indonesia,
+        ent:Japan,
+        ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Manganese,
+        ent:NMC,
+        ent:Nickel,
+        ent:PHEV,
+        ent:SodiumIon,
+        ent:SouthKorea,
+        ent:Tesla,
+        ent:UnitedStates .
+
+ent:Graphite a kgmm:Mineral ;
+    rdfs:label "graphite"@en ;
+    kgmm:coOccursWith ent:India,
+        ent:Indonesia,
+        ent:Japan,
+        ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Manganese,
+        ent:NMC,
+        ent:Nickel,
+        ent:Recycling,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+ent:Recycling a kgmm:Process ;
+    rdfs:label "battery recycling"@en ;
+    kgmm:coOccursWith ent:SodiumIon,
+        ent:UnitedStates .
+
+ent:Indonesia a kgmm:Country ;
+    rdfs:label "Indonesia"@en ;
+    kgmm:coOccursWith ent:Japan,
+        ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Nickel,
+        ent:SouthKorea,
+        ent:UnitedStates ;
+    kgmm:producesMineral ent:Nickel .
+
+ent:SouthKorea a kgmm:Country ;
+    rdfs:label "South Korea"@en ;
+    kgmm:coOccursWith ent:Tesla,
+        ent:UnitedStates ;
+    skos:altLabel "Korea"@en .
+
+kgr:BSET2024_p61_T2 kgmm:mentions ent:China,
+        ent:Cobalt,
+        ent:Copper,
+        ent:ElectricCar,
+        ent:EuropeanUnion,
+        ent:Graphite,
+        ent:Japan,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Manganese,
+        ent:NMC,
+        ent:Nickel,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+ent:LFP a kgmm:BatteryChemistry ;
+    rdfs:label "lithium iron phosphate battery"@en ;
+    kgmm:coOccursWith ent:Lithium,
+        ent:LithiumIon,
+        ent:Manganese,
+        ent:NCA,
+        ent:NMC,
+        ent:Nickel,
+        ent:Recycling,
+        ent:SodiumIon,
+        ent:SolidState,
+        ent:SouthKorea,
+        ent:Tesla,
+        ent:UnitedStates ;
+    kgmm:isChemistryOf ent:LithiumIon ;
+    kgmm:requiresMineral ent:Lithium ;
+    skos:altLabel "LFP"@en,
+        "lithium iron phosphate"@en .
+
+ent:LithiumIon a kgmm:BatteryTechnology ;
+    rdfs:label "lithium-ion battery"@en ;
+    kgmm:coOccursWith ent:Manganese,
+        ent:NCA,
+        ent:NMC,
+        ent:Nickel,
+        ent:Recycling,
+        ent:SodiumIon,
+        ent:SolidState,
+        ent:SouthKorea,
+        ent:UnitedStates ;
+    skos:altLabel "Li-ion"@en,
+        "lithium-ion"@en .
+
+ent:Cobalt a kgmm:Mineral ;
+    rdfs:label "cobalt"@en ;
+    kgmm:coOccursWith ent:Copper,
+        ent:DRC_CobaltExportBan,
+        ent:DRCongo,
+        ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:Glencore,
+        ent:Graphite,
+        ent:IEA,
+        ent:Indonesia,
+        ent:LFP,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Manganese,
+        ent:NCA,
+        ent:NMC,
+        ent:Nickel,
+        ent:Recycling,
+        ent:SodiumIon,
+        ent:SolidState,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+ent:Nickel a kgmm:Mineral ;
+    rdfs:label "nickel"@en ;
+    kgmm:coOccursWith ent:Recycling,
+        ent:SodiumIon,
+        ent:SolidState,
+        ent:SouthKorea,
+        ent:UnitedStates .
+
+ent:Lithium a kgmm:Mineral ;
+    rdfs:label "lithium"@en ;
+    kgmm:coOccursWith ent:LithiumIon,
+        ent:Manganese,
+        ent:NCA,
+        ent:NMC,
+        ent:Nickel,
+        ent:Recycling,
+        ent:SodiumIon,
+        ent:SolidState,
+        ent:SouthKorea,
+        ent:Tesla,
+        ent:UnitedStates,
+        ent:Zimbabwe .
+
+ent:UnitedStates a kgmm:Country ;
+    rdfs:label "United States"@en ;
+    skos:altLabel "US"@en .
+
+ent:China a kgmm:Country ;
+    rdfs:label "China"@en ;
+    kgmm:coOccursWith ent:China_GraphiteExportControls,
+        ent:Cobalt,
+        ent:Copper,
+        ent:DRCongo,
+        ent:ElectricCar,
+        ent:ElectricVehicle,
+        ent:EuropeanUnion,
+        ent:Graphite,
+        ent:IEA,
+        ent:India,
+        ent:Indonesia,
+        ent:Japan,
+        ent:LFP,
+        ent:LGES,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Manganese,
+        ent:NCA,
+        ent:NMC,
+        ent:Nickel,
+        ent:PHEV,
+        ent:Panasonic,
+        ent:Recycling,
+        ent:SKOn,
+        ent:SamsungSDI,
+        ent:SodiumIon,
+        ent:SolidState,
+        ent:SouthKorea,
+        ent:Tesla,
+        ent:UnitedStates,
+        ent:Zimbabwe ;
+    kgmm:producesMineral ent:Graphite .
+
+ent:ElectricVehicle a kgmm:VehicleType ;
+    rdfs:label "electric vehicle"@en ;
+    kgmm:coOccursWith ent:EuropeanUnion,
+        ent:Graphite,
+        ent:IEA,
+        ent:India,
+        ent:Indonesia,
+        ent:Japan,
+        ent:LFP,
+        ent:LGES,
+        ent:Lithium,
+        ent:LithiumIon,
+        ent:Manganese,
+        ent:NCA,
+        ent:NMC,
+        ent:Nickel,
+        ent:PHEV,
+        ent:Panasonic,
+        ent:Recycling,
+        ent:SKOn,
+        ent:SodiumIon,
+        ent:SolidState,
+        ent:SouthKorea,
+        ent:Tesla,
+        ent:UnitedStates ;
+    skos:altLabel "EV"@en .
+

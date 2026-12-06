@@ -1,0 +1,5 @@
+entity_id,label,type,note
+DRC_CobaltExportBan,DRC cobalt export ban and quota,Policy,"Larangan ekspor kobalt DRC Februari 2025, diganti kuota ekspor Oktober 2025"
+Indonesia_NickelOreExportBan,Indonesia nickel ore export ban,Policy,Larangan ekspor bijih nikel Indonesia sejak 2020
+China_GraphiteExportControls,China graphite export controls,Policy,Kontrol ekspor grafit China 2023 dan 2024
+Zimbabwe_LithiumOreExportBan,Zimbabwe lithium ore export ban,Policy,Larangan ekspor bijih litium Zimbabwe

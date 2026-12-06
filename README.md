@@ -53,8 +53,11 @@ Korpus mentah ada di `corpus/` (lihat `corpus/README.md`). PDF tidak di-commit, 
 pip install -r scripts/requirements.txt
 python scripts/extract_text.py     # task 5, menghasilkan data/structure.ttl dan data/text.ttl
 python scripts/extract_images.py   # task 6, render 78 visual + cache anotasi VLM menjadi data/image.ttl
+python scripts/extract_entities.py # task 7, menghasilkan data/entity.ttl
+python scripts/enrich_wikidata.py  # task 13, menghasilkan data/enrichment.ttl (--offline pakai cache)
 python scripts/check_data.py       # validasi semua file di data/
 python scripts/validate_shacl.py   # validasi struktur dan relasi gabungan data
+python scripts/check_integration.py  # task 9, uji gabung semua file data
 ```
 
 ## Struktur dan kepemilikan folder
@@ -98,7 +101,7 @@ Aturan lengkap (prefix, pola URI, format API) ada di `CONTRACT.md`.
 | POST | `/api/admin/reload` | Jalan, muat ulang data mode memory |
 | POST | `/api/sparql` | Jalan, SELECT dan ASK saja, maksimal 1000 baris |
 | GET | `/api/sparql/examples` | Jalan, contoh query dari `backend/app/features/sparql/examples/` dan `ontology/queries/` |
-| GET | `/api/search?q=` | Belum (501) |
+| GET | `/api/search?q=&type=&limit=` | Jalan, cari entitas (label, alias) dan potongan teks, tabel, caption |
 | GET | `/api/entity/{id}` | Jalan: atribut, koneksi, bukti teks/visual dan sumber PDF |
 | POST | `/api/qa` | Belum (501) |
 

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { api, API_URL } from "@/lib/api";
 import styles from "./entity.module.css";
+import { entityApiPath } from "./entity-id";
 
 type Term = { type: string; value: string; datatype?: string; "xml:lang"?: string };
 type Evidence = { asset: string; type: string; caption?: string; text?: string; description?: string;
@@ -48,7 +49,7 @@ export default function EntityView({ id }: { id: string }) {
   useEffect(() => {
     let active = true;
     setData(null); setError(""); setLoading(true);
-    api<Entity>(`/api/entity/${encodeURIComponent(id)}`).then((result) => {
+    api<Entity>(entityApiPath(id)).then((result) => {
       if (!active) return;
       if (result.ok) setData(result.data); else setError(result.error);
       setLoading(false);
