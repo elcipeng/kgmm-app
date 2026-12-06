@@ -72,9 +72,9 @@ Entitas yang disebut di teks pakai `kgmm:mentions`. `mentions` dan `depicts` sam
 
 Bagian ini bisa jadi bahan slide untuk menunjukkan pemakaian materi OWL.
 
-## Usulan aturan URI untuk CONTRACT.md
+## Aturan URI
 
-Namespace masih placeholder `example.org` dan baru final setelah CONTRACT.md disepakati. Pola ID mengikuti `numbered_assets.csv` dan `entities_seed.csv` supaya data semua orang langsung nyambung.
+Namespace `example.org` dipertahankan untuk versi proyek ini sesuai `CONTRACT.md`. Pola ID mengikuti `numbered_assets.csv` dan `entities_seed.csv` supaya data semua orang langsung nyambung.
 
 | Prefix | Namespace | Untuk |
 |---|---|---|
@@ -115,7 +115,7 @@ Contoh CQ4 menemukan jalur CATL ke CMOC ke DRC ke kebijakan larangan ekspor ke c
 
 ## Pertanyaan terbuka untuk kelompok
 
-1. Namespace final dan nama prefix, diputuskan di CONTRACT.md.
+1. Namespace dan nama prefix sudah ditetapkan di `CONTRACT.md`.
 2. Satuan TextChunk, per paragraf atau per jumlah token. Usulan per paragraf.
 3. Isi tabel titik warna (BSET Table 1.2, 1.4, 1.5) diisi manual atau lewat VLM.
 4. Relasi domain sekarang baru sembilan. Tambahan relasi sebaiknya diusulkan Aydin setelah lihat hasil ekstraksi entitas, lalu disepakati dulu sebelum dipakai.
