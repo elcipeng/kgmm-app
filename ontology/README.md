@@ -7,7 +7,7 @@ Kelompok AYDBELDAYTIN · PIC Justin · 01/12/2026 · Status draft v0.1, menunggu
 | File | Isi |
 |---|---|
 | `ontology.ttl` | Ontologi OWL (class, property, aturan reasoning) |
-| `../data/sample.ttl` | Contoh data kecil dari korpus untuk menguji ontologi, bukan data final |
+| `sample_data.ttl` | Contoh data kecil untuk menguji ontologi, bukan data final dan tidak di-load ke triplestore |
 | `queries/` | Query SPARQL CQ1 sampai CQ5 dan cek rujukan tanpa target |
 | `cek_ontologi.py` | Parse, reasoning OWL RL, jalankan semua query, cek pelanggaran disjoint |
 

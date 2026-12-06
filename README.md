@@ -45,9 +45,20 @@ python scripts/load_fuseki.py
 
 Lalu ubah `STORE_MODE=fuseki` di `.env` dan restart backend. UI Fuseki ada di `http://localhost:3030`.
 
+## Data
+
+Korpus mentah ada di `corpus/` (lihat `corpus/README.md`). PDF tidak di-commit, unduh dulu dengan `powershell -File scripts\download_corpus.ps1` atau salin manual ke `corpus/pdf/`.
+
+```bash
+pip install -r scripts/requirements.txt
+python scripts/extract_text.py     # task 5, menghasilkan data/structure.ttl dan data/text.ttl
+python scripts/check_data.py       # validasi semua file di data/
+```
+
 ## Struktur dan kepemilikan folder
 
 ```
+corpus/                   korpus mentah dari task 1    (Abid)
 ontology/                 ontologi + query cq          (Justin, ubah lewat kesepakatan)
 data/                     satu file .ttl per pemilik   (lihat data/README.md)
 scripts/                  cek data, load ke fuseki     (Justin)

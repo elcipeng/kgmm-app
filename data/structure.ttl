@@ -1,0 +1,665 @@
+@prefix corpus: <http://example.org/kgmm/corpus/> .
+@prefix kgmm: <http://example.org/kgmm/ontology#> .
+@prefix kgr: <http://example.org/kgmm/resource/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kgr:BSET2024_ch1 a kgmm:Chapter ;
+    kgmm:sectionNumber "1" ;
+    kgmm:title "Battery demand and supply" .
+
+kgr:BSET2024_ch2 a kgmm:Chapter ;
+    kgmm:sectionNumber "2" ;
+    kgmm:title "Outlook for battery demand and supply" .
+
+kgr:BSET2024_p112 a kgmm:Page ;
+    kgmm:pageNumber "112"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p113 a kgmm:Page ;
+    kgmm:pageNumber "113"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p114 a kgmm:Page ;
+    kgmm:pageNumber "114"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p115 a kgmm:Page ;
+    kgmm:pageNumber "115"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p116 a kgmm:Page ;
+    kgmm:pageNumber "116"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p117 a kgmm:Page ;
+    kgmm:pageNumber "117"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p118 a kgmm:Page ;
+    kgmm:pageNumber "118"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p119 a kgmm:Page ;
+    kgmm:pageNumber "119"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p120 a kgmm:Page ;
+    kgmm:pageNumber "120"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p22 a kgmm:Page ;
+    kgmm:pageNumber "22"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p23 a kgmm:Page ;
+    kgmm:pageNumber "23"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p24 a kgmm:Page ;
+    kgmm:pageNumber "24"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p25 a kgmm:Page ;
+    kgmm:pageNumber "25"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p26 a kgmm:Page ;
+    kgmm:pageNumber "26"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p27 a kgmm:Page ;
+    kgmm:pageNumber "27"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p28 a kgmm:Page ;
+    kgmm:pageNumber "28"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p29 a kgmm:Page ;
+    kgmm:pageNumber "29"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p30 a kgmm:Page ;
+    kgmm:pageNumber "30"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p31 a kgmm:Page ;
+    kgmm:pageNumber "31"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p47 a kgmm:Page ;
+    kgmm:pageNumber "47"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p48 a kgmm:Page ;
+    kgmm:pageNumber "48"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p49 a kgmm:Page ;
+    kgmm:pageNumber "49"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p50 a kgmm:Page ;
+    kgmm:pageNumber "50"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p51 a kgmm:Page ;
+    kgmm:pageNumber "51"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p52 a kgmm:Page ;
+    kgmm:pageNumber "52"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p57 a kgmm:Page ;
+    kgmm:pageNumber "57"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p58 a kgmm:Page ;
+    kgmm:pageNumber "58"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p59 a kgmm:Page ;
+    kgmm:pageNumber "59"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p60 a kgmm:Page ;
+    kgmm:pageNumber "60"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p61 a kgmm:Page ;
+    kgmm:pageNumber "61"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p62 a kgmm:Page ;
+    kgmm:pageNumber "62"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p63 a kgmm:Page ;
+    kgmm:pageNumber "63"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p64 a kgmm:Page ;
+    kgmm:pageNumber "64"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p65 a kgmm:Page ;
+    kgmm:pageNumber "65"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p73 a kgmm:Page ;
+    kgmm:pageNumber "73"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p74 a kgmm:Page ;
+    kgmm:pageNumber "74"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p75 a kgmm:Page ;
+    kgmm:pageNumber "75"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p76 a kgmm:Page ;
+    kgmm:pageNumber "76"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p77 a kgmm:Page ;
+    kgmm:pageNumber "77"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p78 a kgmm:Page ;
+    kgmm:pageNumber "78"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p79 a kgmm:Page ;
+    kgmm:pageNumber "79"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p80 a kgmm:Page ;
+    kgmm:pageNumber "80"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p81 a kgmm:Page ;
+    kgmm:pageNumber "81"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p82 a kgmm:Page ;
+    kgmm:pageNumber "82"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p83 a kgmm:Page ;
+    kgmm:pageNumber "83"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p84 a kgmm:Page ;
+    kgmm:pageNumber "84"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:BSET2024_p85 a kgmm:Page ;
+    kgmm:pageNumber "85"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:BSET2024 .
+
+kgr:GCMO2026_ch1 a kgmm:Chapter ;
+    kgmm:sectionNumber "1" ;
+    kgmm:title "Market review" .
+
+kgr:GCMO2026_ch2 a kgmm:Chapter ;
+    kgmm:sectionNumber "2" ;
+    kgmm:title "Outlook for key minerals" .
+
+kgr:GCMO2026_p138 a kgmm:Page ;
+    kgmm:pageNumber "138"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p139 a kgmm:Page ;
+    kgmm:pageNumber "139"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p140 a kgmm:Page ;
+    kgmm:pageNumber "140"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p141 a kgmm:Page ;
+    kgmm:pageNumber "141"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p142 a kgmm:Page ;
+    kgmm:pageNumber "142"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p143 a kgmm:Page ;
+    kgmm:pageNumber "143"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p144 a kgmm:Page ;
+    kgmm:pageNumber "144"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p145 a kgmm:Page ;
+    kgmm:pageNumber "145"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p146 a kgmm:Page ;
+    kgmm:pageNumber "146"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p147 a kgmm:Page ;
+    kgmm:pageNumber "147"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p148 a kgmm:Page ;
+    kgmm:pageNumber "148"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p149 a kgmm:Page ;
+    kgmm:pageNumber "149"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p150 a kgmm:Page ;
+    kgmm:pageNumber "150"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p151 a kgmm:Page ;
+    kgmm:pageNumber "151"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p152 a kgmm:Page ;
+    kgmm:pageNumber "152"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p153 a kgmm:Page ;
+    kgmm:pageNumber "153"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p154 a kgmm:Page ;
+    kgmm:pageNumber "154"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p155 a kgmm:Page ;
+    kgmm:pageNumber "155"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p156 a kgmm:Page ;
+    kgmm:pageNumber "156"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p157 a kgmm:Page ;
+    kgmm:pageNumber "157"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p158 a kgmm:Page ;
+    kgmm:pageNumber "158"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p159 a kgmm:Page ;
+    kgmm:pageNumber "159"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p160 a kgmm:Page ;
+    kgmm:pageNumber "160"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p161 a kgmm:Page ;
+    kgmm:pageNumber "161"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p162 a kgmm:Page ;
+    kgmm:pageNumber "162"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p163 a kgmm:Page ;
+    kgmm:pageNumber "163"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p164 a kgmm:Page ;
+    kgmm:pageNumber "164"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p165 a kgmm:Page ;
+    kgmm:pageNumber "165"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p166 a kgmm:Page ;
+    kgmm:pageNumber "166"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p167 a kgmm:Page ;
+    kgmm:pageNumber "167"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p168 a kgmm:Page ;
+    kgmm:pageNumber "168"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p169 a kgmm:Page ;
+    kgmm:pageNumber "169"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p170 a kgmm:Page ;
+    kgmm:pageNumber "170"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p171 a kgmm:Page ;
+    kgmm:pageNumber "171"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p172 a kgmm:Page ;
+    kgmm:pageNumber "172"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p173 a kgmm:Page ;
+    kgmm:pageNumber "173"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p20 a kgmm:Page ;
+    kgmm:pageNumber "20"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p21 a kgmm:Page ;
+    kgmm:pageNumber "21"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p22 a kgmm:Page ;
+    kgmm:pageNumber "22"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p23 a kgmm:Page ;
+    kgmm:pageNumber "23"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p58 a kgmm:Page ;
+    kgmm:pageNumber "58"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p59 a kgmm:Page ;
+    kgmm:pageNumber "59"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p60 a kgmm:Page ;
+    kgmm:pageNumber "60"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p61 a kgmm:Page ;
+    kgmm:pageNumber "61"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p62 a kgmm:Page ;
+    kgmm:pageNumber "62"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p63 a kgmm:Page ;
+    kgmm:pageNumber "63"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GCMO2026_p64 a kgmm:Page ;
+    kgmm:pageNumber "64"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GCMO2026 .
+
+kgr:GEVO2026_ch5 a kgmm:Chapter ;
+    kgmm:sectionNumber "5" ;
+    kgmm:title "Trends in electric vehicle batteries" .
+
+kgr:GEVO2026_ch7 a kgmm:Chapter ;
+    kgmm:sectionNumber "7" ;
+    kgmm:title "Trends in manufacturing and trade" .
+
+kgr:GEVO2026_ch9 a kgmm:Chapter ;
+    kgmm:sectionNumber "9" ;
+    kgmm:title "EV and battery outlook" .
+
+kgr:GEVO2026_p100 a kgmm:Page ;
+    kgmm:pageNumber "100"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p101 a kgmm:Page ;
+    kgmm:pageNumber "101"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p102 a kgmm:Page ;
+    kgmm:pageNumber "102"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p143 a kgmm:Page ;
+    kgmm:pageNumber "143"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p144 a kgmm:Page ;
+    kgmm:pageNumber "144"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p145 a kgmm:Page ;
+    kgmm:pageNumber "145"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p146 a kgmm:Page ;
+    kgmm:pageNumber "146"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p147 a kgmm:Page ;
+    kgmm:pageNumber "147"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p148 a kgmm:Page ;
+    kgmm:pageNumber "148"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p149 a kgmm:Page ;
+    kgmm:pageNumber "149"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p150 a kgmm:Page ;
+    kgmm:pageNumber "150"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p209 a kgmm:Page ;
+    kgmm:pageNumber "209"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p210 a kgmm:Page ;
+    kgmm:pageNumber "210"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p220 a kgmm:Page ;
+    kgmm:pageNumber "220"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p221 a kgmm:Page ;
+    kgmm:pageNumber "221"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p222 a kgmm:Page ;
+    kgmm:pageNumber "222"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p223 a kgmm:Page ;
+    kgmm:pageNumber "223"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p224 a kgmm:Page ;
+    kgmm:pageNumber "224"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p225 a kgmm:Page ;
+    kgmm:pageNumber "225"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p226 a kgmm:Page ;
+    kgmm:pageNumber "226"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p92 a kgmm:Page ;
+    kgmm:pageNumber "92"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p93 a kgmm:Page ;
+    kgmm:pageNumber "93"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p94 a kgmm:Page ;
+    kgmm:pageNumber "94"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p95 a kgmm:Page ;
+    kgmm:pageNumber "95"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p96 a kgmm:Page ;
+    kgmm:pageNumber "96"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p97 a kgmm:Page ;
+    kgmm:pageNumber "97"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p98 a kgmm:Page ;
+    kgmm:pageNumber "98"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026_p99 a kgmm:Page ;
+    kgmm:pageNumber "99"^^xsd:positiveInteger ;
+    kgmm:pageOf kgr:GEVO2026 .
+
+kgr:GEVO2026 a kgmm:Document ;
+    kgmm:catalogRecord corpus:GEVO2026 ;
+    kgmm:contains kgr:GEVO2026_ch5,
+        kgr:GEVO2026_ch7,
+        kgr:GEVO2026_ch9,
+        kgr:GEVO2026_p100,
+        kgr:GEVO2026_p101,
+        kgr:GEVO2026_p102,
+        kgr:GEVO2026_p143,
+        kgr:GEVO2026_p144,
+        kgr:GEVO2026_p145,
+        kgr:GEVO2026_p146,
+        kgr:GEVO2026_p147,
+        kgr:GEVO2026_p148,
+        kgr:GEVO2026_p149,
+        kgr:GEVO2026_p150,
+        kgr:GEVO2026_p209,
+        kgr:GEVO2026_p210,
+        kgr:GEVO2026_p220,
+        kgr:GEVO2026_p221,
+        kgr:GEVO2026_p222,
+        kgr:GEVO2026_p223,
+        kgr:GEVO2026_p224,
+        kgr:GEVO2026_p225,
+        kgr:GEVO2026_p226,
+        kgr:GEVO2026_p92,
+        kgr:GEVO2026_p93,
+        kgr:GEVO2026_p94,
+        kgr:GEVO2026_p95,
+        kgr:GEVO2026_p96,
+        kgr:GEVO2026_p97,
+        kgr:GEVO2026_p98,
+        kgr:GEVO2026_p99 ;
+    kgmm:docId "GEVO2026" ;
+    kgmm:title "Global EV Outlook 2026" .
+
+kgr:BSET2024 a kgmm:Document ;
+    kgmm:catalogRecord corpus:BSET2024 ;
+    kgmm:contains kgr:BSET2024_ch1,
+        kgr:BSET2024_ch2,
+        kgr:BSET2024_p112,
+        kgr:BSET2024_p113,
+        kgr:BSET2024_p114,
+        kgr:BSET2024_p115,
+        kgr:BSET2024_p116,
+        kgr:BSET2024_p117,
+        kgr:BSET2024_p118,
+        kgr:BSET2024_p119,
+        kgr:BSET2024_p120,
+        kgr:BSET2024_p22,
+        kgr:BSET2024_p23,
+        kgr:BSET2024_p24,
+        kgr:BSET2024_p25,
+        kgr:BSET2024_p26,
+        kgr:BSET2024_p27,
+        kgr:BSET2024_p28,
+        kgr:BSET2024_p29,
+        kgr:BSET2024_p30,
+        kgr:BSET2024_p31,
+        kgr:BSET2024_p47,
+        kgr:BSET2024_p48,
+        kgr:BSET2024_p49,
+        kgr:BSET2024_p50,
+        kgr:BSET2024_p51,
+        kgr:BSET2024_p52,
+        kgr:BSET2024_p57,
+        kgr:BSET2024_p58,
+        kgr:BSET2024_p59,
+        kgr:BSET2024_p60,
+        kgr:BSET2024_p61,
+        kgr:BSET2024_p62,
+        kgr:BSET2024_p63,
+        kgr:BSET2024_p64,
+        kgr:BSET2024_p65,
+        kgr:BSET2024_p73,
+        kgr:BSET2024_p74,
+        kgr:BSET2024_p75,
+        kgr:BSET2024_p76,
+        kgr:BSET2024_p77,
+        kgr:BSET2024_p78,
+        kgr:BSET2024_p79,
+        kgr:BSET2024_p80,
+        kgr:BSET2024_p81,
+        kgr:BSET2024_p82,
+        kgr:BSET2024_p83,
+        kgr:BSET2024_p84,
+        kgr:BSET2024_p85 ;
+    kgmm:docId "BSET2024" ;
+    kgmm:title "Batteries and Secure Energy Transitions" .
+
+kgr:GCMO2026 a kgmm:Document ;
+    kgmm:catalogRecord corpus:GCMO2026 ;
+    kgmm:contains kgr:GCMO2026_ch1,
+        kgr:GCMO2026_ch2,
+        kgr:GCMO2026_p138,
+        kgr:GCMO2026_p139,
+        kgr:GCMO2026_p140,
+        kgr:GCMO2026_p141,
+        kgr:GCMO2026_p142,
+        kgr:GCMO2026_p143,
+        kgr:GCMO2026_p144,
+        kgr:GCMO2026_p145,
+        kgr:GCMO2026_p146,
+        kgr:GCMO2026_p147,
+        kgr:GCMO2026_p148,
+        kgr:GCMO2026_p149,
+        kgr:GCMO2026_p150,
+        kgr:GCMO2026_p151,
+        kgr:GCMO2026_p152,
+        kgr:GCMO2026_p153,
+        kgr:GCMO2026_p154,
+        kgr:GCMO2026_p155,
+        kgr:GCMO2026_p156,
+        kgr:GCMO2026_p157,
+        kgr:GCMO2026_p158,
+        kgr:GCMO2026_p159,
+        kgr:GCMO2026_p160,
+        kgr:GCMO2026_p161,
+        kgr:GCMO2026_p162,
+        kgr:GCMO2026_p163,
+        kgr:GCMO2026_p164,
+        kgr:GCMO2026_p165,
+        kgr:GCMO2026_p166,
+        kgr:GCMO2026_p167,
+        kgr:GCMO2026_p168,
+        kgr:GCMO2026_p169,
+        kgr:GCMO2026_p170,
+        kgr:GCMO2026_p171,
+        kgr:GCMO2026_p172,
+        kgr:GCMO2026_p173,
+        kgr:GCMO2026_p20,
+        kgr:GCMO2026_p21,
+        kgr:GCMO2026_p22,
+        kgr:GCMO2026_p23,
+        kgr:GCMO2026_p58,
+        kgr:GCMO2026_p59,
+        kgr:GCMO2026_p60,
+        kgr:GCMO2026_p61,
+        kgr:GCMO2026_p62,
+        kgr:GCMO2026_p63,
+        kgr:GCMO2026_p64 ;
+    kgmm:docId "GCMO2026" ;
+    kgmm:title "Global Critical Minerals Outlook 2026" .
+

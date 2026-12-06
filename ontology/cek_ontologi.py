@@ -4,7 +4,7 @@ from rdflib import Graph, Namespace, RDF, RDFS, OWL
 import owlrl
 base=os.path.dirname(os.path.abspath(__file__))
 def load():
-    g=Graph(); g.parse(f"{base}/ontology.ttl"); g.parse(f"{base}/../data/sample.ttl"); return g
+    g=Graph(); g.parse(f"{base}/ontology.ttl"); g.parse(f"{base}/sample_data.ttl"); return g
 def short(x): return None if x is None else str(x).split('/')[-1].split('#')[-1]
 for mode in ["tanpa reasoning","dengan OWL RL"]:
     g=load()

@@ -2,13 +2,15 @@
 
 Satu file per pemilik, jangan edit file milik orang lain.
 
-| File | PIC | Isi |
-|---|---|---|
-| `structure.ttl` | Justin | Document, Chapter, Page |
-| `text.ttl` | Justin | TextChunk, Table, TableRow, rujukan teks |
-| `image.ttl` | Belva | Chart, Diagram, Image, depicts |
-| `entity.ttl` | Aydin | DomainEntity, mentions, coOccursWith, Assertion |
-| `enrichment.ttl` | Aydin | owl:sameAs, skos:closeMatch, atribut Wikidata |
-| `sample.ttl` | Justin | Contoh kecil untuk tes, dihapus kalau data asli sudah lengkap |
+| File | PIC | Isi | Cara dibuat |
+|---|---|---|---|
+| `catalog.ttl` | Abid | Metadata korpus (DCAT, Dublin Core) | Disalin dari hasil task 1 |
+| `structure.ttl` | Justin | Document, Chapter, Page | `python scripts/extract_text.py` |
+| `text.ttl` | Justin | TextChunk, Table, TableRow, rujukan teks ke gambar dan tabel | `python scripts/extract_text.py` |
+| `image.ttl` | Belva | Chart, Diagram, Image, depicts | |
+| `entity.ttl` | Aydin | DomainEntity, mentions, coOccursWith, Assertion | |
+| `enrichment.ttl` | Aydin | owl:sameAs, skos:closeMatch, atribut Wikidata | |
+
+`structure.ttl` dan `text.ttl` jangan diedit manual, ubah scriptnya lalu jalankan ulang.
 
 Semua file wajib lolos `python scripts/check_data.py` sebelum PR.
