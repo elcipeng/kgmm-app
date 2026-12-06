@@ -52,9 +52,11 @@ Korpus mentah ada di `corpus/` (lihat `corpus/README.md`). PDF tidak di-commit, 
 ```bash
 pip install -r scripts/requirements.txt
 python scripts/extract_text.py     # task 5, menghasilkan data/structure.ttl dan data/text.ttl
+python scripts/extract_images.py   # task 6, render 78 visual + cache anotasi VLM menjadi data/image.ttl
 python scripts/extract_entities.py # task 7, menghasilkan data/entity.ttl
 python scripts/enrich_wikidata.py  # task 13, menghasilkan data/enrichment.ttl (--offline pakai cache)
 python scripts/check_data.py       # validasi semua file di data/
+python scripts/validate_shacl.py   # validasi struktur dan relasi gabungan data
 python scripts/check_integration.py  # task 9, uji gabung semua file data
 ```
 
@@ -100,8 +102,24 @@ Aturan lengkap (prefix, pola URI, format API) ada di `CONTRACT.md`.
 | POST | `/api/sparql` | Jalan, SELECT dan ASK saja, maksimal 1000 baris |
 | GET | `/api/sparql/examples` | Jalan, contoh query dari `backend/app/features/sparql/examples/` dan `ontology/queries/` |
 | GET | `/api/search?q=&type=&limit=` | Jalan, cari entitas (label, alias) dan potongan teks, tabel, caption |
-| GET | `/api/entity/{id}` | Belum (501) |
+| GET | `/api/entity/{id}` | Jalan: atribut, koneksi, bukti teks/visual dan sumber PDF |
 | POST | `/api/qa` | Belum (501) |
+
+Entity View dapat dibuka di `/entity`. Panduan menjalankan dan memeriksanya ada di
+[`docs/ENTITY_CHECK.md`](docs/ENTITY_CHECK.md). Endpoint bukti gambar berada di
+`/api/entity/assets/{path}` dan PDF di `/api/entity/source/{docId}`.
+
+Anotasi 78 visual disimpan di `corpus/visual_annotations.json`; membuat ulang RDF
+tidak membutuhkan API key. Untuk visual baru, gunakan `--render-only`, tinjau crop,
+lalu anotasi dengan VLM atau endpoint `--vlm-url ... --model ...`. Caption asli
+terpisah dari deskripsi AI. Inventaris crop tanpa nomor ada di
+`corpus/unnumbered_visuals.csv`. PNG hasil render berada di `assets/figures/`
+(diabaikan Git) dan dapat dibuat ulang dari PDF yang cocok checksum manifest.
+
+Saat `data/entity.ttl` belum tersedia, validasi SHACL penuh melaporkan target
+`depicts` yang belum memiliki tipe entitas. Untuk pemeriksaan parsial saja:
+`python scripts/validate_shacl.py --allow-incomplete`. Opsi ini tetap menolak
+struktur aset yang salah dan target yang secara eksplisit memiliki kelas salah.
 
 ## Sumber data
 

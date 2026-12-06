@@ -9,6 +9,9 @@ STORE_MODE = os.getenv("STORE_MODE", "memory")
 FUSEKI_URL = os.getenv("FUSEKI_URL", "http://localhost:3030/kgmm")
 ONTOLOGY_DIR = ROOT / "ontology"
 DATA_DIR = ROOT / "data"
+CORS_ORIGINS = [origin.strip() for origin in os.getenv(
+    "CORS_ORIGINS", "http://localhost:3000,http://localhost:3001,http://127.0.0.1:3000,http://127.0.0.1:3001"
+).split(",") if origin.strip()]
 
 PREFIXES = """PREFIX kgmm: <http://example.org/kgmm/ontology#>
 PREFIX kgr: <http://example.org/kgmm/resource/>

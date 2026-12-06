@@ -10,7 +10,7 @@ from app.features.qa.router import router as qa_router
 app = FastAPI(title="KGMM API")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=config.CORS_ORIGINS,
     allow_methods=["*"],
     allow_headers=["*"],
 )
