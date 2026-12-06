@@ -1,0 +1,7 @@
+# ringkasan isi graf, jumlah instance per class
+SELECT ?kelas (COUNT(?s) AS ?jumlah) WHERE {
+  ?s a ?kelas .
+  FILTER(STRSTARTS(STR(?kelas), STR(kgmm:)))
+}
+GROUP BY ?kelas
+ORDER BY DESC(?jumlah)

@@ -1,0 +1,8 @@
+# bab tiap dokumen beserta jumlah potongan teks di dalamnya
+SELECT ?doc ?bab ?judul (COUNT(?chunk) AS ?jumlah_chunk) WHERE {
+  ?d a kgmm:Document ; kgmm:docId ?doc ; kgmm:contains ?ch .
+  ?ch a kgmm:Chapter ; kgmm:sectionNumber ?bab ; kgmm:title ?judul ; kgmm:contains ?chunk .
+  ?chunk a kgmm:TextChunk .
+}
+GROUP BY ?doc ?bab ?judul
+ORDER BY ?doc ?bab

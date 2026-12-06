@@ -94,7 +94,8 @@ Aturan lengkap (prefix, pola URI, format API) ada di `CONTRACT.md`.
 |---|---|---|
 | GET | `/api/health` | Jalan |
 | POST | `/api/admin/reload` | Jalan, muat ulang data mode memory |
-| POST | `/api/sparql` | Jalan, query baca saja |
+| POST | `/api/sparql` | Jalan, SELECT dan ASK saja, maksimal 1000 baris |
+| GET | `/api/sparql/examples` | Jalan, contoh query dari `backend/app/features/sparql/examples/` dan `ontology/queries/` |
 | GET | `/api/search?q=` | Belum (501) |
 | GET | `/api/entity/{id}` | Belum (501) |
 | POST | `/api/qa` | Belum (501) |

@@ -11,7 +11,8 @@ def _memory_graph() -> Graph:
     global _graph
     if _graph is None:
         g = Graph()
-        for f in [*sorted(config.ONTOLOGY_DIR.glob("*.ttl")), *sorted(config.DATA_DIR.glob("*.ttl"))]:
+        # sample_data.ttl di folder ontology sengaja tidak ikut dimuat
+        for f in [config.ONTOLOGY_DIR / "ontology.ttl", *sorted(config.DATA_DIR.glob("*.ttl"))]:
             g.parse(f)
         _graph = g
     return _graph

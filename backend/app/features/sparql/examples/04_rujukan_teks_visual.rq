@@ -1,0 +1,7 @@
+# teks yang merujuk gambar atau tabel bernomor, lengkap dengan halaman asalnya
+SELECT ?doc ?halaman ?chunk ?target ?metode WHERE {
+  ?link a kgmm:VisualTextualLink ; kgmm:linkSource ?chunk ; kgmm:linkTarget ?target ; kgmm:linkMethod ?metode .
+  ?chunk kgmm:onPage ?p .
+  ?p kgmm:pageNumber ?halaman ; kgmm:pageOf/kgmm:docId ?doc .
+}
+ORDER BY ?doc ?halaman

@@ -1,0 +1,8 @@
+# cari potongan teks yang menyebut kata tertentu, ganti "cobalt" sesuai kebutuhan
+SELECT ?doc ?halaman ?chunk ?teks WHERE {
+  ?chunk a kgmm:TextChunk ; kgmm:textContent ?teks ; kgmm:onPage ?p .
+  ?p kgmm:pageNumber ?halaman ; kgmm:pageOf/kgmm:docId ?doc .
+  FILTER(CONTAINS(LCASE(?teks), "cobalt"))
+}
+ORDER BY ?doc ?halaman
+LIMIT 20
