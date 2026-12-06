@@ -1,0 +1,28 @@
+.page { display: grid; gap: 22px; }
+.page h1 { margin: 10px 0; font-size: 30px; }
+.page h2 { margin-top: 0; font-size: 21px; }
+.page h3 { margin: 10px 0 18px; line-height: 1.5; }
+.page a { color: var(--primary); }
+.page a:hover { text-decoration: underline; }
+.back { width: fit-content; }
+.eyebrow { font-size: 12px; letter-spacing: .1em; font-weight: 700; color: var(--muted); }
+.uri { display: block; overflow-wrap: anywhere; font-size: 13px; color: var(--muted); }
+.tags, .tabs, .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.tags span { border: 1px solid var(--border); padding: 5px 9px; border-radius: 20px; font-size: 12px; }
+.tabs { padding-top: 18px; border-top: 1px solid var(--border); }
+.notice { padding: 14px; background: #fff8e7; border-left: 3px solid #dba527; line-height: 1.6; }
+.scroll { overflow-x: auto; }
+.page table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.page th, .page td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); padding: 12px 10px; overflow-wrap: anywhere; max-width: 520px; }
+.page th { color: var(--muted); font-size: 12px; }
+.evidence { display: grid; gap: 18px; }
+.visual { max-width: 100%; max-height: 560px; object-fit: contain; display: block; margin: auto; }
+.generated { background: #eef4ff; padding: 14px; border-radius: 8px; }
+.generated p { margin-bottom: 0; line-height: 1.7; }
+.page blockquote { margin: 16px 0; border-left: 3px solid var(--border); padding-left: 16px; line-height: 1.7; white-space: pre-wrap; }
+.meta { font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
+.form label { display: block; margin-bottom: 8px; font-weight: 600; }
+.form div { display: flex; gap: 10px; }
+.form input { flex: 1; min-width: 0; padding: 12px; border: 1px solid var(--border); border-radius: 7px; font: inherit; }
+.form button { padding: 12px 18px; background: var(--primary); color: white; border: 0; border-radius: 7px; font: inherit; cursor: pointer; }
+@media (max-width: 600px) { .form div { flex-direction: column; } .page h1 { font-size: 25px; } }
