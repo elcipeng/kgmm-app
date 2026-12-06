@@ -7,7 +7,7 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-# namespace masih placeholder, final ikut CONTRACT.md
+# namespace versi proyek ini ditetapkan di CONTRACT.md
 
 <http://example.org/kgmm/ontology>
     a owl:Ontology ;
