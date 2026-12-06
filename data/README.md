@@ -8,9 +8,11 @@ Satu file per pemilik, jangan edit file milik orang lain.
 | `structure.ttl` | Justin | Document, Chapter, Page | `python scripts/extract_text.py` |
 | `text.ttl` | Justin | TextChunk, Table, TableRow, rujukan teks ke gambar dan tabel | `python scripts/extract_text.py` |
 | `image.ttl` | Belva | Chart, Diagram, Image, depicts | |
-| `entity.ttl` | Aydin | DomainEntity, mentions, coOccursWith, Assertion | |
-| `enrichment.ttl` | Aydin | owl:sameAs, skos:closeMatch, atribut Wikidata | |
+| `entity.ttl` | Aydin | DomainEntity, mentions, coOccursWith, relasi domain, Assertion | `python scripts/extract_entities.py` |
+| `enrichment.ttl` | Aydin | owl:sameAs, skos:closeMatch, atribut Wikidata | `python scripts/enrich_wikidata.py` (atau `--offline` dari cache) |
 
-`structure.ttl` dan `text.ttl` jangan diedit manual, ubah scriptnya lalu jalankan ulang.
+`structure.ttl`, `text.ttl`, `entity.ttl`, dan `enrichment.ttl` jangan diedit manual, ubah script atau aturannya lalu jalankan ulang.
+
+`entity.ttl` membaca file data anggota lain (teks, tabel, caption dan `depicts` dari `image.ttl`), jadi jalankan ulang `extract_entities.py` setiap kali `text.ttl` atau `image.ttl` berubah.
 
 Semua file wajib lolos `python scripts/check_data.py` sebelum PR.

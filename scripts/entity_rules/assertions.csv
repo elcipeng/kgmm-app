@@ -1,0 +1,34 @@
+subject,predicate,object,evidence,quote
+CATL,investsIn,CMOC,BSET2024_p64_T3,"CATL also announce d in November 2022 a 25% stake worth USD 3.7 billion in CMOC, the second-largest cobalt producer in DRC"
+CMOC,operatesIn,DRCongo,BSET2024_p64_T3,"CMOC, the second-largest cobalt producer in DRC"
+CMOC,producesMineral,Cobalt,BSET2024_p64_T3,"CMOC, the second-largest cobalt producer in DRC"
+CMOC,producesMineral,Cobalt,GCMO2026_p161_T1,"CMOC's cobalt production was up 0.3% year-on-year"
+Glencore,operatesIn,DRCongo,GCMO2026_p158_T1,"a potential 40% stake acquisition in Glencore's DRC assets"
+Glencore,producesMineral,Cobalt,GCMO2026_p161_T1,"For 2026, CMOC received 31 200 tonnes of the total quota of 96 000 tonnes, including the DRC's strategic quota to be distributed by ARECOMS to projects of national strategic importance, while Glencore received 22 800 tonnes."
+Huayou,operatesIn,Zimbabwe,GCMO2026_p142_T1,Huayou factory in Zimbabwe.
+DRCongo,producesMineral,Cobalt,BSET2024_p58_T2,Democratic Republic of the Congo (DRC) accounts for 65% of the global cobalt production
+Australia,producesMineral,Lithium,BSET2024_p58_T2,Australia produces almost 45% of the world's lithium
+Indonesia,producesMineral,Nickel,BSET2024_p63_T2,"The mining of nickel, cobalt and graphite is dominated by Indonesia, the Democratic Republic of the Congo and China respectively."
+DRCongo,producesMineral,Cobalt,BSET2024_p63_T2,"The mining of nickel, cobalt and graphite is dominated by Indonesia, the Democratic Republic of the Congo and China respectively."
+China,producesMineral,Graphite,BSET2024_p63_T2,"The mining of nickel, cobalt and graphite is dominated by Indonesia, the Democratic Republic of the Congo and China respectively."
+DRC_CobaltExportBan,enactedBy,DRCongo,GCMO2026_p156_T1,"the DRC implemented an export ban on"
+DRC_CobaltExportBan,enactedBy,DRCongo,GEVO2026_p94_T2,the Democratic Republic of the Congo's (DRC) temporary export ban announced in late February 2025
+DRC_CobaltExportBan,affects,Cobalt,GCMO2026_p156_T1,The cobalt market is expected to shift into deficit from 2026 due to DRC export restrictions
+DRC_CobaltExportBan,affects,Cobalt,GEVO2026_p94_T2,"Cobalt prices also doubled over the past year, principally following the Democratic Republic of the Congo's (DRC) temporary export ban announced in late February 2025"
+Indonesia_NickelOreExportBan,enactedBy,Indonesia,BSET2024_p117_T2,the Indonesian government prohibited exports of nickel ore
+Indonesia_NickelOreExportBan,affects,Nickel,BSET2024_p117_T2,the Indonesian government prohibited exports of nickel ore
+China_GraphiteExportControls,enactedBy,China,BSET2024_p117_T2,China strengthened export controls on graphite
+China_GraphiteExportControls,affects,Graphite,BSET2024_p117_T2,China strengthened export controls on graphite
+China_GraphiteExportControls,enactedBy,China,GCMO2026_p168_T1,Following the introduction of export controls on natural and synthetic graphite in 2023 and 2024
+China_GraphiteExportControls,affects,Graphite,GCMO2026_p168_T1,Following the introduction of export controls on natural and synthetic graphite in 2023 and 2024
+Zimbabwe_LithiumOreExportBan,enactedBy,Zimbabwe,GCMO2026_p140_T2,overseas bans on ore exports by Zimbabwe
+Zimbabwe_LithiumOreExportBan,affects,Lithium,GCMO2026_p140_T2,"Lithium prices rebounded sharply in early 2026, with lithium carbonate prices nearly doubling over a short period to about USD 20 000 per tonne of lithium carbonate equivalent. This reflected tightening upstream supply conditions caused by overseas bans on ore exports by Zimbabwe"
+NMC,requiresMineral,Nickel,BSET2024_p26_T5,"NMC 111 has equal parts of nickel, manganese and cobalt."
+NMC,requiresMineral,Manganese,BSET2024_p26_T5,"NMC 111 has equal parts of nickel, manganese and cobalt."
+NMC,requiresMineral,Cobalt,BSET2024_p26_T5,"NMC 111 has equal parts of nickel, manganese and cobalt."
+NMC,requiresMineral,Lithium,BSET2024_p25_T2,lithium nickel manganese cobalt oxide (NMC)
+NCA,requiresMineral,Lithium,BSET2024_p25_T2,lithium nickel cobalt aluminium oxide (NCA)
+NCA,requiresMineral,Nickel,BSET2024_p25_T2,lithium nickel cobalt aluminium oxide (NCA)
+NCA,requiresMineral,Cobalt,BSET2024_p25_T2,lithium nickel cobalt aluminium oxide (NCA)
+LFP,requiresMineral,Lithium,BSET2024_p25_T2,lithium iron phosphate (LFP)
+LFP,isChemistryOf,LithiumIon,BSET2024_p119_T1,LFP batteries are significantly less expensive than other variants of lithium-ion batteries.

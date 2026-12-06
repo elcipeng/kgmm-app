@@ -1,0 +1,9363 @@
+{
+ "endpoint": "https://www.wikidata.org/w/api.php",
+ "names": [
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q826700"
+   },
+   "label": {
+    "type": "literal",
+    "value": "International Energy Agency",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "autonomous intergovernmental organisation",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q826700"
+   },
+   "label": {
+    "type": "literal",
+    "value": "International Energy Agency",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "autonomous intergovernmental organisation",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "IEA",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q826700"
+   },
+   "label": {
+    "type": "literal",
+    "value": "International Energy Agency",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "autonomous intergovernmental organisation",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "iea.org",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "label": {
+    "type": "literal",
+    "value": "People's Republic of China",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "label": {
+    "type": "literal",
+    "value": "People's Republic of China",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Red China",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "label": {
+    "type": "literal",
+    "value": "People's Republic of China",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "PR China",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "label": {
+    "type": "literal",
+    "value": "People's Republic of China",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Communist China",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "label": {
+    "type": "literal",
+    "value": "People's Republic of China",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "China PR",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "label": {
+    "type": "literal",
+    "value": "People's Republic of China",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "cn",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "label": {
+    "type": "literal",
+    "value": "People's Republic of China",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "The PRC",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "label": {
+    "type": "literal",
+    "value": "People's Republic of China",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "P.R.C.",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "label": {
+    "type": "literal",
+    "value": "People's Republic of China",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "the People's Republic of China",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "the States",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "the United States of America",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "US of America",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "the US",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "the U.S.",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "the US of A",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "U.S. of America",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "the US of America",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "the USA",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "the U.S.A.",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "the U.S. of A",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "US of A",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "the U.S. of America",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "the United States",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Merica",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Murica",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "U. S.",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "U. S. A.",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "United States of America",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "label": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country located primarily in North America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "'Murica",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "label": {
+    "type": "literal",
+    "value": "European Union",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "political and economic union of 27 European states",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "label": {
+    "type": "literal",
+    "value": "India",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South Asia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "label": {
+    "type": "literal",
+    "value": "India",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Republic of India",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "label": {
+    "type": "literal",
+    "value": "India",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Bharatvarsh",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "label": {
+    "type": "literal",
+    "value": "India",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Hindustan",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "label": {
+    "type": "literal",
+    "value": "India",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Bharata",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "label": {
+    "type": "literal",
+    "value": "India",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Hindoostan",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "label": {
+    "type": "literal",
+    "value": "India",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Indostan",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "label": {
+    "type": "literal",
+    "value": "India",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Bharat Ganarajya",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "label": {
+    "type": "literal",
+    "value": "India",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Al Hind",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "label": {
+    "type": "literal",
+    "value": "India",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Tianzhu",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "label": {
+    "type": "literal",
+    "value": "India",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Tenjiku",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Indonesia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "island country in Southeast Asia and Oceania",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Indonesia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "island country in Southeast Asia and Oceania",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Republic of Indonesia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Indonesia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "island country in Southeast Asia and Oceania",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "id",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Japan",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "island country in East Asia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Japan",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "island country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "State of Japan",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Japan",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "island country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Land of the Rising Sun",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Japan",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "island country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Nippon-koku",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Japan",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "island country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Nihon-koku",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Japan",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "island country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Iapan",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Japan",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "island country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Iapon",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Japan",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "island country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Land of Rising Sun",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "label": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "label": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Republic of Korea",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "label": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Rep. Korea",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "label": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "S. Korea",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "label": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Korea Republic",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "label": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Hanguk",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "label": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Daehan Minguk",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "label": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Daehanminguk",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "label": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Korea (South)",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "label": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Choson",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "label": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in East Asia",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Silla",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Democratic Republic of the Congo",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Central Africa",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Democratic Republic of the Congo",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Central Africa",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "DRC",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Democratic Republic of the Congo",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Central Africa",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "DR Congo",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Democratic Republic of the Congo",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Central Africa",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Democratic Republic of Congo",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Democratic Republic of the Congo",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Central Africa",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "cd",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Democratic Republic of the Congo",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Central Africa",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Dem. Republic of the Congo",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Democratic Republic of the Congo",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Central Africa",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Dem. Republic of Congo",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Democratic Republic of the Congo",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Central Africa",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Dem. Rep. Congo",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Democratic Republic of the Congo",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Central Africa",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Congo (Kinshasa)",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Democratic Republic of the Congo",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Central Africa",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "COD",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Democratic Republic of the Congo",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Central Africa",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "D.R.C.",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Australia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Oceania",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Australia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Oceania",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Commonwealth of Australia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Australia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Oceania",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Straya",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Australia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Oceania",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Aussieland",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Australia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Oceania",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Oz",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Australia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Oceania",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Stralia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Australia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Oceania",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "New Holland",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Australia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Oceania",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "New Hollandia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Australia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Oceania",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Nova Hollandia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Australia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Oceania",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Down Under",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Australia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Oceania",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Stria",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Australia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Oceania",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "The Commonwealth of Australia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Australia",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in Oceania",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "'Straya",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Chile",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South America",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Chile",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Republic of Chile",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Chile",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "CHI",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Argentina",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South America",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Argentina",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Argentine Republic",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Argentina",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Republic of Argentina",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Argentina",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "country in South America",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Republica Argentina",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Zimbabwe",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "sovereign state in southern Africa",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Zimbabwe",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "sovereign state in southern Africa",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Republic of Zimbabwe",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Zimbabwe",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "sovereign state in southern Africa",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Southern Rhodesia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Zimbabwe",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "sovereign state in southern Africa",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Rhodesia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Zimbabwe",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "sovereign state in southern Africa",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Zimbabwe Rhodesia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18653563"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Contemporary Amperex Technology Co. Limited",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "Chinese battery company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18653563"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Contemporary Amperex Technology Co. Limited",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "Chinese battery company",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "CATL",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18653563"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Contemporary Amperex Technology Co. Limited",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "Chinese battery company",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Contemporary Amperex Technology Ltd",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "Chinese battery and electric vehicles manufacturer",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "Chinese battery and electric vehicles manufacturer",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "BYD Company Limited",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "Chinese battery and electric vehicles manufacturer",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Build Your Dreams",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q109464416"
+   },
+   "label": {
+    "type": "literal",
+    "value": "LG Energy Solution",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "South Korean battery maker",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Panasonic Holdings Corporation",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "Japanese multinational electronics corporation",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Panasonic Holdings Corporation",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "Japanese multinational electronics corporation",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Panasonic",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Panasonic Holdings Corporation",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "Japanese multinational electronics corporation",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Panasonic Holdings",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Panasonic Holdings Corporation",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "Japanese multinational electronics corporation",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Matsushita Electric Industrial Co., Ltd.",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Samsung SDI",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "South Korean company, manufacturer of screens, batteries, and electronics materials",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Samsung SDI",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "South Korean company, manufacturer of screens, batteries, and electronics materials",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Samsung SDI Co., Ltd.",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Samsung SDI",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "South Korean company, manufacturer of screens, batteries, and electronics materials",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Samsung SDI Co.",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Samsung SDI",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "South Korean company, manufacturer of screens, batteries, and electronics materials",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Samsung SDD Co.",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Samsung SDI",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "South Korean company, manufacturer of screens, batteries, and electronics materials",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Samsung Display Devices Co.， Ltd.",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Samsung SDI",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "South Korean company, manufacturer of screens, batteries, and electronics materials",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Samsung Display Devices",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Samsung SDI",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "South Korean company, manufacturer of screens, batteries, and electronics materials",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Samsung Displays",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Samsung SDI",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "South Korean company, manufacturer of screens, batteries, and electronics materials",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Samsung Digital Imaging Co., Ltd.",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Samsung SDI",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "South Korean company, manufacturer of screens, batteries, and electronics materials",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Samsung Digital Imaging",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Samsung SDI",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "South Korean company, manufacturer of screens, batteries, and electronics materials",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "SAMSUNG DISPLAY CO., LTD. (Gyeonggi-Do)",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q131187782"
+   },
+   "label": {
+    "type": "literal",
+    "value": "SK On",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "South Korean battery company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q478214"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Tesla",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "American automotive and clean energy company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Volkswagen Group",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "German automotive manufacturing conglomerate",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Volkswagen Group",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "German automotive manufacturing conglomerate",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Volkswagen Aktiengesellschaft",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Volkswagen Group",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "German automotive manufacturing conglomerate",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "VW AG",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Volkswagen Group",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "German automotive manufacturing conglomerate",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "VOLKSWAGEN AKTIENGESELLSCHAFT",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Volkswagen Group",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "German automotive manufacturing conglomerate",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "VW",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Volkswagen Group",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "German automotive manufacturing conglomerate",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Volkswagen",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Volkswagen Group",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "German automotive manufacturing conglomerate",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "VOLKSWAGEN AG",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Ford Motor Company",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "American multinational automotive company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Ford Motor Company",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "American multinational automotive company",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Ford Motor Corporation",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Ford Motor Company",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "American multinational automotive company",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "FoMoCo",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Ford Motor Company",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "American multinational automotive company",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Ford Motors",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30636714"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Zhejiang Huayou Cobalt",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "Chinese cobalt company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q169339"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Glencore",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "metals and minerals, and energy products company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q169339"
+   },
+   "label": {
+    "type": "literal",
+    "value": "Glencore",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "metals and minerals, and energy products company",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Glencore plc",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5099785"
+   },
+   "label": {
+    "type": "literal",
+    "value": "CMOC Group Limited",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "Chinese mining company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q568"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Li and atomic number 3",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q568"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Li and atomic number 3",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "element 3",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q744"
+   },
+   "label": {
+    "type": "literal",
+    "value": "nickel",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Ni and atomic number 28",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q744"
+   },
+   "label": {
+    "type": "literal",
+    "value": "nickel",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Ni and atomic number 28",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "element 28",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q744"
+   },
+   "label": {
+    "type": "literal",
+    "value": "nickel",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Ni and atomic number 28",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "nickel metal",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q740"
+   },
+   "label": {
+    "type": "literal",
+    "value": "cobalt",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Co and atomic number 27",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q740"
+   },
+   "label": {
+    "type": "literal",
+    "value": "cobalt",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Co and atomic number 27",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "₂₇Co",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q740"
+   },
+   "label": {
+    "type": "literal",
+    "value": "cobalt",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Co and atomic number 27",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Co",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q740"
+   },
+   "label": {
+    "type": "literal",
+    "value": "cobalt",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Co and atomic number 27",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "element 27",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5309"
+   },
+   "label": {
+    "type": "literal",
+    "value": "graphite",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "allotrope of carbon, mineral, substance",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5309"
+   },
+   "label": {
+    "type": "literal",
+    "value": "graphite",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "allotrope of carbon, mineral, substance",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "graphite-2H",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5309"
+   },
+   "label": {
+    "type": "literal",
+    "value": "graphite",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "allotrope of carbon, mineral, substance",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "graphite-3R",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5309"
+   },
+   "label": {
+    "type": "literal",
+    "value": "graphite",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "allotrope of carbon, mineral, substance",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "black lead",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5309"
+   },
+   "label": {
+    "type": "literal",
+    "value": "graphite",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "allotrope of carbon, mineral, substance",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "mineral carbon",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5309"
+   },
+   "label": {
+    "type": "literal",
+    "value": "graphite",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "allotrope of carbon, mineral, substance",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "plumbago",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5309"
+   },
+   "label": {
+    "type": "literal",
+    "value": "graphite",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "allotrope of carbon, mineral, substance",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "silver graphite",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5309"
+   },
+   "label": {
+    "type": "literal",
+    "value": "graphite",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "allotrope of carbon, mineral, substance",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Silver graphite",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q753"
+   },
+   "label": {
+    "type": "literal",
+    "value": "copper",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Cu and atomic number 29",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q753"
+   },
+   "label": {
+    "type": "literal",
+    "value": "copper",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Cu and atomic number 29",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "29Cu",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q753"
+   },
+   "label": {
+    "type": "literal",
+    "value": "copper",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Cu and atomic number 29",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "CU-7",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q753"
+   },
+   "label": {
+    "type": "literal",
+    "value": "copper",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Cu and atomic number 29",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Tatum-T",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q753"
+   },
+   "label": {
+    "type": "literal",
+    "value": "copper",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Cu and atomic number 29",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "element 29",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q753"
+   },
+   "label": {
+    "type": "literal",
+    "value": "copper",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Cu and atomic number 29",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Paragard T 380A",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q753"
+   },
+   "label": {
+    "type": "literal",
+    "value": "copper",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element with symbol Cu and atomic number 29",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Cu",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q731"
+   },
+   "label": {
+    "type": "literal",
+    "value": "manganese",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element, symbol Mn and atomic number 25",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q731"
+   },
+   "label": {
+    "type": "literal",
+    "value": "manganese",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "chemical element, symbol Mn and atomic number 25",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "element 25",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q901551"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium iron phosphate battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "type of Li-ion battery using LiFePO₄",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q901551"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium iron phosphate battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "type of Li-ion battery using LiFePO₄",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "LiFePO₄ battery",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q901551"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium iron phosphate battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "type of Li-ion battery using LiFePO₄",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "LFP battery",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q901551"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium iron phosphate battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "type of Li-ion battery using LiFePO₄",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "LiFePO₄ cell",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q901551"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium iron phosphate battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "type of Li-ion battery using LiFePO₄",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "LFP cell",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q901551"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium iron phosphate battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "type of Li-ion battery using LiFePO₄",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "LFP",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q901551"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium iron phosphate battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "type of Li-ion battery using LiFePO₄",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "LiFePO4 battery",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q901551"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium iron phosphate battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "type of Li-ion battery using LiFePO₄",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "LiFePO4 cell",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q22668727"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium nickel manganese cobalt oxides",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "mixed metal oxides of lithium, nickel, manganese and cobalt, used for storing ions in lithium-ion batteries",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q22668727"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium nickel manganese cobalt oxides",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "mixed metal oxides of lithium, nickel, manganese and cobalt, used for storing ions in lithium-ion batteries",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Li-NMC",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q22668727"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium nickel manganese cobalt oxides",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "mixed metal oxides of lithium, nickel, manganese and cobalt, used for storing ions in lithium-ion batteries",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "LNMC",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q22668727"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium nickel manganese cobalt oxides",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "mixed metal oxides of lithium, nickel, manganese and cobalt, used for storing ions in lithium-ion batteries",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "NMC",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q22668727"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium nickel manganese cobalt oxides",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "mixed metal oxides of lithium, nickel, manganese and cobalt, used for storing ions in lithium-ion batteries",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "NCM",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q86728773"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium nickel cobalt aluminium oxides",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "group of chemical compounds",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q391088"
+   },
+   "label": {
+    "type": "literal",
+    "value": "sodium-ion battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "type of rechargeable battery",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q391088"
+   },
+   "label": {
+    "type": "literal",
+    "value": "sodium-ion battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "type of rechargeable battery",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "sodium-ion rechargeable battery",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q391088"
+   },
+   "label": {
+    "type": "literal",
+    "value": "sodium-ion battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "type of rechargeable battery",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Na-ion battery",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q391088"
+   },
+   "label": {
+    "type": "literal",
+    "value": "sodium-ion battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "type of rechargeable battery",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Na-ion",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q7557794"
+   },
+   "label": {
+    "type": "literal",
+    "value": "solid-state battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "battery that uses both solid electrodes and solid electrolytes",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2822895"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium-ion battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "rechargeable battery type",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2822895"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium-ion battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "rechargeable battery type",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "LIB",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2822895"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium-ion battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "rechargeable battery type",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "lithium-ion rechargeable battery",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2822895"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium-ion battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "rechargeable battery type",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "lithium-ion cell",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2822895"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium-ion battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "rechargeable battery type",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "li-ion battery",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2822895"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium-ion battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "rechargeable battery type",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "li-ion cell",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2822895"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium-ion battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "rechargeable battery type",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "Li-ion",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2822895"
+   },
+   "label": {
+    "type": "literal",
+    "value": "lithium-ion battery",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "rechargeable battery type",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "lithium ion battery",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q13629441"
+   },
+   "label": {
+    "type": "literal",
+    "value": "electric vehicle",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "vehicle propelled by one or more electric motors",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q13629441"
+   },
+   "label": {
+    "type": "literal",
+    "value": "electric vehicle",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "vehicle propelled by one or more electric motors",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "EV",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q13629441"
+   },
+   "label": {
+    "type": "literal",
+    "value": "electric vehicle",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "vehicle propelled by one or more electric motors",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "electrically-powered vehicle",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q193692"
+   },
+   "label": {
+    "type": "literal",
+    "value": "electric car",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "automobile propelled by an electric motor using energy stored in rechargeable batteries",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q193692"
+   },
+   "label": {
+    "type": "literal",
+    "value": "electric car",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "automobile propelled by an electric motor using energy stored in rechargeable batteries",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "all-electric car",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q193692"
+   },
+   "label": {
+    "type": "literal",
+    "value": "electric car",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "automobile propelled by an electric motor using energy stored in rechargeable batteries",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "electrically-powered automobile",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q193692"
+   },
+   "label": {
+    "type": "literal",
+    "value": "electric car",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "automobile propelled by an electric motor using energy stored in rechargeable batteries",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "battery-electric car",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q193692"
+   },
+   "label": {
+    "type": "literal",
+    "value": "electric car",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "automobile propelled by an electric motor using energy stored in rechargeable batteries",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "electric automobile",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1076882"
+   },
+   "label": {
+    "type": "literal",
+    "value": "battery electric vehicle",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "vehicle using only rechargeable electric batteries as energy source",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1076882"
+   },
+   "label": {
+    "type": "literal",
+    "value": "battery electric vehicle",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "vehicle using only rechargeable electric batteries as energy source",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "BEV",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1076882"
+   },
+   "label": {
+    "type": "literal",
+    "value": "battery electric vehicle",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "vehicle using only rechargeable electric batteries as energy source",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "battery-only electric vehicle",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1076882"
+   },
+   "label": {
+    "type": "literal",
+    "value": "battery electric vehicle",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "vehicle using only rechargeable electric batteries as energy source",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "BOEV",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1076882"
+   },
+   "label": {
+    "type": "literal",
+    "value": "battery electric vehicle",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "vehicle using only rechargeable electric batteries as energy source",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "all-electric vehicle",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1076882"
+   },
+   "label": {
+    "type": "literal",
+    "value": "battery electric vehicle",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "vehicle using only rechargeable electric batteries as energy source",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "battery-powered vehicle",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1483388"
+   },
+   "label": {
+    "type": "literal",
+    "value": "plug-in hybrid",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "vehicle containing an internal combustion engine and one or more electric engines whose battery can be recharged from an external electric power source",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1483388"
+   },
+   "label": {
+    "type": "literal",
+    "value": "plug-in hybrid",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "vehicle containing an internal combustion engine and one or more electric engines whose battery can be recharged from an external electric power source",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "PHEV",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1483388"
+   },
+   "label": {
+    "type": "literal",
+    "value": "plug-in hybrid",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "vehicle containing an internal combustion engine and one or more electric engines whose battery can be recharged from an external electric power source",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "PHV",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1483388"
+   },
+   "label": {
+    "type": "literal",
+    "value": "plug-in hybrid",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "vehicle containing an internal combustion engine and one or more electric engines whose battery can be recharged from an external electric power source",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "plug-in hybrid electric vehicle",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q810941"
+   },
+   "label": {
+    "type": "literal",
+    "value": "battery recycling",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "recycling process",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q810941"
+   },
+   "label": {
+    "type": "literal",
+    "value": "battery recycling",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "recycling process",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "recycling of batteries",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q810941"
+   },
+   "label": {
+    "type": "literal",
+    "value": "battery recycling",
+    "xml:lang": "en"
+   },
+   "desc": {
+    "type": "literal",
+    "value": "recycling process",
+    "xml:lang": "en"
+   },
+   "alias": {
+    "type": "literal",
+    "value": "electric battery recycling",
+    "xml:lang": "en"
+   }
+  }
+ ],
+ "facts": [
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q826700"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q245065"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "intergovernmental organization",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q826700"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q142"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "France",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q826700"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q90"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Paris",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q826700"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2940373"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Carré Suffren",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q826700"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1974-11-18",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q826700"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.iea.org/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q826700"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/IEA%20International%20Energy%20Agency%20Map.png"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3624078"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "sovereign state",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6256"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "People's Republic of China",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1949-10-01",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://english.www.gov.cn/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.gov.cn/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P36"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q956"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Beijing",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P30"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q48"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Asia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P297"
+   },
+   "value": {
+    "type": "literal",
+    "value": "CN"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1082"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1404890000",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Badaling%20China%20Great-Wall-of-China-01.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3624078"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "sovereign state",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6256"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1784-05-12",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P36"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q61"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Washington, D.C.",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P30"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q49"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "North America",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P297"
+   },
+   "value": {
+    "type": "literal",
+    "value": "US"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1082"
+   },
+   "value": {
+    "type": "literal",
+    "value": "340110988",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/United%20States%20-%20Location%20Map%20(2013)%20-%20USA%20-%20UNOCHA.svg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q4120211"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "regional organization",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q120121699"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "political economic union",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1335818"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "supranational union",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q170156"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "confederation",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1072012"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "internationality",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q239"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Brussels",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1842"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Luxembourg",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6602"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Strasbourg",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1993-11-01",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://european-union.europa.eu/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P36"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q239"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Brussels",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P36"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6602"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Strasbourg",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P30"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q46"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Europe",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1082"
+   },
+   "value": {
+    "type": "literal",
+    "value": "450380320",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q458"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1082"
+   },
+   "value": {
+    "type": "literal",
+    "value": "445891011",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6256"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3624078"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "sovereign state",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "India",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1947-08-15",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://india.gov.in/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P36"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q987"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "New Delhi",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P30"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q48"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Asia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P297"
+   },
+   "value": {
+    "type": "literal",
+    "value": "IN"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1082"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1326093247",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q668"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/India-locator-map-blank.svg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3624078"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "sovereign state",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q11815167"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "archipelagic state",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1520223"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "constitutional republic",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q112099"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "island country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6256"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Indonesia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1945-08-17",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://indonesia.go.id"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P36"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3630"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Jakarta",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P30"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q48"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Asia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P297"
+   },
+   "value": {
+    "type": "literal",
+    "value": "ID"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1082"
+   },
+   "value": {
+    "type": "literal",
+    "value": "275439000",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q252"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Indonesian%20Culture.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3624078"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "sovereign state",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q112099"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "island country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6256"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Japan",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1947-05-03",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P36"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1490"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Tokyo",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P30"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q48"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Asia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P297"
+   },
+   "value": {
+    "type": "literal",
+    "value": "JP"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1082"
+   },
+   "value": {
+    "type": "literal",
+    "value": "123802000",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Satellite%20image%20of%20Japan%20in%20May%202003.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3624078"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "sovereign state",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1520223"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "constitutional republic",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6256"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1948-08-15",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.korea.go.kr/main"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.korea.net/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P36"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q8684"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Seoul",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P30"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q48"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Asia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P297"
+   },
+   "value": {
+    "type": "literal",
+    "value": "KR"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1082"
+   },
+   "value": {
+    "type": "literal",
+    "value": "51466201",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/South%20Korea%20-%20Location%20Map%20(2013)%20-%20KOR%20-%20UNOCHA.svg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3624078"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "sovereign state",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6256"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Democratic Republic of the Congo",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1960-06-30",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P36"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3838"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Kinshasa",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P30"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q15"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Africa",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P297"
+   },
+   "value": {
+    "type": "literal",
+    "value": "CD"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q974"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1082"
+   },
+   "value": {
+    "type": "literal",
+    "value": "105789731",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3624078"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "sovereign state",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q43702"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "federation",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6256"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Australia",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1901-01-01",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.australia.gov.au/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P36"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3114"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Canberra",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P30"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q55643"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Oceania",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P297"
+   },
+   "value": {
+    "type": "literal",
+    "value": "AU"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1082"
+   },
+   "value": {
+    "type": "literal",
+    "value": "27614411",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q408"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Australia%20satellite%20plane.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3624078"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "sovereign state",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6256"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6266"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "nation",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5255892"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "democratic republic",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1323642"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "transcontinental country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Chile",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1810-09-18",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.gob.cl/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P36"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2887"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Santiago",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P30"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "South America",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P297"
+   },
+   "value": {
+    "type": "literal",
+    "value": "CL"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1082"
+   },
+   "value": {
+    "type": "literal",
+    "value": "19458000",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q298"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Macizo%20Paine%20al%20Amanecer%20Torres%20del%20Paine.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3624078"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "sovereign state",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6256"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6266"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "nation",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q10551526"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "confessional state",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q140892892"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "country sometimes considered transcontinental",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Argentina",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1816-07-09",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.argentina.gob.ar/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P36"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1486"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Buenos Aires",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P30"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "South America",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P297"
+   },
+   "value": {
+    "type": "literal",
+    "value": "AR"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1082"
+   },
+   "value": {
+    "type": "literal",
+    "value": "47327407",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q414"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Argentina.svg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q7270"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "republic",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3624078"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "sovereign state",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q123480"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "landlocked country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6256"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "country",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Zimbabwe",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1980-04-18",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.zim.gov.zw/index.php/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P36"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3921"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Harare",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P30"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q15"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Africa",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P297"
+   },
+   "value": {
+    "type": "literal",
+    "value": "ZW"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1082"
+   },
+   "value": {
+    "type": "literal",
+    "value": "15178979",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q954"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Zimbabwe%20-%20Location%20Map%20(2013)%20-%20ZWE%20-%20UNOCHA.svg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18653563"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q4830453"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "business",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18653563"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21980538"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "commercial organization",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18653563"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q136675338"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "manufacturing company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18653563"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "People's Republic of China",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18653563"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q68919"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Ningde",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18653563"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "2011",
+    "datatype": "http://www.w3.org/2001/XMLSchema#gYear"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18653563"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.catl.com"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18653563"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q99529212"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "battery industry",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18653563"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/CATL,%20IAA%202024,%20Hanover%20(P1190827).jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q4830453"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "business",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6881511"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "enterprise",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q891723"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "public company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q778575"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "conglomerate",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "People's Republic of China",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q15174"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Shenzhen",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1995-02-10",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.bydglobal.com/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q190117"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "automotive industry",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q73768396"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "consumer electronics industry",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q99529212"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "battery industry",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2608329"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/BYD%20Company%20Limited%20headquarters%2001.png"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q109464416"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q4830453"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "business",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q109464416"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q109464416"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q8684"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Seoul",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q109464416"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.lgensol.com"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q109464416"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q99529212"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "battery industry",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q891723"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "public company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q161726"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "multinational corporation",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q4830453"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "business",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6881511"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "enterprise",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q11294827"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "camera manufacturer",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q17"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Japan",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q496080"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Kadoma",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1918-03-13",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://holdings.panasonic/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2986369"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "semiconductor industry",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q11650"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "electronics",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q212920"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "home appliance",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q941594"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "video game industry",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q53247"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/PanasonicHeadquarters.JPG"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q4830453"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "business",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6881511"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "enterprise",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q891723"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "public company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q18459"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Yongin",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1970-01-20",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.samsungsdi.co.kr"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q99529212"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "battery industry",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q21120876"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/OLED%20Display.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q131187782"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q4830453"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "business",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q131187782"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q884"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "South Korea",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q478214"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q167037"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "corporation",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q478214"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q6881511"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "enterprise",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q478214"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q4830453"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "business",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q478214"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q801"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Israel",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q478214"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q16559"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Austin",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q478214"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "2003-07-01",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q478214"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.tesla.com/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q478214"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q190117"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "automotive industry",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q478214"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q15847894"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "solar industry",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q478214"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q99529212"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "battery industry",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q478214"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Gigafactory%20Texas%20Building%201%20June%202022.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q161726"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "multinational corporation",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q778575"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "conglomerate",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q4830453"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "business",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q786820"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "automobile manufacturer",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q891723"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "public company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q183"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Germany",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q3014"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Wolfsburg",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1937-05-28",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.volkswagenag.com/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.volkswagenag.com/de.html"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.volkswagenag.com/en.html"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q190117"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "automotive industry",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q156578"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/VW%20Werk%20Altes%20Heizkraftwerk%20WB%20edit.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q786820"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "automobile manufacturer",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q4830453"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "business",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q891723"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "public company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q219577"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "holding company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q43229"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "organization",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "United States",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q430464"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Dearborn",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1903-06-16",
+    "datatype": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.ford.com"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q190117"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "automotive industry",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44294"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/FordGlassHouse.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30636714"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q783794"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30636714"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "People's Republic of China",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30636714"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "2002",
+    "datatype": "http://www.w3.org/2001/XMLSchema#gYear"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30636714"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://en.huayou.com"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q30636714"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44497"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "mining",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q169339"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q4830453"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "business",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q169339"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q891723"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "public company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q169339"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q783794"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q169339"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q39"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Switzerland",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q169339"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q64087"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Baar",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q169339"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1974",
+    "datatype": "http://www.w3.org/2001/XMLSchema#gYear"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q169339"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.glencore.com/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q169339"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1945600"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "mining industry",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q169339"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q29585707"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "security and commodity contracts brokerage",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q169339"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Glencore%20Headquarters%20in%20Baar,%20Switzerland.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5099785"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q891723"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "public company",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5099785"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P17"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q148"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "People's Republic of China",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5099785"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1199008"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Luanchuan County",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5099785"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q187136"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Luoyang",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5099785"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P159"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q43684"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "Henan",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5099785"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://en.cmoc.com/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5099785"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P856"
+   },
+   "value": {
+    "type": "uri",
+    "value": "https://www.cmoc.com/"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5099785"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P452"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q44497"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "mining",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q568"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q11344"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "chemical element",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q568"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1130479"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "lithophile element",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q568"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q11777618"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "active metal",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q568"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P246"
+   },
+   "value": {
+    "type": "literal",
+    "value": "Li"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q568"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1086"
+   },
+   "value": {
+    "type": "literal",
+    "value": "3",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q568"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Purified%20lithium%20in%20an%20ampoule%20under%20argon,%20dark%20background.png"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q744"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q11344"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "chemical element",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q744"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P246"
+   },
+   "value": {
+    "type": "literal",
+    "value": "Ni"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q744"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1086"
+   },
+   "value": {
+    "type": "literal",
+    "value": "28",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q744"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Electrolytic%20nickel.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q740"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q11344"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "chemical element",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q740"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P246"
+   },
+   "value": {
+    "type": "literal",
+    "value": "Co"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q740"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1086"
+   },
+   "value": {
+    "type": "literal",
+    "value": "27",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q740"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Kobalt%20electrolytic%20and%201cm3%20cube.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5309"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q12089225"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "mineral species",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q5309"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/GraphiteUSGOV.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q753"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q11344"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "chemical element",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q753"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2512777"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "simple substance",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q753"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1929547"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "chalcophile element",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q753"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P246"
+   },
+   "value": {
+    "type": "literal",
+    "value": "Cu"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q753"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1086"
+   },
+   "value": {
+    "type": "literal",
+    "value": "29",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q753"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Cuivre%20Michigan.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q731"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q11344"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "chemical element",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q731"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P246"
+   },
+   "value": {
+    "type": "literal",
+    "value": "Mn"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q731"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P1086"
+   },
+   "value": {
+    "type": "literal",
+    "value": "25",
+    "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q731"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Manganese%20electrolytic%20and%201cm3%20cube.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q901551"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q73060694"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "battery chemistry type",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q901551"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/CATL%20Lifepo4%20302Ah.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2822895"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q73060694"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "battery chemistry type",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2822895"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Lithium-Ionen-Accumulator.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q2822895"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Lithium-Ion%20Cell%20cylindric.JPG"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q13629441"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q334166"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "mode of transport",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q13629441"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Tram%20in%20Milan.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q13629441"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/EF65-1104.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q13629441"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/17-11-14-Fahrzeug-Glasgow%20RR79924.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q13629441"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/HelloCycling%20Station.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q13629441"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eviation%20Alice,%20Paris%20Air%20Show%202019,%20Le%20Bourget%20(SIAE8856).jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q193692"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P571"
+   },
+   "value": {
+    "type": "literal",
+    "value": "1835",
+    "datatype": "http://www.w3.org/2001/XMLSchema#gYear"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q193692"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Electric%20Car%20recharging.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1076882"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P31"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q140424465"
+   },
+   "valueLabel": {
+    "type": "literal",
+    "value": "type of vehicle",
+    "xml:lang": "en"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1076882"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Nissan%20LEAF%20got%20thirsty%20trimmed.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q1483388"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/2011%20Chevrolet%20Volt%202%20--%2004-21-2010.jpg"
+   }
+  },
+  {
+   "item": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/entity/Q810941"
+   },
+   "prop": {
+    "type": "uri",
+    "value": "http://www.wikidata.org/prop/direct/P18"
+   },
+   "value": {
+    "type": "uri",
+    "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Bebat%20battery%20mechanical%20sorting.jpg"
+   }
+  }
+ ],
+ "fetched": "2026-12-06"
+}
