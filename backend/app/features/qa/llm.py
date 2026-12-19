@@ -10,7 +10,7 @@ import httpx
 from .retrieval import Evidence
 
 BASE_URL = "https://generativelanguage.googleapis.com/v1beta/models"
-MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 LLM_MODE = os.getenv("QA_LLM", "auto").lower()  # auto atau off
 MAX_TOKENS = 8192
 TIMEOUT = float(os.getenv("QA_TIMEOUT", "60"))

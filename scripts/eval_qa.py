@@ -7,6 +7,7 @@ bagian c (opsional, --llm), jawaban gemini ber-sitasi dan kecocokan fakta kunci,
 jalankan dari root repo: python scripts/eval_qa.py [--llm]
 """
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import json
 import re
 import sys
@@ -123,21 +124,30 @@ def fact_hits(text: str, facts: list[str]) -> int:
     return sum(bool(re.search(f, text, re.I)) for f in facts)
 
 
+def ask_llm(g, r):
+    try:
+        return llm.ask(g["question"], r.evidence).segments
+    except llm.LlmUnavailable as exc:
+        return exc
+
+
 def part_c(results, use_llm: bool):
     title = "## C. Jawaban ber-sitasi (task 16)"
-    mode = "LLM (Gemini)" if use_llm else "mode tanpa LLM (ekstraktif)"
+    mode = f"LLM ({llm.MODEL})" if use_llm else "mode tanpa LLM (ekstraktif)"
     lines = [title, "", f"Mode: {mode}. Fakta kunci = potongan jawaban acuan yang muncul di jawaban.", "",
              "| ID | Fakta kunci | Sitasi dipakai | Sitasi valid |", "|---|---|---|---|"]
     tot_hit = tot = failed = 0
     answers = {}
+    if use_llm:
+        with ThreadPoolExecutor(3) as pool:
+            replies = dict(zip([g["id"] for g in GOLD], pool.map(lambda g: ask_llm(g, results[g["id"]]), GOLD)))
     for g in GOLD:
         r = results[g["id"]]
         if use_llm:
-            try:
-                segments = llm.ask(g["question"], r.evidence).segments
-            except llm.LlmUnavailable as exc:
-                print(f"[WARN] {g['id']}: {exc}")
-                lines.append(f"| {g['id']} | gagal: {exc} | - | - |")
+            segments = replies[g["id"]]
+            if isinstance(segments, llm.LlmUnavailable):
+                print(f"[WARN] {g['id']}: {segments}")
+                lines.append(f"| {g['id']} | gagal: {segments} | - | - |")
                 failed += 1
                 answers[g["id"]] = "(LLM gagal)"
                 continue
