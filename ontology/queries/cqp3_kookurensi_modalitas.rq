@@ -1,0 +1,19 @@
+# cq3 berparameter (task 8, abid), entitas yang muncul bersama entitas tertentu di aset yang sama,
+# dipisah teks/tabel vs visual, plus penanda apakah edge coOccursWith juga tercatat di graf
+PREFIX kgmm: <http://example.org/kgmm/ontology#>
+PREFIX ent: <http://example.org/kgmm/entity/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?lain ?label (COUNT(DISTINCT ?asetTeks) AS ?diTeks) (COUNT(DISTINCT ?asetVisual) AS ?diVisual)
+       (GROUP_CONCAT(DISTINCT ?doc; separator=", ") AS ?dokumen) (SAMPLE(?edge) AS ?adaEdgeCoOccurs) WHERE {
+  VALUES ?e { ent:CATL }
+  # mentions untuk teks/tabel, depicts untuk visual, keduanya turunan kgmm:hasEntity
+  ?aset (kgmm:mentions|kgmm:depicts) ?e , ?lain ;
+        (kgmm:onPage|^kgmm:hasRow/kgmm:onPage)/kgmm:pageOf/kgmm:docId ?doc .
+  FILTER(?lain != ?e && STRSTARTS(STR(?lain), STR(ent:)))
+  ?lain rdfs:label ?label .
+  BIND(EXISTS { ?e (kgmm:coOccursWith|^kgmm:coOccursWith) ?lain } AS ?edge)
+  OPTIONAL { ?aset a ?k1 . FILTER(?k1 IN (kgmm:TextChunk, kgmm:Table, kgmm:TableRow)) BIND(?aset AS ?asetTeks) }
+  OPTIONAL { ?aset a ?k2 . FILTER(?k2 IN (kgmm:Chart, kgmm:Diagram, kgmm:Image)) BIND(?aset AS ?asetVisual) }
+}
+GROUP BY ?lain ?label
+ORDER BY DESC(COUNT(DISTINCT ?aset))

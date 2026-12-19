@@ -1,0 +1,24 @@
+# cq4 berparameter (task 8, abid), multi-hop lintas dokumen:
+# perusahaan -investsIn-> target -operatesIn-> negara <-enactedBy- kebijakan -affects-> mineral yang diproduksi target
+# setiap hop membawa dokumen dan halaman buktinya lewat node Assertion
+PREFIX kgmm: <http://example.org/kgmm/ontology#>
+PREFIX ent: <http://example.org/kgmm/entity/>
+SELECT DISTINCT ?perusahaan ?target ?negara ?kebijakan ?mineral ?bukti1 ?bukti2 ?bukti3 WHERE {
+  VALUES ?perusahaan { ent:CATL }
+  ?perusahaan kgmm:investsIn ?target .
+  ?target kgmm:operatesIn ?negara ; kgmm:producesMineral ?mineral .
+  ?kebijakan kgmm:enactedBy ?negara ; kgmm:affects ?mineral .
+  ?a1 kgmm:assertSubject ?perusahaan ; kgmm:assertPredicate kgmm:investsIn ; kgmm:assertObject ?target ;
+      kgmm:evidence/kgmm:onPage ?p1 .
+  ?a2 kgmm:assertSubject ?target ; kgmm:assertPredicate kgmm:operatesIn ; kgmm:assertObject ?negara ;
+      kgmm:evidence/kgmm:onPage ?p2 .
+  ?a3 kgmm:assertSubject ?kebijakan ; kgmm:assertPredicate kgmm:affects ; kgmm:assertObject ?mineral ;
+      kgmm:evidence/kgmm:onPage ?p3 .
+  ?p1 kgmm:pageOf/kgmm:docId ?d1 ; kgmm:pageNumber ?n1 .
+  ?p2 kgmm:pageOf/kgmm:docId ?d2 ; kgmm:pageNumber ?n2 .
+  ?p3 kgmm:pageOf/kgmm:docId ?d3 ; kgmm:pageNumber ?n3 .
+  BIND(CONCAT(?d1, " hlm. ", STR(?n1)) AS ?bukti1)
+  BIND(CONCAT(?d2, " hlm. ", STR(?n2)) AS ?bukti2)
+  BIND(CONCAT(?d3, " hlm. ", STR(?n3)) AS ?bukti3)
+}
+ORDER BY ?bukti1 ?bukti3

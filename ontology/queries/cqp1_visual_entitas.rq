@@ -1,0 +1,21 @@
+# cq1 berparameter (task 8, abid), elemen visual yang menggambarkan entitas atau dijelaskan teks yang menyebutnya
+# ganti isi VALUES ?e untuk entitas lain, contoh { ent:SodiumIon } atau { ent:LFP ent:NMC }
+PREFIX kgmm: <http://example.org/kgmm/ontology#>
+PREFIX ent: <http://example.org/kgmm/entity/>
+SELECT ?e ?asset ?jenis ?nomor ?caption ?doc ?page (GROUP_CONCAT(DISTINCT ?jalur; separator=", ") AS ?via) WHERE {
+  VALUES ?e { ent:LFP }
+  VALUES ?jenis { kgmm:Chart kgmm:Diagram kgmm:Image }
+  {
+    ?asset kgmm:depicts ?e .
+    BIND("depicts" AS ?jalur)
+  } UNION {
+    # property path: teks yang menyebut entitas lalu menjelaskan atau merujuk visual
+    ?teks kgmm:mentions ?e ; (kgmm:explains|kgmm:refersToFigure) ?asset .
+    BIND("teks menjelaskan/merujuk" AS ?jalur)
+  }
+  ?asset a ?jenis ; kgmm:onPage/kgmm:pageNumber ?page ; kgmm:onPage/kgmm:pageOf/kgmm:docId ?doc .
+  OPTIONAL { ?asset kgmm:assetNumber ?nomor }
+  OPTIONAL { ?asset kgmm:caption ?caption }
+}
+GROUP BY ?e ?asset ?jenis ?nomor ?caption ?doc ?page
+ORDER BY ?doc ?page

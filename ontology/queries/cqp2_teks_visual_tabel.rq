@@ -1,0 +1,18 @@
+# cq2 berparameter (task 8, abid), teks yang merujuk tabel atau gambar, metode tautan, dan rujukan yang belum ditemukan
+# filter dokumen lewat VALUES ?doc, kosongkan baris VALUES untuk semua dokumen
+PREFIX kgmm: <http://example.org/kgmm/ontology#>
+SELECT ?doc ?page ?teks ?target ?jenis ?nomor ?metode ?rujukanTakDitemukan WHERE {
+  VALUES ?doc { "BSET2024" "GEVO2026" "GCMO2026" }
+  ?teks a kgmm:TextChunk ; kgmm:onPage ?p .
+  ?p kgmm:pageNumber ?page ; kgmm:pageOf/kgmm:docId ?doc .
+  {
+    ?teks (kgmm:refersToFigure|kgmm:refersToTable) ?target .
+    ?target a ?jenis .
+    FILTER(?jenis IN (kgmm:Table, kgmm:Chart, kgmm:Diagram, kgmm:Image))
+    OPTIONAL { ?target kgmm:assetNumber ?nomor }
+    OPTIONAL { ?l kgmm:linkSource ?teks ; kgmm:linkTarget ?target ; kgmm:linkMethod ?metode }
+  } UNION {
+    ?teks kgmm:unresolvedReference ?rujukanTakDitemukan .
+  }
+}
+ORDER BY ?doc ?page

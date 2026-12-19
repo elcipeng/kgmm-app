@@ -1,0 +1,28 @@
+# cq5 berparameter (task 8, abid), subgraf konteks untuk graphrag:
+# aset yang memuat entitas (hop 1), aset yang dirujuknya (hop 2), dan bukti fakta domain dari entitas
+# yang terjangkau 1-2 langkah relasi domain (property path dengan operator ? dan ^)
+PREFIX kgmm: <http://example.org/kgmm/ontology#>
+PREFIX ent: <http://example.org/kgmm/entity/>
+SELECT DISTINCT ?asset ?jenis ?hop ?doc ?page ?isi WHERE {
+  VALUES ?e { ent:CATL ent:Cobalt }
+  {
+    ?asset (kgmm:mentions|kgmm:depicts) ?e . BIND(1 AS ?hop)
+  } UNION {
+    ?x (kgmm:mentions|kgmm:depicts) ?e ; (kgmm:refersToFigure|kgmm:refersToTable|kgmm:explains) ?asset . BIND(2 AS ?hop)
+  } UNION {
+    ?e (kgmm:investsIn|^kgmm:investsIn|kgmm:operatesIn|^kgmm:operatesIn|kgmm:producesMineral|^kgmm:producesMineral|kgmm:enactedBy|^kgmm:enactedBy|kgmm:affects|^kgmm:affects)/(kgmm:investsIn|^kgmm:investsIn|kgmm:operatesIn|^kgmm:operatesIn|kgmm:producesMineral|^kgmm:producesMineral|kgmm:enactedBy|^kgmm:enactedBy|kgmm:affects|^kgmm:affects)? ?n .
+    ?asrt kgmm:assertSubject|kgmm:assertObject ?n ; kgmm:evidence ?asset .
+    FILTER NOT EXISTS { ?asrt kgmm:assertPredicate kgmm:coOccursWith }
+    BIND(3 AS ?hop)
+  }
+  ?asset a ?jenis ; (kgmm:onPage|^kgmm:hasRow/kgmm:onPage) ?p .
+  VALUES ?jenis { kgmm:TextChunk kgmm:Table kgmm:TableRow kgmm:Chart kgmm:Diagram kgmm:Image }
+  ?p kgmm:pageNumber ?page ; kgmm:pageOf/kgmm:docId ?doc .
+  # dokumen sumber menjangkau aset lewat contains transitif atau lewat baris tabel
+  FILTER EXISTS { ?d kgmm:docId ?doc . ?d kgmm:contains+|kgmm:contains+/kgmm:hasRow ?asset }
+  OPTIONAL { ?asset kgmm:textContent ?t }
+  OPTIONAL { ?asset kgmm:caption ?c }
+  BIND(SUBSTR(COALESCE(?c, ?t, ""), 1, 200) AS ?isi)
+}
+ORDER BY ?hop ?doc ?page
+LIMIT 200
