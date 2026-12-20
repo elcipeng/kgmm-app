@@ -116,7 +116,9 @@ FastAPI untuk body/path yang tidak memenuhi schema dapat berstatus 422.
 | GET `/api/entity/assets/{path}` | Path relatif `assets/` | Binary PNG/JPEG/WebP; 404 JSON jika file tak tersedia |
 | GET `/api/entity/source/{docId}` | ID dari manifest | PDF sumber; gunakan `#page=N` untuk membuka halaman |
 | GET `/api/search?q=...` | Query pencarian | Saat ini 501; payload final menjadi tanggung jawab Aydin |
-| POST `/api/qa` | Body sesuai fitur QA | Saat ini 501; payload final menjadi tanggung jawab Abid |
+| POST `/api/qa` | `{question, history?, useLlm?}`, pertanyaan maks. 500 karakter | `{question, mode, model, warning, answer:{text,segments:[{text,citations:[{n,citedText}]}]}, citations, entities, subgraph:{nodes,edges}, queries, timing}`; `n` menunjuk `citations[n-1]`; `mode` = `llm` atau `extractive` |
+| POST `/api/qa/retrieve` | Sama dengan `/api/qa` | Subgraf dan bukti tanpa LLM |
+| GET `/api/qa/examples`, `/api/qa/status` | — | Contoh pertanyaan; status LLM dan ukuran indeks |
 
 Entity View tidak mengubah data RDF. Detailnya:
 

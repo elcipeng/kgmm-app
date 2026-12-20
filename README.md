@@ -58,6 +58,7 @@ python scripts/enrich_wikidata.py  # task 13, menghasilkan data/enrichment.ttl (
 python scripts/check_data.py       # validasi semua file di data/
 python scripts/validate_shacl.py   # validasi struktur dan relasi gabungan data
 python scripts/check_integration.py  # task 9, uji gabung semua file data
+python scripts/eval_qa.py          # task 8, 15, 16, hasil di docs/EVAL_QA.md (--llm memanggil Gemini API, memakai kuota)
 ```
 
 ## Struktur dan kepemilikan folder
@@ -103,7 +104,9 @@ Aturan lengkap (prefix, pola URI, format API) ada di `CONTRACT.md`.
 | GET | `/api/sparql/examples` | Jalan, contoh query dari `backend/app/features/sparql/examples/` dan `ontology/queries/` |
 | GET | `/api/search?q=&type=&limit=` | Jalan, cari entitas (label, alias) dan potongan teks, tabel, caption |
 | GET | `/api/entity/{id}` | Jalan: atribut, koneksi, bukti teks/visual dan sumber PDF |
-| POST | `/api/qa` | Belum (501) |
+| POST | `/api/qa` | Jalan, jawaban ber-sitasi dari subgraf GraphRAG; LLM Gemini, tanpa `GEMINI_API_KEY` memakai kutipan bukti |
+| POST | `/api/qa/retrieve` | Jalan, subgraf dan paket bukti saja, tanpa LLM |
+| GET | `/api/qa/examples`, `/api/qa/status` | Jalan, contoh pertanyaan dan status LLM |
 
 Entity View dapat dibuka di `/entity`. Panduan menjalankan dan memeriksanya ada di
 [`docs/ENTITY_CHECK.md`](docs/ENTITY_CHECK.md). Endpoint bukti gambar berada di

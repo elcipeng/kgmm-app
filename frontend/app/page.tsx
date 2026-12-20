@@ -1,5 +1,6 @@
-import Placeholder from "@/components/Placeholder";
+// halaman utama tanya jawab, task 16 chat qa, pic abid
+import ChatView from "./_qa/ChatView";
 
 export default function Home() {
-  return <Placeholder title="Tanya Jawab" task="Task 16 Chat QA" pic="Abid" />;
+  return <ChatView />;
 }
